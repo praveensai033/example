@@ -8,6 +8,5 @@ ansible-navigator:
       policy: missing
       arguments:
         - --tls-verify=false
-
   playbook-artifact:
     enable: false
