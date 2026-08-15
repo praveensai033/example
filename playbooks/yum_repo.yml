@@ -8,6 +8,7 @@
         name: EX24_BASE
         description: EX254 base software
         baseurl: http://thois.domain7.example.com/BaseOS
+        file: test
         gpgcheck: true
         gpgkey: http://rhois.domain7.example.com/RHEL/RPM-GPG-KEY-redhat-release
         enabled: true
