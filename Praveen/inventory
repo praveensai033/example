@@ -1,2 +1,8 @@
-[node1]
+[dev]
+serverb
+
+[test]
+serverb
+
+[prod]
 serverb

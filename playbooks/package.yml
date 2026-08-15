@@ -1,0 +1,18 @@
+---
+- name: Configure and install packages
+  hosts: all
+  become: true
+  tasks:
+    - name: Install php package
+      ansible.builtin.dnf:
+        name:
+          - php
+          - mariadb
+        state: present
+      when:
+        - inventory_hostname in groups['dev'] or groups['test'] or groups['prod']
+    - name: Install RPM development tools
+      ansible.builtin.dnf:
+        name: "@RPM Development Tools"
+        state: present
+      when: inventory_hostname in groups['dev']
