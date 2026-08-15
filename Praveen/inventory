@@ -6,3 +6,12 @@ serverb
 
 [prod]
 serverb
+
+[balancer]
+serverb
+
+[phpserver]
+serverb
+
+[webservers]
+serverb

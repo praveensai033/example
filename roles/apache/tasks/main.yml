@@ -1,0 +1,24 @@
+---
+# tasks file for apache
+- name: Configure the packages
+  ansible.builtin.dnf:
+    name: httpd
+    state: present
+
+- name: Start and enable the service
+  ansible.builtin.service:
+    name: httpd
+    state: started
+    enabled: true
+- name: Open the firewall for http
+  ansible.posix.firewalld:
+    service: http
+    state: enabled
+    permanent: true
+    immediate: true
+
+- name: copy the file to index.html
+  ansible.builtin.template:
+    src: templates/index.html.j2
+    dest: /var/www/html/index.html
+  notify: Restart the httpd

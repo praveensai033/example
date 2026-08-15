@@ -457,3 +457,496 @@ py
 2026-08-15T16:19:57.719990+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '490b4d16-dcd0-4e69-a1ce-c2e7fae0a064', 'counter': 4, 'stdout': '  "cipher": algorithms.TripleDES,', 'start_line': 3, 'end_line': 4, 'runner_ident': 'e9774c53-6444-4206-a33a-01beb4b62c96', 'created': '2026-08-15T16:19:57.716201+00:00'}
 2026-08-15T16:19:57.802748+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '064e5233-ee7c-4cad-8315-95847c205fd3', 'counter': 5, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/transport.py:243: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 4, 'end_line': 5, 'runner_ident': 'e9774c53-6444-4206-a33a-01beb4b62c96', 'created': '2026-08-15T16:19:57.795544+00:00'}
 2026-08-15T16:19:57.804521+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'b59ee67f-7cb2-4aee-b76e-daf34ac8fbf2', 'counter': 6, 'stdout': '  "class": algorithms.TripleDES,', 'start_line': 5, 'end_line': 6, 'runner_ident': 'e9774c53-6444-4206-a33a-01beb4b62c96', 'created': '2026-08-15T16:19:57.795670+00:00'}
+2026-08-15T16:40:11.848107+00:00 INFO 'ansible_navigator.setup_logger' New ansible-navigator instance, logging initialized
+2026-08-15T16:40:11.850873+00:00 INFO 'ansible_navigator.setup_logger' New ansible-runner instance, logging initialized
+2026-08-15T16:40:11.852041+00:00 DEBUG 'ansible_navigator.main' Django==5.2.12 
+2026-08-15T16:40:11.853099+00:00 DEBUG 'ansible_navigator.main' MarkupSafe==2.1.5 
+2026-08-15T16:40:11.854659+00:00 DEBUG 'ansible_navigator.main' Parsley==1.3 
+2026-08-15T16:40:11.855708+00:00 DEBUG 'ansible_navigator.main' PyYAML==6.0.1 
+2026-08-15T16:40:11.856705+00:00 DEBUG 'ansible_navigator.main' ansible-builder==3.1.1 
+2026-08-15T16:40:11.858321+00:00 DEBUG 'ansible_navigator.main' ansible-compat==25.12.0 
+2026-08-15T16:40:11.859731+00:00 DEBUG 'ansible_navigator.main' ansible-core==2.16.19 
+2026-08-15T16:40:11.860516+00:00 DEBUG 'ansible_navigator.main' ansible-creator==25.12.0 
+2026-08-15T16:40:11.861391+00:00 DEBUG 'ansible_navigator.main' ansible-dev-environment==25.12.2 
+2026-08-15T16:40:11.862247+00:00 DEBUG 'ansible_navigator.main' ansible-dev-tools==26.1.0 
+2026-08-15T16:40:11.863366+00:00 DEBUG 'ansible_navigator.main' ansible-lint==26.1.1 
+2026-08-15T16:40:11.864198+00:00 DEBUG 'ansible_navigator.main' ansible-navigator==26.1.1 
+2026-08-15T16:40:11.865144+00:00 DEBUG 'ansible_navigator.main' ansible-pylibssh==1.2.2 
+2026-08-15T16:40:11.866193+00:00 DEBUG 'ansible_navigator.main' ansible-runner==2.4.2 
+2026-08-15T16:40:11.867879+00:00 DEBUG 'ansible_navigator.main' ansible-sign==0.1.4 
+2026-08-15T16:40:11.869080+00:00 DEBUG 'ansible_navigator.main' asgiref==3.11.1 /usr/lib/python3.12/site-packages/asgiref/__init__.py
+2026-08-15T16:40:11.869945+00:00 DEBUG 'ansible_navigator.main' attrs==22.2.0 /usr/lib/python3.12/site-packages/attrs/__init__.py
+2026-08-15T16:40:11.871166+00:00 DEBUG 'ansible_navigator.main' bindep==2.13.0 /usr/lib/python3.12/site-packages/bindep/__init__.py
+2026-08-15T16:40:11.872497+00:00 DEBUG 'ansible_navigator.main' cachetools==5.3.2 /usr/lib/python3.12/site-packages/cachetools/__init__.py
+2026-08-15T16:40:11.873194+00:00 DEBUG 'ansible_navigator.main' certifi==2023.5.7 /usr/lib/python3.12/site-packages/certifi/__init__.py
+2026-08-15T16:40:11.874324+00:00 DEBUG 'ansible_navigator.main' cffi==2.0.0 /usr/lib64/python3.12/site-packages/cffi/__init__.py
+2026-08-15T16:40:11.875492+00:00 DEBUG 'ansible_navigator.main' chardet==5.2.0 /usr/lib/python3.12/site-packages/chardet/__init__.py
+2026-08-15T16:40:11.876609+00:00 DEBUG 'ansible_navigator.main' charset-normalizer==3.3.0 
+2026-08-15T16:40:11.877977+00:00 DEBUG 'ansible_navigator.main' click-help-colors==0.9.4 
+2026-08-15T16:40:11.879107+00:00 DEBUG 'ansible_navigator.main' commonmark==0.9.1 /usr/lib/python3.12/site-packages/commonmark/__init__.py
+2026-08-15T16:40:11.880487+00:00 DEBUG 'ansible_navigator.main' distlib==0.4.0 /usr/lib/python3.12/site-packages/distlib/__init__.py
+2026-08-15T16:40:11.881053+00:00 DEBUG 'ansible_navigator.main' distro==1.9.0 /usr/lib/python3.12/site-packages/distro/__init__.py
+2026-08-15T16:40:11.881451+00:00 DEBUG 'ansible_navigator.main' enrich==1.2.7 /usr/lib/python3.12/site-packages/enrich/__init__.py
+2026-08-15T16:40:11.882183+00:00 DEBUG 'ansible_navigator.main' future==1.0.0 /usr/local/lib/python3.12/site-packages/future/__init__.py
+2026-08-15T16:40:11.882989+00:00 DEBUG 'ansible_navigator.main' grpcio==1.71.2 
+2026-08-15T16:40:11.884433+00:00 DEBUG 'ansible_navigator.main' gunicorn==23.0.0 /usr/lib/python3.12/site-packages/gunicorn/__init__.py
+2026-08-15T16:40:11.885188+00:00 DEBUG 'ansible_navigator.main' idna==3.4 /usr/lib/python3.12/site-packages/idna/__init__.py
+2026-08-15T16:40:11.887116+00:00 DEBUG 'ansible_navigator.main' isodate==0.6.1 /usr/lib/python3.12/site-packages/isodate/__init__.py
+2026-08-15T16:40:11.888077+00:00 DEBUG 'ansible_navigator.main' jxmlease==1.0.3 /usr/local/lib/python3.12/site-packages/jxmlease/__init__.py
+2026-08-15T16:40:11.888805+00:00 DEBUG 'ansible_navigator.main' lazy-object-proxy==1.10.0 
+2026-08-15T16:40:11.889479+00:00 DEBUG 'ansible_navigator.main' lockfile==0.12.2 /usr/lib/python3.12/site-packages/lockfile/__init__.py
+2026-08-15T16:40:11.890194+00:00 DEBUG 'ansible_navigator.main' lxml==5.3.0 /usr/lib64/python3.12/site-packages/lxml/__init__.py
+2026-08-15T16:40:11.891083+00:00 DEBUG 'ansible_navigator.main' molecule==25.12.0 /usr/lib/python3.12/site-packages/molecule/__init__.py
+2026-08-15T16:40:11.891944+00:00 DEBUG 'ansible_navigator.main' mypy-extensions==1.0.0 
+2026-08-15T16:40:11.892721+00:00 DEBUG 'ansible_navigator.main' ncclient==0.6.15 /usr/local/lib/python3.12/site-packages/ncclient/__init__.py
+2026-08-15T16:40:11.893530+00:00 DEBUG 'ansible_navigator.main' netaddr==1.2.1 /usr/local/lib/python3.12/site-packages/netaddr/__init__.py
+2026-08-15T16:40:11.894767+00:00 DEBUG 'ansible_navigator.main' onigurumacffi==1.3.0 /usr/lib64/python3.12/site-packages/onigurumacffi.py
+2026-08-15T16:40:11.895711+00:00 DEBUG 'ansible_navigator.main' paramiko==3.4.0 /usr/local/lib/python3.12/site-packages/paramiko/__init__.py
+2026-08-15T16:40:11.896374+00:00 DEBUG 'ansible_navigator.main' parse==1.20.1 /usr/lib/python3.12/site-packages/parse.py
+2026-08-15T16:40:11.896848+00:00 DEBUG 'ansible_navigator.main' pbr==6.0.0 /usr/lib/python3.12/site-packages/pbr/__init__.py
+2026-08-15T16:40:11.897480+00:00 DEBUG 'ansible_navigator.main' pexpect==4.9.0 /usr/lib/python3.12/site-packages/pexpect/__init__.py
+2026-08-15T16:40:11.898503+00:00 DEBUG 'ansible_navigator.main' pip==23.2.1 /usr/lib/python3.12/site-packages/pip/__init__.py
+2026-08-15T16:40:11.899023+00:00 DEBUG 'ansible_navigator.main' pluggy==1.6.0 /usr/lib/python3.12/site-packages/pluggy/__init__.py
+2026-08-15T16:40:11.899546+00:00 DEBUG 'ansible_navigator.main' ply==3.11 /usr/lib/python3.12/site-packages/ply/__init__.py
+2026-08-15T16:40:11.900038+00:00 DEBUG 'ansible_navigator.main' protobuf==5.29.6 
+2026-08-15T16:40:11.900363+00:00 DEBUG 'ansible_navigator.main' pycparser==2.20 /usr/lib/python3.12/site-packages/pycparser/__init__.py
+2026-08-15T16:40:11.900689+00:00 DEBUG 'ansible_navigator.main' pytest-ansible==25.12.0 
+2026-08-15T16:40:11.901341+00:00 DEBUG 'ansible_navigator.main' pytest-plus==0.8.1 
+2026-08-15T16:40:11.901828+00:00 DEBUG 'ansible_navigator.main' pytest-sugar==1.1.1 
+2026-08-15T16:40:11.902277+00:00 DEBUG 'ansible_navigator.main' pytest-xdist==3.8.0 
+2026-08-15T16:40:11.902660+00:00 DEBUG 'ansible_navigator.main' pytest==9.0.1 /usr/lib/python3.12/site-packages/pytest/__init__.py
+2026-08-15T16:40:11.903222+00:00 DEBUG 'ansible_navigator.main' python-daemon==3.1.2 
+2026-08-15T16:40:11.903905+00:00 DEBUG 'ansible_navigator.main' python-gnupg==0.5.2 
+2026-08-15T16:40:11.904503+00:00 DEBUG 'ansible_navigator.main' pytokens==0.4.1 /usr/lib64/python3.12/site-packages/pytokens/__init__.cpython-312-x86_64-linux-gnu.so
+2026-08-15T16:40:11.905252+00:00 DEBUG 'ansible_navigator.main' requests==2.31.0 /usr/lib/python3.12/site-packages/requests/__init__.py
+2026-08-15T16:40:11.907253+00:00 DEBUG 'ansible_navigator.main' resolvelib==1.0.1 /usr/lib/python3.12/site-packages/resolvelib/__init__.py
+2026-08-15T16:40:11.907868+00:00 DEBUG 'ansible_navigator.main' rfc3339-validator==0.1.4 
+2026-08-15T16:40:11.908923+00:00 DEBUG 'ansible_navigator.main' ruamel.yaml.clib==0.2.15 
+2026-08-15T16:40:11.910828+00:00 DEBUG 'ansible_navigator.main' ruamel.yaml==0.18.15 /usr/lib/python3.12/site-packages/ruamel/yaml/__init__.py
+2026-08-15T16:40:11.911750+00:00 DEBUG 'ansible_navigator.main' setuptools==68.2.2 /usr/lib/python3.12/site-packages/setuptools/__init__.py
+2026-08-15T16:40:11.912470+00:00 DEBUG 'ansible_navigator.main' six==1.17.0 /usr/lib/python3.12/site-packages/six.py
+2026-08-15T16:40:11.913267+00:00 DEBUG 'ansible_navigator.main' subprocess-tee==0.4.2 
+2026-08-15T16:40:11.914139+00:00 DEBUG 'ansible_navigator.main' textfsm==1.1.3 /usr/local/lib/python3.12/site-packages/textfsm/__init__.py
+2026-08-15T16:40:11.914857+00:00 DEBUG 'ansible_navigator.main' tox-ansible==25.12.0 
+2026-08-15T16:40:11.915214+00:00 DEBUG 'ansible_navigator.main' ttp==0.9.5 /usr/local/lib/python3.12/site-packages/ttp/__init__.py
+2026-08-15T16:40:11.915637+00:00 DEBUG 'ansible_navigator.main' xmltodict==0.13.0 /usr/local/lib/python3.12/site-packages/xmltodict.py
+2026-08-15T16:40:11.916448+00:00 DEBUG 'ansible_navigator.main' yamllint==1.38.0 /usr/lib/python3.12/site-packages/yamllint/__init__.py
+2026-08-15T16:40:11.917643+00:00 DEBUG 'ansible_navigator.main' Default collection_doc_cache_path set to: /root/.cache/ansible-navigator/collection_doc_cache.db
+2026-08-15T16:40:11.918236+00:00 DEBUG 'ansible_navigator.main' EDITOR environment variable not set
+2026-08-15T16:40:11.918806+00:00 DEBUG 'ansible_navigator.main' Default editor_command set to: vi +{line_number} {filename}
+2026-08-15T16:40:11.919693+00:00 DEBUG 'ansible_navigator.main' No config file set by ANSIBLE_NAVIGATOR_CONFIG
+2026-08-15T16:40:11.920228+00:00 DEBUG 'ansible_navigator.main' Looking in /root/.ansible-navigator
+2026-08-15T16:40:11.920534+00:00 DEBUG 'ansible_navigator.main' Looking for '/root/.ansible-navigator.yml', '/root/.ansible-navigator.yaml' and '/root/.ansible-navigator.json'
+2026-08-15T16:40:11.921431+00:00 DEBUG 'ansible_navigator.main' Found 0: 
+2026-08-15T16:40:11.922172+00:00 DEBUG 'ansible_navigator.main' Looking in /workspaces/example/ansible-navigator
+2026-08-15T16:40:11.923455+00:00 DEBUG 'ansible_navigator.main' Looking for '/workspaces/example/ansible-navigator.yml', '/workspaces/example/ansible-navigator.yaml' and '/workspaces/example/ansible-navigator.json'
+2026-08-15T16:40:11.923817+00:00 DEBUG 'ansible_navigator.main' Found 0: 
+2026-08-15T16:40:11.924329+00:00 DEBUG 'ansible_navigator.main' All found 0: 
+2026-08-15T16:40:11.925227+00:00 DEBUG 'ansible_navigator.main' Using: None
+2026-08-15T16:40:11.925621+00:00 DEBUG 'ansible_navigator.main' No valid settings file found, using all default values for settings.
+2026-08-15T16:40:11.926539+00:00 DEBUG 'ansible_navigator.main' Command provided: 'role init -p roles'
+2026-08-15T16:40:11.927024+00:00 WARNING 'ansible_navigator.main' Configuration errors encountered, rolling back to previous configuration.
+2026-08-15T16:40:11.928370+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_artifact_dir = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.929307+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_rotate_artifacts_count = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.929931+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_timeout = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.930746+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_write_job_events = 'False' (bool/Defaults)
+2026-08-15T16:40:11.931431+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: app = 'welcome' (str/Defaults)
+2026-08-15T16:40:11.932171+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: cmdline = '['role', 'init', '-p', 'roles']' (list/Command line)
+2026-08-15T16:40:11.933026+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: collection_doc_cache_path = '/root/.cache/ansible-navigator/collection_doc_cache.db' (str/Defaults)
+2026-08-15T16:40:11.933707+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: config = '/workspaces/example/Praveen/ansible.cfg' (str/Environment variable)
+2026-08-15T16:40:11.934100+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: container_engine = 'auto' (str/Defaults)
+2026-08-15T16:40:11.934473+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: container_options = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.935417+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: display_color = 'True' (bool/Defaults)
+2026-08-15T16:40:11.935939+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: editor_command = 'vi +{line_number} {filename}' (str/Defaults)
+2026-08-15T16:40:11.937049+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: editor_console = 'True' (bool/Defaults)
+2026-08-15T16:40:11.937814+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: enable_prompts = 'False' (bool/Defaults)
+2026-08-15T16:40:11.938249+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: exec_command = '/bin/bash' (str/Defaults)
+2026-08-15T16:40:11.938643+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: exec_shell = 'True' (bool/Defaults)
+2026-08-15T16:40:11.939224+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: execution_environment = 'True' (bool/Defaults)
+2026-08-15T16:40:11.939858+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: execution_environment_image = 'registry.redhat.io/ansible-automation-platform-25/ee-supported-rhel8:latest' (str/Defaults)
+2026-08-15T16:40:11.940930+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: execution_environment_volume_mounts = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.941580+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: format = 'yaml' (str/Defaults)
+2026-08-15T16:40:11.942443+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_builder = 'False' (bool/Defaults)
+2026-08-15T16:40:11.943382+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_config = 'False' (bool/Defaults)
+2026-08-15T16:40:11.943881+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_doc = 'False' (bool/Defaults)
+2026-08-15T16:40:11.945001+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_inventory = 'False' (bool/Defaults)
+2026-08-15T16:40:11.946044+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_playbook = 'False' (bool/Defaults)
+2026-08-15T16:40:11.946510+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: images_details = '['everything']' (list/Defaults)
+2026-08-15T16:40:11.947504+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: inventory = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.948491+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: inventory_column = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.949003+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: lint_config = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.949523+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: lintables = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.949860+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: log_append = 'True' (bool/Defaults)
+2026-08-15T16:40:11.950428+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: log_file = '/workspaces/example/ansible-navigator.log' (str/Defaults)
+2026-08-15T16:40:11.950887+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: log_level = 'warning' (str/Defaults)
+2026-08-15T16:40:11.951459+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: mode = 'interactive' (str/Defaults)
+2026-08-15T16:40:11.951809+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: osc4 = 'True' (bool/Defaults)
+2026-08-15T16:40:11.952720+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook = 'Not set' (Constants/Not set)
+nstants/Not set)
+2026-08-15T16:40:11.953286+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook_artifact_enable = 'True' (bool/Defaults)
+2026-08-15T16:40:11.953779+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook_artifact_replay = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.954228+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook_artifact_save_as = '{playbook_dir}/{playbook_name}-artifact-{time_stamp}.json' (str/Defaults)
+2026-08-15T16:40:11.955108+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: plugin_name = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.955685+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: plugin_type = 'module' (str/Defaults)
+2026-08-15T16:40:11.956164+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: pull_arguments = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.956756+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: pull_policy = 'tag' (str/Defaults)
+2026-08-15T16:40:11.957243+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: set_environment_variable = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.957913+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_effective = 'False' (bool/Defaults)
+2026-08-15T16:40:11.958499+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_sample = 'False' (bool/Defaults)
+2026-08-15T16:40:11.958910+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_schema = 'json' (str/Defaults)
+2026-08-15T16:40:11.959271+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_sources = 'False' (bool/Defaults)
+2026-08-15T16:40:11.959803+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: time_zone = 'UTC' (str/Defaults)
+2026-08-15T16:40:11.960310+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: workdir = '/workspaces/example' (str/Defaults)
+2026-08-15T16:40:11.961065+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_artifact_dir = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.961722+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_rotate_artifacts_count = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.962430+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_timeout = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.963129+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_write_job_events = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.963817+00:00 DEBUG 'ansible_navigator.main' After rollback: app = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.964215+00:00 DEBUG 'ansible_navigator.main' After rollback: cmdline = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.964706+00:00 DEBUG 'ansible_navigator.main' After rollback: collection_doc_cache_path = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.965541+00:00 DEBUG 'ansible_navigator.main' After rollback: config = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.966052+00:00 DEBUG 'ansible_navigator.main' After rollback: container_engine = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.966501+00:00 DEBUG 'ansible_navigator.main' After rollback: container_options = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.966906+00:00 DEBUG 'ansible_navigator.main' After rollback: display_color = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.967227+00:00 DEBUG 'ansible_navigator.main' After rollback: editor_command = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.967833+00:00 DEBUG 'ansible_navigator.main' After rollback: editor_console = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.968379+00:00 DEBUG 'ansible_navigator.main' After rollback: enable_prompts = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.969058+00:00 DEBUG 'ansible_navigator.main' After rollback: exec_command = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.969507+00:00 DEBUG 'ansible_navigator.main' After rollback: exec_shell = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.969898+00:00 DEBUG 'ansible_navigator.main' After rollback: execution_environment = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.970284+00:00 DEBUG 'ansible_navigator.main' After rollback: execution_environment_image = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.970705+00:00 DEBUG 'ansible_navigator.main' After rollback: execution_environment_volume_mounts = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.971136+00:00 DEBUG 'ansible_navigator.main' After rollback: format = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.971495+00:00 DEBUG 'ansible_navigator.main' After rollback: help_builder = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.971922+00:00 DEBUG 'ansible_navigator.main' After rollback: help_config = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.972274+00:00 DEBUG 'ansible_navigator.main' After rollback: help_doc = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.972636+00:00 DEBUG 'ansible_navigator.main' After rollback: help_inventory = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.973072+00:00 DEBUG 'ansible_navigator.main' After rollback: help_playbook = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.973543+00:00 DEBUG 'ansible_navigator.main' After rollback: images_details = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.973899+00:00 DEBUG 'ansible_navigator.main' After rollback: inventory = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.974253+00:00 DEBUG 'ansible_navigator.main' After rollback: inventory_column = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.974584+00:00 DEBUG 'ansible_navigator.main' After rollback: lint_config = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.974900+00:00 DEBUG 'ansible_navigator.main' After rollback: lintables = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.975423+00:00 DEBUG 'ansible_navigator.main' After rollback: log_append = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.975782+00:00 DEBUG 'ansible_navigator.main' After rollback: log_file = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.976273+00:00 DEBUG 'ansible_navigator.main' After rollback: log_level = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.976653+00:00 DEBUG 'ansible_navigator.main' After rollback: mode = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.977161+00:00 DEBUG 'ansible_navigator.main' After rollback: osc4 = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.977501+00:00 DEBUG 'ansible_navigator.main' After rollback: pass_environment_variable = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.977835+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.978194+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook_artifact_enable = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.978615+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook_artifact_replay = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.978952+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook_artifact_save_as = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.979280+00:00 DEBUG 'ansible_navigator.main' After rollback: plugin_name = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.979663+00:00 DEBUG 'ansible_navigator.main' After rollback: plugin_type = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.980003+00:00 DEBUG 'ansible_navigator.main' After rollback: pull_arguments = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.980501+00:00 DEBUG 'ansible_navigator.main' After rollback: pull_policy = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.980833+00:00 DEBUG 'ansible_navigator.main' After rollback: set_environment_variable = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.981330+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_effective = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.981831+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_sample = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.982244+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_schema = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.982667+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_sources = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.983190+00:00 DEBUG 'ansible_navigator.main' After rollback: time_zone = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.983634+00:00 DEBUG 'ansible_navigator.main' After rollback: workdir = 'Not set' (Constants/Not set)
+2026-08-15T16:40:11.984318+00:00 DEBUG 'ansible_navigator.main' Configuration rollback complete.
+2026-08-15T16:40:11.984701+00:00 DEBUG 'ansible_navigator.main' Collection doc cache not mounted
+2026-08-15T16:40:11.985134+00:00 WARNING 'ansible_navigator.main' Issues were found while applying the settings.
+2026-08-15T16:40:11.985553+00:00 INFO 'ansible_navigator.main' Command provided: 'role init -p roles'
+2026-08-15T16:40:11.985902+00:00 ERROR 'ansible_navigator.main' argument {subcommand} --help: invalid choice: 'role' (choose from builder, collections, config, doc, exec, images, inventory, lint, replay, run, settings, welcome)
+2026-08-15T16:40:11.986354+00:00 INFO 'ansible_navigator.main' Configuration failed, using default log file location. (/workspaces/example/ansible-navigator.log) Log level set to debug
+2026-08-15T16:40:11.987808+00:00 INFO 'ansible_navigator.main' Review the hints and log file to see what went wrong.
+2026-08-15T16:40:18.389107+00:00 INFO 'ansible_navigator.setup_logger' New ansible-navigator instance, logging initialized
+2026-08-15T16:40:18.390571+00:00 INFO 'ansible_navigator.setup_logger' New ansible-runner instance, logging initialized
+2026-08-15T16:40:18.391497+00:00 DEBUG 'ansible_navigator.main' Django==5.2.12 
+2026-08-15T16:40:18.392835+00:00 DEBUG 'ansible_navigator.main' MarkupSafe==2.1.5 
+2026-08-15T16:40:18.393842+00:00 DEBUG 'ansible_navigator.main' Parsley==1.3 
+2026-08-15T16:40:18.394845+00:00 DEBUG 'ansible_navigator.main' PyYAML==6.0.1 
+2026-08-15T16:40:18.395422+00:00 DEBUG 'ansible_navigator.main' ansible-builder==3.1.1 
+2026-08-15T16:40:18.396721+00:00 DEBUG 'ansible_navigator.main' ansible-compat==25.12.0 
+2026-08-15T16:40:18.398595+00:00 DEBUG 'ansible_navigator.main' ansible-core==2.16.19 
+2026-08-15T16:40:18.400036+00:00 DEBUG 'ansible_navigator.main' ansible-creator==25.12.0 
+2026-08-15T16:40:18.401277+00:00 DEBUG 'ansible_navigator.main' ansible-dev-environment==25.12.2 
+2026-08-15T16:40:18.402236+00:00 DEBUG 'ansible_navigator.main' ansible-dev-tools==26.1.0 
+2026-08-15T16:40:18.403212+00:00 DEBUG 'ansible_navigator.main' ansible-lint==26.1.1 
+2026-08-15T16:40:18.404084+00:00 DEBUG 'ansible_navigator.main' ansible-navigator==26.1.1 
+2026-08-15T16:40:18.405438+00:00 DEBUG 'ansible_navigator.main' ansible-pylibssh==1.2.2 
+2026-08-15T16:40:18.406740+00:00 DEBUG 'ansible_navigator.main' ansible-runner==2.4.2 
+2026-08-15T16:40:18.408661+00:00 DEBUG 'ansible_navigator.main' ansible-sign==0.1.4 
+2026-08-15T16:40:18.410073+00:00 DEBUG 'ansible_navigator.main' asgiref==3.11.1 /usr/lib/python3.12/site-packages/asgiref/__init__.py
+2026-08-15T16:40:18.412081+00:00 DEBUG 'ansible_navigator.main' attrs==22.2.0 /usr/lib/python3.12/site-packages/attrs/__init__.py
+2026-08-15T16:40:18.413859+00:00 DEBUG 'ansible_navigator.main' bindep==2.13.0 /usr/lib/python3.12/site-packages/bindep/__init__.py
+2026-08-15T16:40:18.416056+00:00 DEBUG 'ansible_navigator.main' cachetools==5.3.2 /usr/lib/python3.12/site-packages/cachetools/__init__.py
+2026-08-15T16:40:18.417698+00:00 DEBUG 'ansible_navigator.main' certifi==2023.5.7 /usr/lib/python3.12/site-packages/certifi/__init__.py
+2026-08-15T16:40:18.419031+00:00 DEBUG 'ansible_navigator.main' cffi==2.0.0 /usr/lib64/python3.12/site-packages/cffi/__init__.py
+2026-08-15T16:40:18.420271+00:00 DEBUG 'ansible_navigator.main' chardet==5.2.0 /usr/lib/python3.12/site-packages/chardet/__init__.py
+2026-08-15T16:40:18.421743+00:00 DEBUG 'ansible_navigator.main' charset-normalizer==3.3.0 
+2026-08-15T16:40:18.423177+00:00 DEBUG 'ansible_navigator.main' click-help-colors==0.9.4 
+2026-08-15T16:40:18.424150+00:00 DEBUG 'ansible_navigator.main' commonmark==0.9.1 /usr/lib/python3.12/site-packages/commonmark/__init__.py
+2026-08-15T16:40:18.425626+00:00 DEBUG 'ansible_navigator.main' distlib==0.4.0 /usr/lib/python3.12/site-packages/distlib/__init__.py
+2026-08-15T16:40:18.426936+00:00 DEBUG 'ansible_navigator.main' distro==1.9.0 /usr/lib/python3.12/site-packages/distro/__init__.py
+2026-08-15T16:40:18.428704+00:00 DEBUG 'ansible_navigator.main' enrich==1.2.7 /usr/lib/python3.12/site-packages/enrich/__init__.py
+2026-08-15T16:40:18.429729+00:00 DEBUG 'ansible_navigator.main' future==1.0.0 /usr/local/lib/python3.12/site-packages/future/__init__.py
+2026-08-15T16:40:18.430762+00:00 DEBUG 'ansible_navigator.main' grpcio==1.71.2 
+2026-08-15T16:40:18.431496+00:00 DEBUG 'ansible_navigator.main' gunicorn==23.0.0 /usr/lib/python3.12/site-packages/gunicorn/__init__.py
+2026-08-15T16:40:18.432899+00:00 DEBUG 'ansible_navigator.main' idna==3.4 /usr/lib/python3.12/site-packages/idna/__init__.py
+2026-08-15T16:40:18.433907+00:00 DEBUG 'ansible_navigator.main' isodate==0.6.1 /usr/lib/python3.12/site-packages/isodate/__init__.py
+2026-08-15T16:40:18.434753+00:00 DEBUG 'ansible_navigator.main' jxmlease==1.0.3 /usr/local/lib/python3.12/site-packages/jxmlease/__init__.py
+2026-08-15T16:40:18.436096+00:00 DEBUG 'ansible_navigator.main' lazy-object-proxy==1.10.0 
+2026-08-15T16:40:18.437573+00:00 DEBUG 'ansible_navigator.main' lockfile==0.12.2 /usr/lib/python3.12/site-packages/lockfile/__init__.py
+2026-08-15T16:40:18.439059+00:00 DEBUG 'ansible_navigator.main' lxml==5.3.0 /usr/lib64/python3.12/site-packages/lxml/__init__.py
+2026-08-15T16:40:18.440355+00:00 DEBUG 'ansible_navigator.main' molecule-plugins==23.5.3 
+2026-08-15T16:40:18.441349+00:00 DEBUG 'ansible_navigator.main' molecule==25.12.0 /usr/lib/python3.12/site-packages/molecule/__init__.py
+2026-08-15T16:40:18.443152+00:00 DEBUG 'ansible_navigator.main' mypy-extensions==1.0.0 
+2026-08-15T16:40:18.444573+00:00 DEBUG 'ansible_navigator.main' ncclient==0.6.15 /usr/local/lib/python3.12/site-packages/ncclient/__init__.py
+2026-08-15T16:40:18.446136+00:00 DEBUG 'ansible_navigator.main' netaddr==1.2.1 /usr/local/lib/python3.12/site-packages/netaddr/__init__.py
+2026-08-15T16:40:18.447573+00:00 DEBUG 'ansible_navigator.main' onigurumacffi==1.3.0 /usr/lib64/python3.12/site-packages/onigurumacffi.py
+2026-08-15T16:40:18.448802+00:00 DEBUG 'ansible_navigator.main' packaging==23.2 /usr/lib/python3.12/site-packages/packaging/__init__.py
+2026-08-15T16:40:18.450423+00:00 DEBUG 'ansible_navigator.main' paramiko==3.4.0 /usr/local/lib/python3.12/site-packages/paramiko/__init__.py
+2026-08-15T16:40:18.452385+00:00 DEBUG 'ansible_navigator.main' parse==1.20.1 /usr/lib/python3.12/site-packages/parse.py
+2026-08-15T16:40:18.453512+00:00 DEBUG 'ansible_navigator.main' pbr==6.0.0 /usr/lib/python3.12/site-packages/pbr/__init__.py
+2026-08-15T16:40:18.454281+00:00 DEBUG 'ansible_navigator.main' pexpect==4.9.0 /usr/lib/python3.12/site-packages/pexpect/__init__.py
+2026-08-15T16:40:18.454991+00:00 DEBUG 'ansible_navigator.main' pip==23.2.1 /usr/lib/python3.12/site-packages/pip/__init__.py
+2026-08-15T16:40:18.455673+00:00 DEBUG 'ansible_navigator.main' pluggy==1.6.0 /usr/lib/python3.12/site-packages/pluggy/__init__.py
+2026-08-15T16:40:18.457031+00:00 DEBUG 'ansible_navigator.main' ply==3.11 /usr/lib/python3.12/site-packages/ply/__init__.py
+2026-08-15T16:40:18.458573+00:00 DEBUG 'ansible_navigator.main' protobuf==5.29.6 
+2026-08-15T16:40:18.459476+00:00 DEBUG 'ansible_navigator.main' pycparser==2.20 /usr/lib/python3.12/site-packages/pycparser/__init__.py
+2026-08-15T16:40:18.460799+00:00 DEBUG 'ansible_navigator.main' pytest-ansible==25.12.0 
+2026-08-15T16:40:18.462461+00:00 DEBUG 'ansible_navigator.main' pytest-plus==0.8.1 
+2026-08-15T16:40:18.463913+00:00 DEBUG 'ansible_navigator.main' pytest-sugar==1.1.1 
+2026-08-15T16:40:18.464836+00:00 DEBUG 'ansible_navigator.main' pytest-xdist==3.8.0 
+2026-08-15T16:40:18.465711+00:00 DEBUG 'ansible_navigator.main' pytest==9.0.1 /usr/lib/python3.12/site-packages/pytest/__init__.py
+2026-08-15T16:40:18.466498+00:00 DEBUG 'ansible_navigator.main' python-daemon==3.1.2 
+2026-08-15T16:40:18.467363+00:00 DEBUG 'ansible_navigator.main' python-gnupg==0.5.2 
+2026-08-15T16:40:18.468854+00:00 DEBUG 'ansible_navigator.main' pytokens==0.4.1 /usr/lib64/python3.12/site-packages/pytokens/__init__.cpython-312-x86_64-linux-gnu.so
+2026-08-15T16:40:18.469810+00:00 DEBUG 'ansible_navigator.main' requests==2.31.0 /usr/lib/python3.12/site-packages/requests/__init__.py
+2026-08-15T16:40:18.470505+00:00 DEBUG 'ansible_navigator.main' resolvelib==1.0.1 /usr/lib/python3.12/site-packages/resolvelib/__init__.py
+2026-08-15T16:40:18.471501+00:00 DEBUG 'ansible_navigator.main' rfc3339-validator==0.1.4 
+2026-08-15T16:40:18.472836+00:00 DEBUG 'ansible_navigator.main' ruamel.yaml.clib==0.2.15 
+2026-08-15T16:40:18.473956+00:00 DEBUG 'ansible_navigator.main' ruamel.yaml==0.18.15 /usr/lib/python3.12/site-packages/ruamel/yaml/__init__.py
+2026-08-15T16:40:18.475076+00:00 DEBUG 'ansible_navigator.main' setuptools==68.2.2 /usr/lib/python3.12/site-packages/setuptools/__init__.py
+2026-08-15T16:40:18.476469+00:00 DEBUG 'ansible_navigator.main' six==1.17.0 /usr/lib/python3.12/site-packages/six.py
+2026-08-15T16:40:18.477946+00:00 DEBUG 'ansible_navigator.main' subprocess-tee==0.4.2 
+2026-08-15T16:40:18.479097+00:00 DEBUG 'ansible_navigator.main' textfsm==1.1.3 /usr/local/lib/python3.12/site-packages/textfsm/__init__.py
+2026-08-15T16:40:18.480313+00:00 DEBUG 'ansible_navigator.main' tox-ansible==25.12.0 
+2026-08-15T16:40:18.481581+00:00 DEBUG 'ansible_navigator.main' ttp==0.9.5 /usr/local/lib/python3.12/site-packages/ttp/__init__.py
+2026-08-15T16:40:18.483096+00:00 DEBUG 'ansible_navigator.main' xmltodict==0.13.0 /usr/local/lib/python3.12/site-packages/xmltodict.py
+2026-08-15T16:40:18.484302+00:00 DEBUG 'ansible_navigator.main' yamllint==1.38.0 /usr/lib/python3.12/site-packages/yamllint/__init__.py
+2026-08-15T16:40:18.485519+00:00 DEBUG 'ansible_navigator.main' Default collection_doc_cache_path set to: /root/.cache/ansible-navigator/collection_doc_cache.db
+2026-08-15T16:40:18.486326+00:00 DEBUG 'ansible_navigator.main' EDITOR environment variable not set
+2026-08-15T16:40:18.487563+00:00 DEBUG 'ansible_navigator.main' Default editor_command set to: vi +{line_number} {filename}
+2026-08-15T16:40:18.488902+00:00 DEBUG 'ansible_navigator.main' No config file set by ANSIBLE_NAVIGATOR_CONFIG
+2026-08-15T16:40:18.490364+00:00 DEBUG 'ansible_navigator.main' Looking in /root/.ansible-navigator
+2026-08-15T16:40:18.490971+00:00 DEBUG 'ansible_navigator.main' Looking for '/root/.ansible-navigator.yml', '/root/.ansible-navigator.yaml' and '/root/.ansible-navigator.json'
+2026-08-15T16:40:18.491890+00:00 DEBUG 'ansible_navigator.main' Found 0: 
+2026-08-15T16:40:18.493768+00:00 DEBUG 'ansible_navigator.main' Looking in /workspaces/example/ansible-navigator
+2026-08-15T16:40:18.494888+00:00 DEBUG 'ansible_navigator.main' Looking for '/workspaces/example/ansible-navigator.yml', '/workspaces/example/ansible-navigator.yaml' and '/workspaces/example/ansible-navigator.json'
+2026-08-15T16:40:18.496066+00:00 DEBUG 'ansible_navigator.main' Found 0: 
+2026-08-15T16:40:18.496963+00:00 DEBUG 'ansible_navigator.main' All found 0: 
+2026-08-15T16:40:18.500192+00:00 DEBUG 'ansible_navigator.main' Using: None
+2026-08-15T16:40:18.501239+00:00 DEBUG 'ansible_navigator.main' No valid settings file found, using all default values for settings.
+2026-08-15T16:40:18.502596+00:00 DEBUG 'ansible_navigator.main' Command provided: 'roles init -p roles'
+2026-08-15T16:40:18.504032+00:00 WARNING 'ansible_navigator.main' Configuration errors encountered, rolling back to previous configuration.
+2026-08-15T16:40:18.504859+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_artifact_dir = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.505615+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_rotate_artifacts_count = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.506552+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_timeout = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.507729+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_write_job_events = 'False' (bool/Defaults)
+2026-08-15T16:40:18.508530+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: app = 'welcome' (str/Defaults)
+2026-08-15T16:40:18.509652+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: cmdline = '['roles', 'init', '-p', 'roles']' (list/Command line)
+2026-08-15T16:40:18.511417+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: collection_doc_cache_path = '/root/.cache/ansible-navigator/collection_doc_cache.db' (str/Defaults)
+2026-08-15T16:40:18.513621+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: config = '/workspaces/example/Praveen/ansible.cfg' (str/Environment variable)
+2026-08-15T16:40:18.515059+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: container_engine = 'auto' (str/Defaults)
+2026-08-15T16:40:18.516362+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: container_options = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.517552+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: display_color = 'True' (bool/Defaults)
+2026-08-15T16:40:18.518517+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: editor_command = 'vi +{line_number} {filename}' (str/Defaults)
+2026-08-15T16:40:18.520187+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: editor_console = 'True' (bool/Defaults)
+2026-08-15T16:40:18.521384+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: enable_prompts = 'False' (bool/Defaults)
+2026-08-15T16:40:18.522289+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: exec_command = '/bin/bash' (str/Defaults)
+2026-08-15T16:40:18.523263+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: exec_shell = 'True' (bool/Defaults)
+2026-08-15T16:40:18.524481+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: execution_environment = 'True' (bool/Defaults)
+2026-08-15T16:40:18.525380+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: execution_environment_image = 'registry.redhat.io/ansible-automation-platform-25/ee-supported-rhel8:latest' (str/Defaults)
+2026-08-15T16:40:18.526901+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: execution_environment_volume_mounts = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.528015+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: format = 'yaml' (str/Defaults)
+2026-08-15T16:40:18.529435+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_builder = 'False' (bool/Defaults)
+2026-08-15T16:40:18.531219+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_config = 'False' (bool/Defaults)
+2026-08-15T16:40:18.532753+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_doc = 'False' (bool/Defaults)
+2026-08-15T16:40:18.534043+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_inventory = 'False' (bool/Defaults)
+2026-08-15T16:40:18.535711+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_playbook = 'False' (bool/Defaults)
+2026-08-15T16:40:18.536573+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: images_details = '['everything']' (list/Defaults)
+2026-08-15T16:40:18.537745+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: inventory = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.539365+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: inventory_column = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.540668+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: lint_config = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.541480+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: lintables = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.542141+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: log_append = 'True' (bool/Defaults)
+2026-08-15T16:40:18.542955+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: log_file = '/workspaces/example/ansible-navigator.log' (str/Defaults)
+2026-08-15T16:40:18.544021+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: log_level = 'warning' (str/Defaults)
+2026-08-15T16:40:18.544835+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: mode = 'interactive' (str/Defaults)
+2026-08-15T16:40:18.545905+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: osc4 = 'True' (bool/Defaults)
+2026-08-15T16:40:18.546479+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: pass_environment_variable = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.547177+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.547636+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook_artifact_enable = 'True' (bool/Defaults)
+2026-08-15T16:40:18.548139+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook_artifact_replay = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.548465+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook_artifact_save_as = '{playbook_dir}/{playbook_name}-artifact-{time_stamp}.json' (str/Defaults)
+2026-08-15T16:40:18.548944+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: plugin_name = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.549289+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: plugin_type = 'module' (str/Defaults)
+2026-08-15T16:40:18.549745+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: pull_arguments = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.550201+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: pull_policy = 'tag' (str/Defaults)
+2026-08-15T16:40:18.550707+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: set_environment_variable = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.551282+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_effective = 'False' (bool/Defaults)
+2026-08-15T16:40:18.551610+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_sample = 'False' (bool/Defaults)
+2026-08-15T16:40:18.551936+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_schema = 'json' (str/Defaults)
+2026-08-15T16:40:18.552360+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_sources = 'False' (bool/Defaults)
+2026-08-15T16:40:18.552843+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: time_zone = 'UTC' (str/Defaults)
+2026-08-15T16:40:18.553196+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: workdir = '/workspaces/example' (str/Defaults)
+2026-08-15T16:40:18.553608+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_artifact_dir = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.553945+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_rotate_artifacts_count = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.554370+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_timeout = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.554704+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_write_job_events = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.555077+00:00 DEBUG 'ansible_navigator.main' After rollback: app = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.555506+00:00 DEBUG 'ansible_navigator.main' After rollback: cmdline = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.555904+00:00 DEBUG 'ansible_navigator.main' After rollback: collection_doc_cache_path = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.556426+00:00 DEBUG 'ansible_navigator.main' After rollback: config = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.556799+00:00 DEBUG 'ansible_navigator.main' After rollback: container_engine = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.557157+00:00 DEBUG 'ansible_navigator.main' After rollback: container_options = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.557500+00:00 DEBUG 'ansible_navigator.main' After rollback: display_color = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.557805+00:00 DEBUG 'ansible_navigator.main' After rollback: editor_command = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.558209+00:00 DEBUG 'ansible_navigator.main' After rollback: editor_console = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.558730+00:00 DEBUG 'ansible_navigator.main' After rollback: enable_prompts = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.559196+00:00 DEBUG 'ansible_navigator.main' After rollback: exec_command = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.559581+00:00 DEBUG 'ansible_navigator.main' After rollback: exec_shell = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.559910+00:00 DEBUG 'ansible_navigator.main' After rollback: execution_environment = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.560406+00:00 DEBUG 'ansible_navigator.main' After rollback: execution_environment_image = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.560784+00:00 DEBUG 'ansible_navigator.main' After rollback: execution_environment_volume_mounts = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.561069+00:00 DEBUG 'ansible_navigator.main' After rollback: format = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.561521+00:00 DEBUG 'ansible_navigator.main' After rollback: help_builder = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.561819+00:00 DEBUG 'ansible_navigator.main' After rollback: help_config = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.562188+00:00 DEBUG 'ansible_navigator.main' After rollback: help_doc = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.562607+00:00 DEBUG 'ansible_navigator.main' After rollback: help_inventory = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.563129+00:00 DEBUG 'ansible_navigator.main' After rollback: help_playbook = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.563514+00:00 DEBUG 'ansible_navigator.main' After rollback: images_details = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.563864+00:00 DEBUG 'ansible_navigator.main' After rollback: inventory = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.564270+00:00 DEBUG 'ansible_navigator.main' After rollback: inventory_column = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.564682+00:00 DEBUG 'ansible_navigator.main' After rollback: lint_config = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.565169+00:00 DEBUG 'ansible_navigator.main' After rollback: lintables = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.565496+00:00 DEBUG 'ansible_navigator.main' After rollback: log_append = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.565963+00:00 DEBUG 'ansible_navigator.main' After rollback: log_file = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.566262+00:00 DEBUG 'ansible_navigator.main' After rollback: log_level = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.566616+00:00 DEBUG 'ansible_navigator.main' After rollback: mode = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.567050+00:00 DEBUG 'ansible_navigator.main' After rollback: osc4 = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.567481+00:00 DEBUG 'ansible_navigator.main' After rollback: pass_environment_variable = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.567794+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.568106+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook_artifact_enable = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.568491+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook_artifact_replay = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.569102+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook_artifact_save_as = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.569459+00:00 DEBUG 'ansible_navigator.main' After rollback: plugin_name = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.569906+00:00 DEBUG 'ansible_navigator.main' After rollback: plugin_type = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.570309+00:00 DEBUG 'ansible_navigator.main' After rollback: pull_arguments = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.570761+00:00 DEBUG 'ansible_navigator.main' After rollback: pull_policy = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.571251+00:00 DEBUG 'ansible_navigator.main' After rollback: set_environment_variable = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.571633+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_effective = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.571958+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_sample = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.572322+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_schema = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.572667+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_sources = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.573102+00:00 DEBUG 'ansible_navigator.main' After rollback: time_zone = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.573478+00:00 DEBUG 'ansible_navigator.main' After rollback: workdir = 'Not set' (Constants/Not set)
+2026-08-15T16:40:18.573838+00:00 DEBUG 'ansible_navigator.main' Configuration rollback complete.
+2026-08-15T16:40:18.574204+00:00 DEBUG 'ansible_navigator.main' Collection doc cache not mounted
+2026-08-15T16:40:18.574709+00:00 WARNING 'ansible_navigator.main' Issues were found while applying the settings.
+2026-08-15T16:40:18.575237+00:00 INFO 'ansible_navigator.main' Command provided: 'roles init -p roles'
+2026-08-15T16:40:18.575579+00:00 ERROR 'ansible_navigator.main' argument {subcommand} --help: invalid choice: 'roles' (choose from builder, collections, config, doc, exec, images, inventory, lint, replay, run, settings, welcome)
+2026-08-15T16:40:18.575969+00:00 INFO 'ansible_navigator.main' Configuration failed, using default log file location. (/workspaces/example/ansible-navigator.log) Log level set to debug
+2026-08-15T16:40:18.576434+00:00 INFO 'ansible_navigator.main' Review the hints and log file to see what went wrong.
+2026-08-15T17:01:02.970305+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '37ba4c39-81d7-4874-a52d-e0b3f014c5c2', 'counter': 1, 'stdout': '/usr/lib64/python3.12/site-packages/cryptography/hazmat/backends/openssl/backend.py:8: CryptographyDeprecationWarning: You are using OpenSSL < 3.0. Support for OpenSSL < 3.0 is deprecated and will be removed in the next release. Please upgrade to OpenSSL 3.0 or later.', 'start_line': 0, 'end_line': 1, 'runner_ident': '02717757-7067-4cfe-ae6c-d59a7d0fe95d', 'created': '2026-08-15T17:01:02.960539+00:00'}
+2026-08-15T17:01:02.971491+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'c4ac7c2c-5440-40b1-84cd-77b239810864', 'counter': 2, 'stdout': '  from cryptography.hazmat.bindings.openssl import binding', 'start_line': 1, 'end_line': 2, 'runner_ident': '02717757-7067-4cfe-ae6c-d59a7d0fe95d', 'created': '2026-08-15T17:01:02.960774+00:00'}
+2026-08-15T17:01:03.094247+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '5c7b3e21-b31f-4e27-9514-e57dc9fddb46', 'counter': 3, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/pkey.py:82: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 2, 'end_line': 3, 'runner_ident': '02717757-7067-4cfe-ae6c-d59a7d0fe95d', 'created': '2026-08-15T17:01:03.091963+00:00'}
+2026-08-15T17:01:03.095333+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'f64e3e1f-7918-4875-830a-94ef0bf1097f', 'counter': 4, 'stdout': '  "cipher": algorithms.TripleDES,', 'start_line': 3, 'end_line': 4, 'runner_ident': '02717757-7067-4cfe-ae6c-d59a7d0fe95d', 'created': '2026-08-15T17:01:03.092103+00:00'}
+2026-08-15T17:01:03.187441+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'ad67ea76-9196-4ab6-ae7f-dd54045a15a5', 'counter': 5, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/transport.py:243: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 4, 'end_line': 5, 'runner_ident': '02717757-7067-4cfe-ae6c-d59a7d0fe95d', 'created': '2026-08-15T17:01:03.177706+00:00'}
+2026-08-15T17:01:03.188246+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '253bde70-7736-4226-85b7-38d869f0cc26', 'counter': 6, 'stdout': '  "class": algorithms.TripleDES,', 'start_line': 5, 'end_line': 6, 'runner_ident': '02717757-7067-4cfe-ae6c-d59a7d0fe95d', 'created': '2026-08-15T17:01:03.177819+00:00'}
+2026-08-15T17:01:04.399814+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '07ad245b-c9f2-4f3a-bccd-e079bd3cbd92', 'counter': 7, 'stdout': '', 'start_line': 6, 'end_line': 7, 'runner_ident': '02717757-7067-4cfe-ae6c-d59a7d0fe95d', 'created': '2026-08-15T17:01:04.394674+00:00'}
+2026-08-15T17:01:04.400547+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '1643a7c4-973f-4994-b5ee-9c7ddb626518', 'counter': 8, 'stdout': 'playbook: /workspaces/example/playbooks/newrole.yml', 'start_line': 7, 'end_line': 8, 'runner_ident': '02717757-7067-4cfe-ae6c-d59a7d0fe95d', 'created': '2026-08-15T17:01:04.394830+00:00'}
+2026-08-15T17:02:06.667434+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '3f204071-bd0a-48fe-b507-5d1bdf3f5798', 'counter': 1, 'stdout': '/usr/lib64/python3.12/site-packages/cryptography/hazmat/backends/openssl/backend.py:8: CryptographyDeprecationWarning: You are using OpenSSL < 3.0. Support for OpenSSL < 3.0 is deprecated and will be removed in the next release. Please upgrade to OpenSSL 3.0 or later.', 'start_line': 0, 'end_line': 1, 'runner_ident': '355d6cf4-6172-4b9e-934f-3fc844a8d4bb', 'created': '2026-08-15T17:02:06.662394+00:00'}
+2026-08-15T17:02:06.668547+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '89be847e-43ac-48b4-a0ed-5c349a4d6f9d', 'counter': 2, 'stdout': '  from cryptography.hazmat.bindings.openssl import binding', 'start_line': 1, 'end_line': 2, 'runner_ident': '355d6cf4-6172-4b9e-934f-3fc844a8d4bb', 'created': '2026-08-15T17:02:06.662550+00:00'}
+2026-08-15T17:02:06.846028+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '6b55d153-2e91-4373-838d-39dcef8ff150', 'counter': 3, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/pkey.py:82: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 2, 'end_line': 3, 'runner_ident': '355d6cf4-6172-4b9e-934f-3fc844a8d4bb', 'created': '2026-08-15T17:02:06.835423+00:00'}
+2026-08-15T17:02:06.847959+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'f91cca48-9759-4e62-893f-7432a6b51280', 'counter': 4, 'stdout': '  "cipher": algorithms.TripleDES,', 'start_line': 3, 'end_line': 4, 'runner_ident': '355d6cf4-6172-4b9e-934f-3fc844a8d4bb', 'created': '2026-08-15T17:02:06.835531+00:00'}
+2026-08-15T17:02:07.003181+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'b0bc9b27-e65d-4091-8ddf-07733b6ba8f0', 'counter': 5, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/transport.py:243: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 4, 'end_line': 5, 'runner_ident': '355d6cf4-6172-4b9e-934f-3fc844a8d4bb', 'created': '2026-08-15T17:02:07.000129+00:00'}
+2026-08-15T17:02:07.004488+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'a41cb3d7-8cf3-4b57-b23c-db433a36977e', 'counter': 6, 'stdout': '  "class": algorithms.TripleDES,', 'start_line': 5, 'end_line': 6, 'runner_ident': '355d6cf4-6172-4b9e-934f-3fc844a8d4bb', 'created': '2026-08-15T17:02:07.000303+00:00'}
+2026-08-15T17:03:09.604307+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '33c882a3-82f2-4ef0-8c25-281d94f9fbd4', 'counter': 1, 'stdout': '/usr/lib64/python3.12/site-packages/cryptography/hazmat/backends/openssl/backend.py:8: CryptographyDeprecationWarning: You are using OpenSSL < 3.0. Support for OpenSSL < 3.0 is deprecated and will be removed in the next release. Please upgrade to OpenSSL 3.0 or later.', 'start_line': 0, 'end_line': 1, 'runner_ident': '670f5131-e76c-485f-b5fc-b5ef38b0cfb1', 'created': '2026-08-15T17:03:09.599393+00:00'}
+2026-08-15T17:03:09.606114+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '016f25e9-d8f3-4bb0-a167-30581784e769', 'counter': 2, 'stdout': '  from cryptography.hazmat.bindings.openssl import binding', 'start_line': 1, 'end_line': 2, 'runner_ident': '670f5131-e76c-485f-b5fc-b5ef38b0cfb1', 'created': '2026-08-15T17:03:09.599616+00:00'}
+2026-08-15T17:03:09.708376+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'e414d417-da5d-499f-b4fe-2b0ec5211e42', 'counter': 3, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/pkey.py:82: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 2, 'end_line': 3, 'runner_ident': '670f5131-e76c-485f-b5fc-b5ef38b0cfb1', 'created': '2026-08-15T17:03:09.700375+00:00'}
+2026-08-15T17:03:09.709430+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '52cd092b-fc37-47e3-8ec4-908369e8ff81', 'counter': 4, 'stdout': '  "cipher": algorithms.TripleDES,', 'start_line': 3, 'end_line': 4, 'runner_ident': '670f5131-e76c-485f-b5fc-b5ef38b0cfb1', 'created': '2026-08-15T17:03:09.700479+00:00'}
+2026-08-15T17:03:09.781835+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'a52d84c9-8e07-4e62-a816-28cdefe7b8ed', 'counter': 5, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/transport.py:243: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 4, 'end_line': 5, 'runner_ident': '670f5131-e76c-485f-b5fc-b5ef38b0cfb1', 'created': '2026-08-15T17:03:09.774733+00:00'}
+2026-08-15T17:03:09.782783+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '8b88ed87-4545-4212-bc51-539c2e2eef72', 'counter': 6, 'stdout': '  "class": algorithms.TripleDES,', 'start_line': 5, 'end_line': 6, 'runner_ident': '670f5131-e76c-485f-b5fc-b5ef38b0cfb1', 'created': '2026-08-15T17:03:09.774880+00:00'}
+2026-08-15T18:24:05.547839+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '78ada219-f599-42fb-9444-85f3f86fa26b', 'counter': 1, 'stdout': '/usr/lib64/python3.12/site-packages/cryptography/hazmat/backends/openssl/backend.py:8: CryptographyDeprecationWarning: You are using OpenSSL < 3.0. Support for OpenSSL < 3.0 is deprecated and will be removed in the next release. Please upgrade to OpenSSL 3.0 or later.', 'start_line': 0, 'end_line': 1, 'runner_ident': 'fb9f68b9-6729-4acc-ae16-eff5110d29c0', 'created': '2026-08-15T18:24:05.538718+00:00'}
+2026-08-15T18:24:05.551515+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'fc150380-e83b-42b1-8ce4-22118bf49dcb', 'counter': 2, 'stdout': '  from cryptography.hazmat.bindings.openssl import binding', 'start_line': 1, 'end_line': 2, 'runner_ident': 'fb9f68b9-6729-4acc-ae16-eff5110d29c0', 'created': '2026-08-15T18:24:05.539022+00:00'}
+2026-08-15T18:24:05.811011+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'a6ec97bb-b7a1-4f06-9806-b38762f530df', 'counter': 3, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/pkey.py:82: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 2, 'end_line': 3, 'runner_ident': 'fb9f68b9-6729-4acc-ae16-eff5110d29c0', 'created': '2026-08-15T18:24:05.809592+00:00'}
+2026-08-15T18:24:05.896107+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'b3cd13ad-ed96-4f3e-a540-bd03cc52ac17', 'counter': 4, 'stdout': '  "cipher": algorithms.TripleDES,', 'start_line': 3, 'end_line': 4, 'runner_ident': 'fb9f68b9-6729-4acc-ae16-eff5110d29c0', 'created': '2026-08-15T18:24:05.809735+00:00'}
+2026-08-15T18:24:06.013090+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '44937eb9-7852-428b-9ce0-9cc883eea403', 'counter': 5, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/transport.py:243: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 4, 'end_line': 5, 'runner_ident': 'fb9f68b9-6729-4acc-ae16-eff5110d29c0', 'created': '2026-08-15T18:24:06.012081+00:00'}
+2026-08-15T18:24:06.015736+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'f373b045-82cf-43a0-834d-f4274672f286', 'counter': 6, 'stdout': '  "class": algorithms.TripleDES,', 'start_line': 5, 'end_line': 6, 'runner_ident': 'fb9f68b9-6729-4acc-ae16-eff5110d29c0', 'created': '2026-08-15T18:24:06.012774+00:00'}
+2026-08-15T18:24:08.059462+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '7b493936-0054-4515-af29-60c7215f5f87', 'counter': 7, 'stdout': "\x1b[0;31mERROR! the role 'phpserver' was not found in /workspaces/example/playbooks/roles:/workspaces/example/roles:/workspaces/example/playbooks\x1b[0m", 'start_line': 6, 'end_line': 7, 'runner_ident': 'fb9f68b9-6729-4acc-ae16-eff5110d29c0', 'created': '2026-08-15T18:24:08.053617+00:00'}
+2026-08-15T18:24:08.062479+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'ddb8ff01-2e77-480b-881b-656153e89ef5', 'counter': 8, 'stdout': '\x1b[0;31m\x1b[0m', 'start_line': 7, 'end_line': 8, 'runner_ident': 'fb9f68b9-6729-4acc-ae16-eff5110d29c0', 'created': '2026-08-15T18:24:08.053771+00:00'}
+2026-08-15T18:24:08.064494+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '3843c59e-3f7f-4166-8b76-129a4184089b', 'counter': 9, 'stdout': "\x1b[0;31mThe error appears to be in '/workspaces/example/playbooks/roles.yml': line 12, column 7, but may\x1b[0m", 'start_line': 8, 'end_line': 9, 'runner_ident': 'fb9f68b9-6729-4acc-ae16-eff5110d29c0', 'created': '2026-08-15T18:24:08.053838+00:00'}
+2026-08-15T18:24:08.068056+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '38a15cff-262d-4fc5-bdfe-91f4668662b6', 'counter': 10, 'stdout': '\x1b[0;31mbe elsewhere in the file depending on the exact syntax problem.\x1b[0m', 'start_line': 9, 'end_line': 10, 'runner_ident': 'fb9f68b9-6729-4acc-ae16-eff5110d29c0', 'created': '2026-08-15T18:24:08.053885+00:00'}
+2026-08-15T18:24:08.070896+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '1c0ad2a7-abf7-487a-b817-619d0800e352', 'counter': 11, 'stdout': '\x1b[0;31m\x1b[0m', 'start_line': 10, 'end_line': 11, 'runner_ident': 'fb9f68b9-6729-4acc-ae16-eff5110d29c0', 'created': '2026-08-15T18:24:08.053929+00:00'}
+2026-08-15T18:24:08.079136+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'd488b379-97b1-49ed-9b7b-8f5cfc4712fd', 'counter': 12, 'stdout': '\x1b[0;31mThe offending line appears to be:\x1b[0m', 'start_line': 11, 'end_line': 12, 'runner_ident': 'fb9f68b9-6729-4acc-ae16-eff5110d29c0', 'created': '2026-08-15T18:24:08.053973+00:00'}
+2026-08-15T18:24:08.087704+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '4d9c9425-6c39-4b90-9d61-6f48042230b5', 'counter': 13, 'stdout': '\x1b[0;31m\x1b[0m', 'start_line': 12, 'end_line': 13, 'runner_ident': 'fb9f68b9-6729-4acc-ae16-eff5110d29c0', 'created': '2026-08-15T18:24:08.054009+00:00'}
+2026-08-15T18:24:08.090120+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'e7de77e6-213b-41f8-bd33-6cb31c6e670d', 'counter': 14, 'stdout': '\x1b[0;31m  roles:\x1b[0m', 'start_line': 13, 'end_line': 14, 'runner_ident': 'fb9f68b9-6729-4acc-ae16-eff5110d29c0', 'created': '2026-08-15T18:24:08.054039+00:00'}
+2026-08-15T18:24:08.093941+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '9b894856-d55c-4429-8c39-cae9cd770094', 'counter': 15, 'stdout': '\x1b[0;31m    - phpserver\x1b[0m', 'start_line': 14, 'end_line': 15, 'runner_ident': 'fb9f68b9-6729-4acc-ae16-eff5110d29c0', 'created': '2026-08-15T18:24:08.054070+00:00'}
+2026-08-15T18:24:08.100825+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'e860ca35-2799-4a30-a21d-7210f6cd4cb2', 'counter': 16, 'stdout': '\x1b[0;31m      ^ here\x1b[0m', 'start_line': 15, 'end_line': 16, 'runner_ident': 'fb9f68b9-6729-4acc-ae16-eff5110d29c0', 'created': '2026-08-15T18:24:08.054099+00:00'}
+2026-08-15T18:24:44.509292+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '15bb9294-4582-4b6d-a255-d65e0eb3de54', 'counter': 1, 'stdout': '/usr/lib64/python3.12/site-packages/cryptography/hazmat/backends/openssl/backend.py:8: CryptographyDeprecationWarning: You are using OpenSSL < 3.0. Support for OpenSSL < 3.0 is deprecated and will be removed in the next release. Please upgrade to OpenSSL 3.0 or later.', 'start_line': 0, 'end_line': 1, 'runner_ident': '78629ec4-e7d3-4265-850f-25262c1284f4', 'created': '2026-08-15T18:24:44.506315+00:00'}
+2026-08-15T18:24:44.512455+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '84a27ed4-a53b-4353-b886-35a6ae620333', 'counter': 2, 'stdout': '  from cryptography.hazmat.bindings.openssl import binding', 'start_line': 1, 'end_line': 2, 'runner_ident': '78629ec4-e7d3-4265-850f-25262c1284f4', 'created': '2026-08-15T18:24:44.507272+00:00'}
+2026-08-15T18:24:44.740124+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'e63453e3-c089-4c2f-baa4-c72cf4a86a53', 'counter': 3, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/pkey.py:82: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 2, 'end_line': 3, 'runner_ident': '78629ec4-e7d3-4265-850f-25262c1284f4', 'created': '2026-08-15T18:24:44.734415+00:00'}
+2026-08-15T18:24:44.742532+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'be1e84ea-430b-438e-b2c0-0f2edbb483c9', 'counter': 4, 'stdout': '  "cipher": algorithms.TripleDES,', 'start_line': 3, 'end_line': 4, 'runner_ident': '78629ec4-e7d3-4265-850f-25262c1284f4', 'created': '2026-08-15T18:24:44.734579+00:00'}
+2026-08-15T18:24:44.888073+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '26068a43-1d70-49bd-960b-10eb82a05ac2', 'counter': 5, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/transport.py:243: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 4, 'end_line': 5, 'runner_ident': '78629ec4-e7d3-4265-850f-25262c1284f4', 'created': '2026-08-15T18:24:44.880146+00:00'}
+2026-08-15T18:24:44.895701+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '2d9ce932-5ffd-4aef-80a7-485cbc1bd45c', 'counter': 6, 'stdout': '  "class": algorithms.TripleDES,', 'start_line': 5, 'end_line': 6, 'runner_ident': '78629ec4-e7d3-4265-850f-25262c1284f4', 'created': '2026-08-15T18:24:44.880471+00:00'}
+2026-08-15T18:24:46.392847+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '595918db-981c-41d1-996f-60c613d9a848', 'counter': 7, 'stdout': "\x1b[0;31mERROR! the role 'phpserver' was not found in /workspaces/example/playbooks/roles:/workspaces/example/roles:/workspaces/example/playbooks\x1b[0m", 'start_line': 6, 'end_line': 7, 'runner_ident': '78629ec4-e7d3-4265-850f-25262c1284f4', 'created': '2026-08-15T18:24:46.382104+00:00'}
+2026-08-15T18:24:46.396775+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '9d7c75b2-ebed-41eb-989c-a9b379fca3ea', 'counter': 8, 'stdout': '\x1b[0;31m\x1b[0m', 'start_line': 7, 'end_line': 8, 'runner_ident': '78629ec4-e7d3-4265-850f-25262c1284f4', 'created': '2026-08-15T18:24:46.382319+00:00'}
+2026-08-15T18:24:46.400537+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'c3ba3eab-95c3-451c-9ab4-7d5026dfbb7c', 'counter': 9, 'stdout': "\x1b[0;31mThe error appears to be in '/workspaces/example/playbooks/roles.yml': line 12, column 7, but may\x1b[0m", 'start_line': 8, 'end_line': 9, 'runner_ident': '78629ec4-e7d3-4265-850f-25262c1284f4', 'created': '2026-08-15T18:24:46.382385+00:00'}
+2026-08-15T18:24:46.402855+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '6af81665-4a1d-4eec-9530-2e35975eba64', 'counter': 10, 'stdout': '\x1b[0;31mbe elsewhere in the file depending on the exact syntax problem.\x1b[0m', 'start_line': 9, 'end_line': 10, 'runner_ident': '78629ec4-e7d3-4265-850f-25262c1284f4', 'created': '2026-08-15T18:24:46.382433+00:00'}
+2026-08-15T18:24:46.405122+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'a1c98d7d-d609-439a-825a-67830fa29e9f', 'counter': 11, 'stdout': '\x1b[0;31m\x1b[0m', 'start_line': 10, 'end_line': 11, 'runner_ident': '78629ec4-e7d3-4265-850f-25262c1284f4', 'created': '2026-08-15T18:24:46.382481+00:00'}
+2026-08-15T18:24:46.407095+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '31af8379-ecfe-4331-b321-ee4bfc84b8d4', 'counter': 12, 'stdout': '\x1b[0;31mThe offending line appears to be:\x1b[0m', 'start_line': 11, 'end_line': 12, 'runner_ident': '78629ec4-e7d3-4265-850f-25262c1284f4', 'created': '2026-08-15T18:24:46.382551+00:00'}
+2026-08-15T18:24:46.411216+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'eb23aa8f-d4ba-4292-9041-1b89d7a3e0b8', 'counter': 13, 'stdout': '\x1b[0;31m\x1b[0m', 'start_line': 12, 'end_line': 13, 'runner_ident': '78629ec4-e7d3-4265-850f-25262c1284f4', 'created': '2026-08-15T18:24:46.382694+00:00'}
+2026-08-15T18:24:46.416814+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'c4010fa3-1c42-40b1-8e97-c56c73decedb', 'counter': 14, 'stdout': '\x1b[0;31m  roles:\x1b[0m', 'start_line': 13, 'end_line': 14, 'runner_ident': '78629ec4-e7d3-4265-850f-25262c1284f4', 'created': '2026-08-15T18:24:46.382750+00:00'}
+2026-08-15T18:24:46.421654+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '8b91978b-8278-4bea-8c77-67827828ad5b', 'counter': 15, 'stdout': '\x1b[0;31m    - phpserver\x1b[0m', 'start_line': 14, 'end_line': 15, 'runner_ident': '78629ec4-e7d3-4265-850f-25262c1284f4', 'created': '2026-08-15T18:24:46.382793+00:00'}
+2026-08-15T18:24:46.422965+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'ae3b5dd9-3a2d-483e-bede-a80a42bb3d89', 'counter': 16, 'stdout': '\x1b[0;31m      ^ here\x1b[0m', 'start_line': 15, 'end_line': 16, 'runner_ident': '78629ec4-e7d3-4265-850f-25262c1284f4', 'created': '2026-08-15T18:24:46.382829+00:00'}
+2026-08-15T18:25:29.772753+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '00f6915d-6650-41dd-a633-35d78a677865', 'counter': 1, 'stdout': '/usr/lib64/python3.12/site-packages/cryptography/hazmat/backends/openssl/backend.py:8: CryptographyDeprecationWarning: You are using OpenSSL < 3.0. Support for OpenSSL < 3.0 is deprecated and will be removed in the next release. Please upgrade to OpenSSL 3.0 or later.', 'start_line': 0, 'end_line': 1, 'runner_ident': 'c8b3e97b-1989-4acd-8341-807426d3faef', 'created': '2026-08-15T18:25:29.767492+00:00'}
+2026-08-15T18:25:29.775573+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'ef59d863-bd12-424b-89c7-7a0b6ceb2f0d', 'counter': 2, 'stdout': '  from cryptography.hazmat.bindings.openssl import binding', 'start_line': 1, 'end_line': 2, 'runner_ident': 'c8b3e97b-1989-4acd-8341-807426d3faef', 'created': '2026-08-15T18:25:29.767835+00:00'}
+2026-08-15T18:25:29.952766+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '3dbc4601-38e5-4e01-bcde-46b4d53a4920', 'counter': 3, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/pkey.py:82: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 2, 'end_line': 3, 'runner_ident': 'c8b3e97b-1989-4acd-8341-807426d3faef', 'created': '2026-08-15T18:25:29.946328+00:00'}
+2026-08-15T18:25:29.955782+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '5fd5547d-2eb1-448d-a9c2-0b4e6fd309ca', 'counter': 4, 'stdout': '  "cipher": algorithms.TripleDES,', 'start_line': 3, 'end_line': 4, 'runner_ident': 'c8b3e97b-1989-4acd-8341-807426d3faef', 'created': '2026-08-15T18:25:29.946760+00:00'}
+2026-08-15T18:25:30.051583+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'bf2e55e3-71e9-40f9-9ec9-4122b29e7bc0', 'counter': 5, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/transport.py:243: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 4, 'end_line': 5, 'runner_ident': 'c8b3e97b-1989-4acd-8341-807426d3faef', 'created': '2026-08-15T18:25:30.045293+00:00'}
+2026-08-15T18:25:30.054977+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '4c55e3fc-8d42-4276-bcaf-af2618081b91', 'counter': 6, 'stdout': '  "class": algorithms.TripleDES,', 'start_line': 5, 'end_line': 6, 'runner_ident': 'c8b3e97b-1989-4acd-8341-807426d3faef', 'created': '2026-08-15T18:25:30.045492+00:00'}
+2026-08-15T18:25:31.789008+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'f52124e5-f031-4c0c-ab87-0d9b0c1e33a8', 'counter': 7, 'stdout': '\x1b[1;35m[WARNING]: Could not match supplied host pattern, ignoring: balancer\x1b[0m', 'start_line': 6, 'end_line': 7, 'runner_ident': 'c8b3e97b-1989-4acd-8341-807426d3faef', 'created': '2026-08-15T18:25:31.783397+00:00'}
+2026-08-15T18:25:31.791755+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '5c0f7ec6-b5a2-44b0-bcc4-62bb53d1694e', 'counter': 8, 'stdout': '\x1b[1;35m[WARNING]: Could not match supplied host pattern, ignoring: phpserver\x1b[0m', 'start_line': 7, 'end_line': 8, 'runner_ident': 'c8b3e97b-1989-4acd-8341-807426d3faef', 'created': '2026-08-15T18:25:31.784817+00:00'}
+2026-08-15T18:25:31.795390+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'e7e51164-7ba5-4e8d-afbf-348792692a0f', 'counter': 9, 'stdout': '', 'start_line': 8, 'end_line': 9, 'runner_ident': 'c8b3e97b-1989-4acd-8341-807426d3faef', 'created': '2026-08-15T18:25:31.785739+00:00'}
+2026-08-15T18:25:31.799074+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '786fc6a7-2d51-49f8-9a36-84f9328e92a8', 'counter': 10, 'stdout': 'playbook: /workspaces/example/playbooks/roles.yml', 'start_line': 9, 'end_line': 10, 'runner_ident': 'c8b3e97b-1989-4acd-8341-807426d3faef', 'created': '2026-08-15T18:25:31.786209+00:00'}
+2026-08-15T18:26:25.734948+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '6e74e63d-ab86-46fa-ad56-e3c0a4b7cb80', 'counter': 1, 'stdout': '/usr/lib64/python3.12/site-packages/cryptography/hazmat/backends/openssl/backend.py:8: CryptographyDeprecationWarning: You are using OpenSSL < 3.0. Support for OpenSSL < 3.0 is deprecated and will be removed in the next release. Please upgrade to OpenSSL 3.0 or later.', 'start_line': 0, 'end_line': 1, 'runner_ident': 'a72f8aac-602e-4cab-b13b-b8151c467d55', 'created': '2026-08-15T18:26:25.729691+00:00'}
+2026-08-15T18:26:25.738711+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'cf1ea717-488a-4a8b-9266-ea460c534195', 'counter': 2, 'stdout': '  from cryptography.hazmat.bindings.openssl import binding', 'start_line': 1, 'end_line': 2, 'runner_ident': 'a72f8aac-602e-4cab-b13b-b8151c467d55', 'created': '2026-08-15T18:26:25.729983+00:00'}
+2026-08-15T18:26:25.910385+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'c5a2cddc-436a-4fa1-96cd-44d3feb0cac4', 'counter': 3, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/pkey.py:82: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 2, 'end_line': 3, 'runner_ident': 'a72f8aac-602e-4cab-b13b-b8151c467d55', 'created': '2026-08-15T18:26:25.902860+00:00'}
+2026-08-15T18:26:25.913300+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '2a43b321-d2fc-43a9-bc9e-8c314f05695d', 'counter': 4, 'stdout': '  "cipher": algorithms.TripleDES,', 'start_line': 3, 'end_line': 4, 'runner_ident': 'a72f8aac-602e-4cab-b13b-b8151c467d55', 'created': '2026-08-15T18:26:25.903061+00:00'}
+2026-08-15T18:26:26.069957+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '00ed3acb-03f3-4553-9c4c-f9da1aa89225', 'counter': 5, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/transport.py:243: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 4, 'end_line': 5, 'runner_ident': 'a72f8aac-602e-4cab-b13b-b8151c467d55', 'created': '2026-08-15T18:26:26.065712+00:00'}
+2026-08-15T18:26:26.072071+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '9b2fdd4f-bcc5-465e-8be4-3b1163a5d170', 'counter': 6, 'stdout': '  "class": algorithms.TripleDES,', 'start_line': 5, 'end_line': 6, 'runner_ident': 'a72f8aac-602e-4cab-b13b-b8151c467d55', 'created': '2026-08-15T18:26:26.066474+00:00'}
+2026-08-15T18:26:27.899706+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '68ef7502-0a5b-45ee-adb3-4cae6594720a', 'counter': 7, 'stdout': '', 'start_line': 6, 'end_line': 7, 'runner_ident': 'a72f8aac-602e-4cab-b13b-b8151c467d55', 'created': '2026-08-15T18:26:27.890126+00:00'}
+2026-08-15T18:26:27.901856+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'f62d298b-f948-4d51-8f1c-969d31321921', 'counter': 8, 'stdout': 'playbook: /workspaces/example/playbooks/roles.yml', 'start_line': 7, 'end_line': 8, 'runner_ident': 'a72f8aac-602e-4cab-b13b-b8151c467d55', 'created': '2026-08-15T18:26:27.890602+00:00'}
+2026-08-15T18:26:46.760645+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'd4c45023-6646-4ba7-81be-7879ca44897d', 'counter': 1, 'stdout': '/usr/lib64/python3.12/site-packages/cryptography/hazmat/backends/openssl/backend.py:8: CryptographyDeprecationWarning: You are using OpenSSL < 3.0. Support for OpenSSL < 3.0 is deprecated and will be removed in the next release. Please upgrade to OpenSSL 3.0 or later.', 'start_line': 0, 'end_line': 1, 'runner_ident': '74dba42d-d422-4025-adaf-239e65391c73', 'created': '2026-08-15T18:26:46.751273+00:00'}
+2026-08-15T18:26:46.765527+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '37b7cfcb-5f78-4dc1-9cfc-c41d02ff1fc2', 'counter': 2, 'stdout': '  from cryptography.hazmat.bindings.openssl import binding', 'start_line': 1, 'end_line': 2, 'runner_ident': '74dba42d-d422-4025-adaf-239e65391c73', 'created': '2026-08-15T18:26:46.751853+00:00'}
+2026-08-15T18:26:46.991955+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '49ed41c4-f17d-4ad8-9cf1-10091c071df7', 'counter': 3, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/pkey.py:82: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 2, 'end_line': 3, 'runner_ident': '74dba42d-d422-4025-adaf-239e65391c73', 'created': '2026-08-15T18:26:46.982027+00:00'}
+2026-08-15T18:26:46.993908+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'f684def9-2464-4027-b2e7-10dfdaf81dcb', 'counter': 4, 'stdout': '  "cipher": algorithms.TripleDES,', 'start_line': 3, 'end_line': 4, 'runner_ident': '74dba42d-d422-4025-adaf-239e65391c73', 'created': '2026-08-15T18:26:46.982238+00:00'}
+2026-08-15T18:26:47.117379+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '980624c8-2148-4f3c-85bc-d09373b12560', 'counter': 5, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/transport.py:243: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 4, 'end_line': 5, 'runner_ident': '74dba42d-d422-4025-adaf-239e65391c73', 'created': '2026-08-15T18:26:47.112987+00:00'}
+2026-08-15T18:26:47.118331+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '21ec1371-bc8a-4574-affa-7e11115efb77', 'counter': 6, 'stdout': '  "class": algorithms.TripleDES,', 'start_line': 5, 'end_line': 6, 'runner_ident': '74dba42d-d422-4025-adaf-239e65391c73', 'created': '2026-08-15T18:26:47.113214+00:00'}
+2026-08-15T18:28:31.095173+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '6511248e-ac24-4969-a63b-54522101177d', 'counter': 1, 'stdout': '/usr/lib64/python3.12/site-packages/cryptography/hazmat/backends/openssl/backend.py:8: CryptographyDeprecationWarning: You are using OpenSSL < 3.0. Support for OpenSSL < 3.0 is deprecated and will be removed in the next release. Please upgrade to OpenSSL 3.0 or later.', 'start_line': 0, 'end_line': 1, 'runner_ident': 'ed2b56a8-f105-4355-9585-b2974be2559e', 'created': '2026-08-15T18:28:31.085602+00:00'}
+2026-08-15T18:28:31.097230+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'cb0f534e-ffa2-415c-82fa-17e1314cffbb', 'counter': 2, 'stdout': '  from cryptography.hazmat.bindings.openssl import binding', 'start_line': 1, 'end_line': 2, 'runner_ident': 'ed2b56a8-f105-4355-9585-b2974be2559e', 'created': '2026-08-15T18:28:31.085872+00:00'}
+2026-08-15T18:28:31.312374+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '5b04e90d-437a-4f55-a732-1d6fb9d0e069', 'counter': 3, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/pkey.py:82: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 2, 'end_line': 3, 'runner_ident': 'ed2b56a8-f105-4355-9585-b2974be2559e', 'created': '2026-08-15T18:28:31.302885+00:00'}
+2026-08-15T18:28:31.314122+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '62ffdc43-9ad6-46a8-95e3-e850d7d23c62', 'counter': 4, 'stdout': '  "cipher": algorithms.TripleDES,', 'start_line': 3, 'end_line': 4, 'runner_ident': 'ed2b56a8-f105-4355-9585-b2974be2559e', 'created': '2026-08-15T18:28:31.303361+00:00'}
+2026-08-15T18:28:31.437626+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'c3550957-37bf-48fd-b550-5bc8296fa02e', 'counter': 5, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/transport.py:243: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 4, 'end_line': 5, 'runner_ident': 'ed2b56a8-f105-4355-9585-b2974be2559e', 'created': '2026-08-15T18:28:31.429606+00:00'}
+2026-08-15T18:28:31.439788+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '120af28b-8d84-408a-bc37-13ffa4d64fbe', 'counter': 6, 'stdout': '  "class": algorithms.TripleDES,', 'start_line': 5, 'end_line': 6, 'runner_ident': 'ed2b56a8-f105-4355-9585-b2974be2559e', 'created': '2026-08-15T18:28:31.429829+00:00'}
+2026-08-15T18:29:46.600657+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '27bb3194-28f2-42e7-b988-b34c67e91910', 'counter': 1, 'stdout': '/usr/lib64/python3.12/site-packages/cryptography/hazmat/backends/openssl/backend.py:8: CryptographyDeprecationWarning: You are using OpenSSL < 3.0. Support for OpenSSL < 3.0 is deprecated and will be removed in the next release. Please upgrade to OpenSSL 3.0 or later.', 'start_line': 0, 'end_line': 1, 'runner_ident': '1849d44c-edd9-4ec9-8efc-0c72fb2eca74', 'created': '2026-08-15T18:29:46.592543+00:00'}
+2026-08-15T18:29:46.710655+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '590ccdd5-09da-41ea-b170-d2bcb9cb380c', 'counter': 2, 'stdout': '  from cryptography.hazmat.bindings.openssl import binding', 'start_line': 1, 'end_line': 2, 'runner_ident': '1849d44c-edd9-4ec9-8efc-0c72fb2eca74', 'created': '2026-08-15T18:29:46.593439+00:00'}
+2026-08-15T18:29:46.713737+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'c0c75458-678e-44c4-b361-23b27b93a67f', 'counter': 3, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/pkey.py:82: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 2, 'end_line': 3, 'runner_ident': '1849d44c-edd9-4ec9-8efc-0c72fb2eca74', 'created': '2026-08-15T18:29:46.625754+00:00'}
+2026-08-15T18:29:46.716594+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'bb16fb1b-d8c5-4983-8e68-5c56fd6c16f6', 'counter': 4, 'stdout': '  "cipher": algorithms.TripleDES,', 'start_line': 3, 'end_line': 4, 'runner_ident': '1849d44c-edd9-4ec9-8efc-0c72fb2eca74', 'created': '2026-08-15T18:29:46.625922+00:00'}
+2026-08-15T18:29:46.718438+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '2e9131cb-4dd1-4752-aca1-4d925a70fad2', 'counter': 5, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/transport.py:243: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 4, 'end_line': 5, 'runner_ident': '1849d44c-edd9-4ec9-8efc-0c72fb2eca74', 'created': '2026-08-15T18:29:46.697549+00:00'}
+2026-08-15T18:29:46.720555+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '0465ee78-8a55-4405-abed-4a1c09e9823a', 'counter': 6, 'stdout': '  "class": algorithms.TripleDES,', 'start_line': 5, 'end_line': 6, 'runner_ident': '1849d44c-edd9-4ec9-8efc-0c72fb2eca74', 'created': '2026-08-15T18:29:46.697710+00:00'}
+2026-08-15T18:30:15.443443+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '127acb13-88d4-44aa-a08c-e75e76323849', 'counter': 17, 'stdout': "\x1b[0;31mERROR! The requested handler 'Restart HAProxy' was not found in either the main handlers list nor in the listening handlers list\x1b[0m", 'start_line': 16, 'end_line': 17, 'runner_ident': '1849d44c-edd9-4ec9-8efc-0c72fb2eca74', 'created': '2026-08-15T18:30:15.434057+00:00'}
+2026-08-15T18:30:58.687705+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'dfce2b1f-9ece-4bb6-afcb-0e72cf3a1509', 'counter': 1, 'stdout': '/usr/lib64/python3.12/site-packages/cryptography/hazmat/backends/openssl/backend.py:8: CryptographyDeprecationWarning: You are using OpenSSL < 3.0. Support for OpenSSL < 3.0 is deprecated and will be removed in the next release. Please upgrade to OpenSSL 3.0 or later.', 'start_line': 0, 'end_line': 1, 'runner_ident': 'd798490c-2043-4e2b-8ad6-2c4daef86e50', 'created': '2026-08-15T18:30:58.678090+00:00'}
+2026-08-15T18:30:58.690432+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'b10c917c-a9cd-4215-a1ac-20cb66edea9a', 'counter': 2, 'stdout': '  from cryptography.hazmat.bindings.openssl import binding', 'start_line': 1, 'end_line': 2, 'runner_ident': 'd798490c-2043-4e2b-8ad6-2c4daef86e50', 'created': '2026-08-15T18:30:58.678705+00:00'}
+2026-08-15T18:30:58.877453+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '42ccbfee-a6f3-410e-8ed5-e9ac1a84394d', 'counter': 3, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/pkey.py:82: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 2, 'end_line': 3, 'runner_ident': 'd798490c-2043-4e2b-8ad6-2c4daef86e50', 'created': '2026-08-15T18:30:58.873997+00:00'}
+2026-08-15T18:30:58.942611+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '1e788545-78b4-466b-a972-2a523404b618', 'counter': 4, 'stdout': '  "cipher": algorithms.TripleDES,', 'start_line': 3, 'end_line': 4, 'runner_ident': 'd798490c-2043-4e2b-8ad6-2c4daef86e50', 'created': '2026-08-15T18:30:58.874146+00:00'}
+2026-08-15T18:30:58.945466+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '2a60d345-6664-4047-bb52-f4913b65bcc2', 'counter': 5, 'stdout': '/usr/local/lib/python3.12/site-packages/paramiko/transport.py:243: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.', 'start_line': 4, 'end_line': 5, 'runner_ident': 'd798490c-2043-4e2b-8ad6-2c4daef86e50', 'created': '2026-08-15T18:30:58.941689+00:00'}
+2026-08-15T18:30:58.947992+00:00 CRITICAL 'ansible_navigator.actions.run_playbook._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '6d2b9fe2-bf73-416d-8bc8-279255fbc3d5', 'counter': 6, 'stdout': '  "class": algorithms.TripleDES,', 'start_line': 5, 'end_line': 6, 'runner_ident': 'd798490c-2043-4e2b-8ad6-2c4daef86e50', 'created': '2026-08-15T18:30:58.941845+00:00'}

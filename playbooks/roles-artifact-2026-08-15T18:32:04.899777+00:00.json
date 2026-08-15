@@ -1,0 +1,3036 @@
+{
+    "plays": [
+        {
+            "__play_name": "use the balancer role on balancer hosts",
+            "name": "use the balancer role on balancer hosts",
+            "pattern": "balancer",
+            "play": "use the balancer role on balancer hosts",
+            "play_pattern": "balancer",
+            "play_uuid": "4a019e07-d0b3-60c0-61cc-000000000002",
+            "playbook": "/workspaces/example/playbooks/roles.yml",
+            "playbook_uuid": "8eae7632-6e51-4fdc-bc01-c426303636c6",
+            "tasks": [
+                {
+                    "__changed": false,
+                    "__duration": "8s",
+                    "__host": "serverb",
+                    "__number": 0,
+                    "__result": "Ok",
+                    "__task": "Gathering Facts",
+                    "__task_action": "gather_facts",
+                    "duration": 7.513655,
+                    "end": "2026-08-15T18:31:07.997677+00:00",
+                    "event_loop": null,
+                    "host": "serverb",
+                    "play": "use the balancer role on balancer hosts",
+                    "play_pattern": "balancer",
+                    "play_uuid": "4a019e07-d0b3-60c0-61cc-000000000002",
+                    "playbook": "/workspaces/example/playbooks/roles.yml",
+                    "playbook_uuid": "8eae7632-6e51-4fdc-bc01-c426303636c6",
+                    "remote_addr": "serverb",
+                    "res": {
+                        "_ansible_no_log": false,
+                        "_ansible_verbose_override": true,
+                        "ansible_facts": {
+                            "ansible_all_ipv4_addresses": [
+                                "192.168.29.35"
+                            ],
+                            "ansible_all_ipv6_addresses": [
+                                "2405:201:c04f:e851:a00:27ff:fe78:b191",
+                                "fe80::a00:27ff:fe78:b191"
+                            ],
+                            "ansible_apparmor": {
+                                "status": "disabled"
+                            },
+                            "ansible_architecture": "x86_64",
+                            "ansible_bios_date": "12/01/2006",
+                            "ansible_bios_vendor": "innotek GmbH",
+                            "ansible_bios_version": "VirtualBox",
+                            "ansible_board_asset_tag": "NA",
+                            "ansible_board_name": "VirtualBox",
+                            "ansible_board_serial": "0",
+                            "ansible_board_vendor": "Oracle Corporation",
+                            "ansible_board_version": "1.2",
+                            "ansible_chassis_asset_tag": "NA",
+                            "ansible_chassis_serial": "NA",
+                            "ansible_chassis_vendor": "Oracle Corporation",
+                            "ansible_chassis_version": "NA",
+                            "ansible_cmdline": {
+                                "BOOT_IMAGE": "(hd0,gpt2)/vmlinuz-6.12.0-211.16.1.el10_2.x86_64",
+                                "crashkernel": "2G-64G:256M,64G-:512M",
+                                "quiet": true,
+                                "rd.lvm.lv": "rhel/swap",
+                                "resume": "UUID=cca3e41c-be87-4c97-a1f7-5fc01e24c3ea",
+                                "rhgb": true,
+                                "ro": true,
+                                "root": "/dev/mapper/rhel-root"
+                            },
+                            "ansible_date_time": {
+                                "date": "2026-08-16",
+                                "day": "16",
+                                "epoch": "1786818668",
+                                "epoch_int": "1786818668",
+                                "hour": "00",
+                                "iso8601": "2026-08-15T18:31:08Z",
+                                "iso8601_basic": "20260816T000108127266",
+                                "iso8601_basic_short": "20260816T000108",
+                                "iso8601_micro": "2026-08-15T18:31:08.127266Z",
+                                "minute": "01",
+                                "month": "08",
+                                "second": "08",
+                                "time": "00:01:08",
+                                "tz": "IST",
+                                "tz_dst": "IST",
+                                "tz_offset": "+0530",
+                                "weekday": "Sunday",
+                                "weekday_number": "0",
+                                "weeknumber": "32",
+                                "year": "2026"
+                            },
+                            "ansible_default_ipv4": {
+                                "address": "192.168.29.35",
+                                "alias": "enp0s3",
+                                "broadcast": "192.168.29.255",
+                                "gateway": "192.168.29.1",
+                                "interface": "enp0s3",
+                                "macaddress": "08:00:27:78:b1:91",
+                                "mtu": 1500,
+                                "netmask": "255.255.255.0",
+                                "network": "192.168.29.0",
+                                "prefix": "24",
+                                "type": "ether"
+                            },
+                            "ansible_default_ipv6": {
+                                "address": "2405:201:c04f:e851:a00:27ff:fe78:b191",
+                                "gateway": "fe80::3249:50ff:fe26:ac7a",
+                                "interface": "enp0s3",
+                                "macaddress": "08:00:27:78:b1:91",
+                                "mtu": 1500,
+                                "prefix": "64",
+                                "scope": "global",
+                                "type": "ether"
+                            },
+                            "ansible_device_links": {
+                                "ids": {
+                                    "dm-0": [
+                                        "dm-name-rhel-root",
+                                        "dm-uuid-LVM-vpxIjXDF5Z99RCOCPyLe9TYPP1eoklVYHEVxcTFG9E4gK3LUjgbF0AEDJ0wvBnHl"
+                                    ],
+                                    "dm-1": [
+                                        "dm-name-rhel-swap",
+                                        "dm-uuid-LVM-vpxIjXDF5Z99RCOCPyLe9TYPP1eoklVYbnHbKZbK3YSenWRfM3vnRnkjOT6xgYoA"
+                                    ],
+                                    "dm-2": [
+                                        "dm-name-research-data",
+                                        "dm-uuid-LVM-i147Vcjfwj3ehaoVsGaGvVjbZkgaVI04XKqqboI3XfRTR20Wk71qzMZ35psx6fjx"
+                                    ],
+                                    "sda": [
+                                        "ata-VBOX_HARDDISK_VB9524d939-b5b48e8c"
+                                    ],
+                                    "sda1": [
+                                        "ata-VBOX_HARDDISK_VB9524d939-b5b48e8c-part1"
+                                    ],
+                                    "sda2": [
+                                        "ata-VBOX_HARDDISK_VB9524d939-b5b48e8c-part2"
+                                    ],
+                                    "sda3": [
+                                        "ata-VBOX_HARDDISK_VB9524d939-b5b48e8c-part3",
+                                        "lvm-pv-uuid-enqHDB-GkEx-oqXB-7C0e-u74a-1GBw-8LjJbW"
+                                    ],
+                                    "sdb": [
+                                        "ata-VBOX_HARDDISK_VBc52a7e8c-e3f72aaa"
+                                    ],
+                                    "sdb1": [
+                                        "ata-VBOX_HARDDISK_VBc52a7e8c-e3f72aaa-part1",
+                                        "lvm-pv-uuid-eGLXdt-kh8H-2Nc1-4Jl6-4vYi-CdP2-DMaj9Q"
+                                    ],
+                                    "sdc": [
+                                        "ata-VBOX_HARDDISK_VBf1507095-34a9e71e"
+                                    ],
+                                    "sdc1": [
+                                        "ata-VBOX_HARDDISK_VBf1507095-34a9e71e-part1",
+                                        "lvm-pv-uuid-T4NPHE-J0p7-Ik0G-xdKN-fwa4-qBWH-dtEbjK"
+                                    ],
+                                    "sr0": [
+                                        "ata-VBOX_CD-ROM_VB0-01f003f6"
+                                    ]
+                                },
+                                "labels": {
+                                    "sr0": [
+                                        "VBox_GAs_7.2.12"
+                                    ]
+                                },
+                                "masters": {
+                                    "sda3": [
+                                        "dm-0",
+                                        "dm-1"
+                                    ],
+                                    "sdc1": [
+                                        "dm-2"
+                                    ]
+                                },
+                                "uuids": {
+                                    "dm-0": [
+                                        "c9ed5ff1-aa87-4aab-92c2-23f783994800"
+                                    ],
+                                    "dm-1": [
+                                        "cca3e41c-be87-4c97-a1f7-5fc01e24c3ea"
+                                    ],
+                                    "dm-2": [
+                                        "aa8bd0e7-a068-49df-8f70-8383df76051b"
+                                    ],
+                                    "sda2": [
+                                        "3016dd7f-2cd2-43ce-be69-ca91401613fa"
+                                    ],
+                                    "sr0": [
+                                        "2026-06-26-14-53-14-23"
+                                    ]
+                                }
+                            },
+                            "ansible_devices": {
+                                "dm-0": {
+                                    "holders": [],
+                                    "host": "",
+                                    "links": {
+                                        "ids": [
+                                            "dm-name-rhel-root",
+                                            "dm-uuid-LVM-vpxIjXDF5Z99RCOCPyLe9TYPP1eoklVYHEVxcTFG9E4gK3LUjgbF0AEDJ0wvBnHl"
+                                        ],
+                                        "labels": [],
+                                        "masters": [],
+                                        "uuids": [
+                                            "c9ed5ff1-aa87-4aab-92c2-23f783994800"
+                                        ]
+                                    },
+                                    "model": null,
+                                    "partitions": {},
+                                    "removable": "0",
+                                    "rotational": "1",
+                                    "sas_address": null,
+                                    "sas_device_handle": null,
+                                    "scheduler_mode": "",
+                                    "sectors": "35643392",
+                                    "sectorsize": "512",
+                                    "size": "17.00 GB",
+                                    "support_discard": "512",
+                                    "vendor": null,
+                                    "virtual": 1
+                                },
+                                "dm-1": {
+                                    "holders": [],
+                                    "host": "",
+                                    "links": {
+                                        "ids": [
+                                            "dm-name-rhel-swap",
+                                            "dm-uuid-LVM-vpxIjXDF5Z99RCOCPyLe9TYPP1eoklVYbnHbKZbK3YSenWRfM3vnRnkjOT6xgYoA"
+                                        ],
+                                        "labels": [],
+                                        "masters": [],
+                                        "uuids": [
+                                            "cca3e41c-be87-4c97-a1f7-5fc01e24c3ea"
+                                        ]
+                                    },
+                                    "model": null,
+                                    "partitions": {},
+                                    "removable": "0",
+                                    "rotational": "1",
+                                    "sas_address": null,
+                                    "sas_device_handle": null,
+                                    "scheduler_mode": "",
+                                    "sectors": "4194304",
+                                    "sectorsize": "512",
+                                    "size": "2.00 GB",
+                                    "support_discard": "512",
+                                    "vendor": null,
+                                    "virtual": 1
+                                },
+                                "dm-2": {
+                                    "holders": [],
+                                    "host": "",
+                                    "links": {
+                                        "ids": [
+                                            "dm-name-research-data",
+                                            "dm-uuid-LVM-i147Vcjfwj3ehaoVsGaGvVjbZkgaVI04XKqqboI3XfRTR20Wk71qzMZ35psx6fjx"
+                                        ],
+                                        "labels": [],
+                                        "masters": [],
+                                        "uuids": [
+                                            "aa8bd0e7-a068-49df-8f70-8383df76051b"
+                                        ]
+                                    },
+                                    "model": null,
+                                    "partitions": {},
+                                    "removable": "0",
+                                    "rotational": "1",
+                                    "sas_address": null,
+                                    "sas_device_handle": null,
+                                    "scheduler_mode": "",
+                                    "sectors": "1638400",
+                                    "sectorsize": "512",
+                                    "size": "800.00 MB",
+                                    "support_discard": "512",
+                                    "vendor": null,
+                                    "virtual": 1
+                                },
+                                "sda": {
+                                    "holders": [],
+                                    "host": "SATA controller: Intel Corporation 82801HM/HEM (ICH8M/ICH8M-E) SATA Controller [AHCI mode] (rev 02)",
+                                    "links": {
+                                        "ids": [
+                                            "ata-VBOX_HARDDISK_VB9524d939-b5b48e8c"
+                                        ],
+                                        "labels": [],
+                                        "masters": [],
+                                        "uuids": []
+                                    },
+                                    "model": "VBOX HARDDISK",
+                                    "partitions": {
+                                        "sda1": {
+                                            "holders": [],
+                                            "links": {
+                                                "ids": [
+                                                    "ata-VBOX_HARDDISK_VB9524d939-b5b48e8c-part1"
+                                                ],
+                                                "labels": [],
+                                                "masters": [],
+                                                "uuids": []
+                                            },
+                                            "sectors": "2048",
+                                            "sectorsize": 512,
+                                            "size": "1.00 MB",
+                                            "start": "2048",
+                                            "uuid": null
+                                        },
+                                        "sda2": {
+                                            "holders": [],
+                                            "links": {
+                                                "ids": [
+                                                    "ata-VBOX_HARDDISK_VB9524d939-b5b48e8c-part2"
+                                                ],
+                                                "labels": [],
+                                                "masters": [],
+                                                "uuids": [
+                                                    "3016dd7f-2cd2-43ce-be69-ca91401613fa"
+                                                ]
+                                            },
+                                            "sectors": "2097152",
+                                            "sectorsize": 512,
+                                            "size": "1.00 GB",
+                                            "start": "4096",
+                                            "uuid": "3016dd7f-2cd2-43ce-be69-ca91401613fa"
+                                        },
+                                        "sda3": {
+                                            "holders": [
+                                                "rhel-swap",
+                                                "rhel-root"
+                                            ],
+                                            "links": {
+                                                "ids": [
+                                                    "ata-VBOX_HARDDISK_VB9524d939-b5b48e8c-part3",
+                                                    "lvm-pv-uuid-enqHDB-GkEx-oqXB-7C0e-u74a-1GBw-8LjJbW"
+                                                ],
+                                                "labels": [],
+                                                "masters": [
+                                                    "dm-0",
+                                                    "dm-1"
+                                                ],
+                                                "uuids": []
+                                            },
+                                            "sectors": "39839744",
+                                            "sectorsize": 512,
+                                            "size": "19.00 GB",
+                                            "start": "2101248",
+                                            "uuid": null
+                                        }
+                                    },
+                                    "removable": "0",
+                                    "rotational": "1",
+                                    "sas_address": null,
+                                    "sas_device_handle": null,
+                                    "scheduler_mode": "mq-deadline",
+                                    "sectors": "41943040",
+                                    "sectorsize": "512",
+                                    "size": "20.00 GB",
+                                    "support_discard": "512",
+                                    "vendor": "ATA",
+                                    "virtual": 1
+                                },
+                                "sdb": {
+                                    "holders": [],
+                                    "host": "SATA controller: Intel Corporation 82801HM/HEM (ICH8M/ICH8M-E) SATA Controller [AHCI mode] (rev 02)",
+                                    "links": {
+                                        "ids": [
+                                            "ata-VBOX_HARDDISK_VBc52a7e8c-e3f72aaa"
+                                        ],
+                                        "labels": [],
+                                        "masters": [],
+                                        "uuids": []
+                                    },
+                                    "model": "VBOX HARDDISK",
+                                    "partitions": {
+                                        "sdb1": {
+                                            "holders": [],
+                                            "links": {
+                                                "ids": [
+                                                    "ata-VBOX_HARDDISK_VBc52a7e8c-e3f72aaa-part1",
+                                                    "lvm-pv-uuid-eGLXdt-kh8H-2Nc1-4Jl6-4vYi-CdP2-DMaj9Q"
+                                                ],
+                                                "labels": [],
+                                                "masters": [],
+                                                "uuids": []
+                                            },
+                                            "sectors": "1021952",
+                                            "sectorsize": 512,
+                                            "size": "499.00 MB",
+                                            "start": "2048",
+                                            "uuid": null
+                                        }
+                                    },
+                                    "removable": "0",
+                                    "rotational": "1",
+                                    "sas_address": null,
+                                    "sas_device_handle": null,
+                                    "scheduler_mode": "mq-deadline",
+                                    "sectors": "4194304",
+                                    "sectorsize": "512",
+                                    "size": "2.00 GB",
+                                    "support_discard": "512",
+                                    "vendor": "ATA",
+                                    "virtual": 1
+                                },
+                                "sdc": {
+                                    "holders": [],
+                                    "host": "SATA controller: Intel Corporation 82801HM/HEM (ICH8M/ICH8M-E) SATA Controller [AHCI mode] (rev 02)",
+                                    "links": {
+                                        "ids": [
+                                            "ata-VBOX_HARDDISK_VBf1507095-34a9e71e"
+                                        ],
+                                        "labels": [],
+                                        "masters": [],
+                                        "uuids": []
+                                    },
+                                    "model": "VBOX HARDDISK",
+                                    "partitions": {
+                                        "sdc1": {
+                                            "holders": [
+                                                "research-data"
+                                            ],
+                                            "links": {
+                                                "ids": [
+                                                    "ata-VBOX_HARDDISK_VBf1507095-34a9e71e-part1",
+                                                    "lvm-pv-uuid-T4NPHE-J0p7-Ik0G-xdKN-fwa4-qBWH-dtEbjK"
+                                                ],
+                                                "labels": [],
+                                                "masters": [
+                                                    "dm-2"
+                                                ],
+                                                "uuids": []
+                                            },
+                                            "sectors": "2097152",
+                                            "sectorsize": 512,
+                                            "size": "1.00 GB",
+                                            "start": "2048",
+                                            "uuid": null
+                                        }
+                                    },
+                                    "removable": "0",
+                                    "rotational": "1",
+                                    "sas_address": null,
+                                    "sas_device_handle": null,
+                                    "scheduler_mode": "mq-deadline",
+                                    "sectors": "4194304",
+                                    "sectorsize": "512",
+                                    "size": "2.00 GB",
+                                    "support_discard": "512",
+                                    "vendor": "ATA",
+                                    "virtual": 1
+                                },
+                                "sr0": {
+                                    "holders": [],
+                                    "host": "IDE interface: Intel Corporation 82371AB/EB/MB PIIX4 IDE (rev 01)",
+                                    "links": {
+                                        "ids": [
+                                            "ata-VBOX_CD-ROM_VB0-01f003f6"
+                                        ],
+                                        "labels": [
+                                            "VBox_GAs_7.2.12"
+                                        ],
+                                        "masters": [],
+                                        "uuids": [
+                                            "2026-06-26-14-53-14-23"
+                                        ]
+                                    },
+                                    "model": "CD-ROM",
+                                    "partitions": {},
+                                    "removable": "1",
+                                    "rotational": "1",
+                                    "sas_address": null,
+                                    "sas_device_handle": null,
+                                    "scheduler_mode": "mq-deadline",
+                                    "sectors": "104468",
+                                    "sectorsize": "2048",
+                                    "size": "51.01 MB",
+                                    "support_discard": "2048",
+                                    "vendor": "VBOX",
+                                    "virtual": 1
+                                }
+                            },
+                            "ansible_distribution": "RedHat",
+                            "ansible_distribution_file_parsed": true,
+                            "ansible_distribution_file_path": "/etc/redhat-release",
+                            "ansible_distribution_file_search_string": "Red Hat",
+                            "ansible_distribution_file_variety": "RedHat",
+                            "ansible_distribution_major_version": "10",
+                            "ansible_distribution_release": "Coughlan",
+                            "ansible_distribution_version": "10.2",
+                            "ansible_dns": {
+                                "nameservers": [
+                                    "192.168.29.1",
+                                    "2405:201:c04f:e851::c0a8:1d01"
+                                ],
+                                "search": [
+                                    "example.com"
+                                ]
+                            },
+                            "ansible_domain": "example.com",
+                            "ansible_effective_group_id": 0,
+                            "ansible_effective_user_id": 0,
+                            "ansible_enp0s3": {
+                                "active": true,
+                                "device": "enp0s3",
+                                "features": {
+                                    "esp_hw_offload": "off [fixed]",
+                                    "esp_tx_csum_hw_offload": "off [fixed]",
+                                    "generic_receive_offload": "on",
+                                    "generic_segmentation_offload": "on",
+                                    "highdma": "on [fixed]",
+                                    "hsr_dup_offload": "off [fixed]",
+                                    "hsr_fwd_offload": "off [fixed]",
+                                    "hsr_tag_ins_offload": "off [fixed]",
+                                    "hsr_tag_rm_offload": "off [fixed]",
+                                    "hw_tc_offload": "off [fixed]",
+                                    "l2_fwd_offload": "off [fixed]",
+                                    "large_receive_offload": "off [fixed]",
+                                    "loopback": "off [fixed]",
+                                    "macsec_hw_offload": "off [fixed]",
+                                    "ntuple_filters": "off [fixed]",
+                                    "receive_hashing": "off [fixed]",
+                                    "rx_all": "off [fixed]",
+                                    "rx_checksumming": "on [fixed]",
+                                    "rx_fcs": "off [fixed]",
+                                    "rx_gro_hw": "on [fixed]",
+                                    "rx_gro_list": "off",
+                                    "rx_udp_gro_forwarding": "off",
+                                    "rx_udp_tunnel_port_offload": "off [fixed]",
+                                    "rx_vlan_filter": "on [fixed]",
+                                    "rx_vlan_offload": "off [fixed]",
+                                    "rx_vlan_stag_filter": "off [fixed]",
+                                    "rx_vlan_stag_hw_parse": "off [fixed]",
+                                    "scatter_gather": "on",
+                                    "tcp_segmentation_offload": "on",
+                                    "tls_hw_record": "off [fixed]",
+                                    "tls_hw_rx_offload": "off [fixed]",
+                                    "tls_hw_tx_offload": "off [fixed]",
+                                    "tx_checksum_fcoe_crc": "off [fixed]",
+                                    "tx_checksum_ip_generic": "on",
+                                    "tx_checksum_ipv4": "off [fixed]",
+                                    "tx_checksum_ipv6": "off [fixed]",
+                                    "tx_checksum_sctp": "off [fixed]",
+                                    "tx_checksumming": "on",
+                                    "tx_esp_segmentation": "off [fixed]",
+                                    "tx_fcoe_segmentation": "off [fixed]",
+                                    "tx_gre_csum_segmentation": "off [fixed]",
+                                    "tx_gre_segmentation": "off [fixed]",
+                                    "tx_gso_list": "off [fixed]",
+                                    "tx_gso_partial": "off [fixed]",
+                                    "tx_gso_robust": "on [fixed]",
+                                    "tx_ipxip4_segmentation": "off [fixed]",
+                                    "tx_ipxip6_segmentation": "off [fixed]",
+                                    "tx_nocache_copy": "off",
+                                    "tx_scatter_gather": "on",
+                                    "tx_scatter_gather_fraglist": "off [fixed]",
+                                    "tx_sctp_segmentation": "off [fixed]",
+                                    "tx_tcp6_segmentation": "on",
+                                    "tx_tcp_ecn_segmentation": "off [fixed]",
+                                    "tx_tcp_mangleid_segmentation": "off",
+                                    "tx_tcp_segmentation": "on",
+                                    "tx_tunnel_remcsum_segmentation": "off [fixed]",
+                                    "tx_udp_segmentation": "off [fixed]",
+                                    "tx_udp_tnl_csum_segmentation": "off [fixed]",
+                                    "tx_udp_tnl_segmentation": "off [fixed]",
+                                    "tx_vlan_offload": "off [fixed]",
+                                    "tx_vlan_stag_hw_insert": "off [fixed]",
+                                    "vlan_challenged": "off [fixed]"
+                                },
+                                "hw_timestamp_filters": [],
+                                "ipv4": {
+                                    "address": "192.168.29.35",
+                                    "broadcast": "192.168.29.255",
+                                    "netmask": "255.255.255.0",
+                                    "network": "192.168.29.0",
+                                    "prefix": "24"
+                                },
+                                "ipv6": [
+                                    {
+                                        "address": "2405:201:c04f:e851:a00:27ff:fe78:b191",
+                                        "prefix": "64",
+                                        "scope": "global"
+                                    },
+                                    {
+                                        "address": "fe80::a00:27ff:fe78:b191",
+                                        "prefix": "64",
+                                        "scope": "link"
+                                    }
+                                ],
+                                "macaddress": "08:00:27:78:b1:91",
+                                "module": "virtio_net",
+                                "mtu": 1500,
+                                "pciid": "virtio0",
+                                "promisc": false,
+                                "speed": -1,
+                                "timestamping": [],
+                                "type": "ether"
+                            },
+                            "ansible_fibre_channel_wwn": [],
+                            "ansible_fips": false,
+                            "ansible_form_factor": "Other",
+                            "ansible_fqdn": "serverb.example.com",
+                            "ansible_hostname": "serverb",
+                            "ansible_hostnqn": "nqn.2014-08.org.nvmexpress:uuid:23516964-1017-0148-b99e-2ad90a2cd475",
+                            "ansible_interfaces": [
+                                "enp0s3",
+                                "lo"
+                            ],
+                            "ansible_is_chroot": false,
+                            "ansible_iscsi_iqn": "",
+                            "ansible_kernel": "6.12.0-211.16.1.el10_2.x86_64",
+                            "ansible_kernel_version": "#1 SMP PREEMPT_DYNAMIC Mon May 18 10:23:57 EDT 2026",
+                            "ansible_lo": {
+                                "active": true,
+                                "device": "lo",
+                                "features": {
+                                    "esp_hw_offload": "off [fixed]",
+                                    "esp_tx_csum_hw_offload": "off [fixed]",
+                                    "generic_receive_offload": "on",
+                                    "generic_segmentation_offload": "on",
+                                    "highdma": "on [fixed]",
+                                    "hsr_dup_offload": "off [fixed]",
+                                    "hsr_fwd_offload": "off [fixed]",
+                                    "hsr_tag_ins_offload": "off [fixed]",
+                                    "hsr_tag_rm_offload": "off [fixed]",
+                                    "hw_tc_offload": "off [fixed]",
+                                    "l2_fwd_offload": "off [fixed]",
+                                    "large_receive_offload": "off [fixed]",
+                                    "loopback": "on [fixed]",
+                                    "macsec_hw_offload": "off [fixed]",
+                                    "ntuple_filters": "off [fixed]",
+                                    "receive_hashing": "off [fixed]",
+                                    "rx_all": "off [fixed]",
+                                    "rx_checksumming": "on [fixed]",
+                                    "rx_fcs": "off [fixed]",
+                                    "rx_gro_hw": "off [fixed]",
+                                    "rx_gro_list": "off",
+                                    "rx_udp_gro_forwarding": "off",
+                                    "rx_udp_tunnel_port_offload": "off [fixed]",
+                                    "rx_vlan_filter": "off [fixed]",
+                                    "rx_vlan_offload": "off [fixed]",
+                                    "rx_vlan_stag_filter": "off [fixed]",
+                                    "rx_vlan_stag_hw_parse": "off [fixed]",
+                                    "scatter_gather": "on",
+                                    "tcp_segmentation_offload": "on",
+                                    "tls_hw_record": "off [fixed]",
+                                    "tls_hw_rx_offload": "off [fixed]",
+                                    "tls_hw_tx_offload": "off [fixed]",
+                                    "tx_checksum_fcoe_crc": "off [fixed]",
+                                    "tx_checksum_ip_generic": "on [fixed]",
+                                    "tx_checksum_ipv4": "off [fixed]",
+                                    "tx_checksum_ipv6": "off [fixed]",
+                                    "tx_checksum_sctp": "on [fixed]",
+                                    "tx_checksumming": "on",
+                                    "tx_esp_segmentation": "off [fixed]",
+                                    "tx_fcoe_segmentation": "off [fixed]",
+                                    "tx_gre_csum_segmentation": "off [fixed]",
+                                    "tx_gre_segmentation": "off [fixed]",
+                                    "tx_gso_list": "on",
+                                    "tx_gso_partial": "off [fixed]",
+                                    "tx_gso_robust": "off [fixed]",
+                                    "tx_ipxip4_segmentation": "off [fixed]",
+                                    "tx_ipxip6_segmentation": "off [fixed]",
+                                    "tx_nocache_copy": "off [fixed]",
+                                    "tx_scatter_gather": "on [fixed]",
+                                    "tx_scatter_gather_fraglist": "on [fixed]",
+                                    "tx_sctp_segmentation": "on",
+                                    "tx_tcp6_segmentation": "on",
+                                    "tx_tcp_ecn_segmentation": "on",
+                                    "tx_tcp_mangleid_segmentation": "on",
+                                    "tx_tcp_segmentation": "on",
+                                    "tx_tunnel_remcsum_segmentation": "off [fixed]",
+                                    "tx_udp_segmentation": "on",
+                                    "tx_udp_tnl_csum_segmentation": "off [fixed]",
+                                    "tx_udp_tnl_segmentation": "off [fixed]",
+                                    "tx_vlan_offload": "off [fixed]",
+                                    "tx_vlan_stag_hw_insert": "off [fixed]",
+                                    "vlan_challenged": "on [fixed]"
+                                },
+                                "hw_timestamp_filters": [],
+                                "ipv4": {
+                                    "address": "127.0.0.1",
+                                    "broadcast": "",
+                                    "netmask": "255.0.0.0",
+                                    "network": "127.0.0.0",
+                                    "prefix": "8"
+                                },
+                                "ipv6": [
+                                    {
+                                        "address": "::1",
+                                        "prefix": "128",
+                                        "scope": "host"
+                                    }
+                                ],
+                                "mtu": 65536,
+                                "promisc": false,
+                                "timestamping": [],
+                                "type": "loopback"
+                            },
+                            "ansible_loadavg": {
+                                "15m": 0.10888671875,
+                                "1m": 0.3388671875,
+                                "5m": 0.2392578125
+                            },
+                            "ansible_local": {
+                                "custom": {
+                                    "general": {
+                                        "enabled": "true",
+                                        "package": "httpd",
+                                        "service": "httpd",
+                                        "state": "started"
+                                    }
+                                }
+                            },
+                            "ansible_locally_reachable_ips": {
+                                "ipv4": [
+                                    "127.0.0.0/8",
+                                    "127.0.0.1",
+                                    "192.168.29.35"
+                                ],
+                                "ipv6": [
+                                    "::1",
+                                    "2405:201:c04f:e851:a00:27ff:fe78:b191",
+                                    "fe80::a00:27ff:fe78:b191"
+                                ]
+                            },
+                            "ansible_lsb": {},
+                            "ansible_lvm": {
+                                "lvs": {
+                                    "data": {
+                                        "size_g": "0.78",
+                                        "vg": "research"
+                                    },
+                                    "root": {
+                                        "size_g": "17.00",
+                                        "vg": "rhel"
+                                    },
+                                    "swap": {
+                                        "size_g": "2.00",
+                                        "vg": "rhel"
+                                    }
+                                },
+                                "pvs": {
+                                    "/dev/sda3": {
+                                        "free_g": "0",
+                                        "size_g": "19.00",
+                                        "vg": "rhel"
+                                    },
+                                    "/dev/sdb1": {
+                                        "free_g": "0.48",
+                                        "size_g": "0.48",
+                                        "vg": "research"
+                                    },
+                                    "/dev/sdc1": {
+                                        "free_g": "0.21",
+                                        "size_g": "1.00",
+                                        "vg": "research"
+                                    }
+                                },
+                                "vgs": {
+                                    "research": {
+                                        "free_g": "0.70",
+                                        "num_lvs": "1",
+                                        "num_pvs": "2",
+                                        "size_g": "1.48"
+                                    },
+                                    "rhel": {
+                                        "free_g": "0",
+                                        "num_lvs": "2",
+                                        "num_pvs": "1",
+                                        "size_g": "19.00"
+                                    }
+                                }
+                            },
+                            "ansible_machine": "x86_64",
+                            "ansible_machine_id": "db96c282b9f3421aa395aea1e7ca327e",
+                            "ansible_memfree_mb": 229,
+                            "ansible_memory_mb": {
+                                "nocache": {
+                                    "free": 562,
+                                    "used": 1142
+                                },
+                                "real": {
+                                    "free": 229,
+                                    "total": 1704,
+                                    "used": 1475
+                                },
+                                "swap": {
+                                    "cached": 27,
+                                    "free": 1526,
+                                    "total": 2047,
+                                    "used": 521
+                                }
+                            },
+                            "ansible_memtotal_mb": 1704,
+                            "ansible_mounts": [
+                                {
+                                    "block_available": 1199142,
+                                    "block_size": 4096,
+                                    "block_total": 4439040,
+                                    "block_used": 3239898,
+                                    "device": "/dev/mapper/rhel-root",
+                                    "fstype": "xfs",
+                                    "inode_available": 8603280,
+                                    "inode_total": 8910848,
+                                    "inode_used": 307568,
+                                    "mount": "/",
+                                    "options": "rw,seclabel,relatime,attr2,inode64,logbufs=8,logbsize=32k,noquota",
+                                    "size_available": 4911685632,
+                                    "size_total": 18182307840,
+                                    "uuid": "c9ed5ff1-aa87-4aab-92c2-23f783994800"
+                                },
+                                {
+                                    "block_available": 95364,
+                                    "block_size": 4096,
+                                    "block_total": 245760,
+                                    "block_used": 150396,
+                                    "device": "/dev/sda2",
+                                    "fstype": "xfs",
+                                    "inode_available": 523910,
+                                    "inode_total": 524288,
+                                    "inode_used": 378,
+                                    "mount": "/boot",
+                                    "options": "rw,seclabel,relatime,attr2,inode64,logbufs=8,logbsize=32k,noquota",
+                                    "size_available": 390610944,
+                                    "size_total": 1006632960,
+                                    "uuid": "3016dd7f-2cd2-43ce-be69-ca91401613fa"
+                                }
+                            ],
+                            "ansible_nodename": "serverb.example.com",
+                            "ansible_os_family": "RedHat",
+                            "ansible_pkg_mgr": "dnf",
+                            "ansible_proc_cmdline": {
+                                "BOOT_IMAGE": "(hd0,gpt2)/vmlinuz-6.12.0-211.16.1.el10_2.x86_64",
+                                "crashkernel": "2G-64G:256M,64G-:512M",
+                                "quiet": true,
+                                "rd.lvm.lv": [
+                                    "rhel/root",
+                                    "rhel/swap"
+                                ],
+                                "resume": "UUID=cca3e41c-be87-4c97-a1f7-5fc01e24c3ea",
+                                "rhgb": true,
+                                "ro": true,
+                                "root": "/dev/mapper/rhel-root"
+                            },
+                            "ansible_processor": [
+                                "0",
+                                "GenuineIntel",
+                                "Intel(R) Core(TM) Ultra 5 225H",
+                                "1",
+                                "GenuineIntel",
+                                "Intel(R) Core(TM) Ultra 5 225H"
+                            ],
+                            "ansible_processor_cores": 2,
+                            "ansible_processor_count": 1,
+                            "ansible_processor_nproc": 2,
+                            "ansible_processor_threads_per_core": 1,
+                            "ansible_processor_vcpus": 2,
+                            "ansible_product_name": "VirtualBox",
+                            "ansible_product_serial": "VirtualBox-82a07326-7b47-499a-8094-355ae9f09f70",
+                            "ansible_product_uuid": "2673a082-477b-9a49-8094-355ae9f09f70",
+                            "ansible_product_version": "1.2",
+                            "ansible_python": {
+                                "executable": "/usr/bin/python3",
+                                "has_sslcontext": true,
+                                "type": "cpython",
+                                "version": {
+                                    "major": 3,
+                                    "micro": 13,
+                                    "minor": 12,
+                                    "releaselevel": "final",
+                                    "serial": 0
+                                },
+                                "version_info": [
+                                    3,
+                                    12,
+                                    13,
+                                    "final",
+                                    0
+                                ]
+                            },
+                            "ansible_python_version": "3.12.13",
+                            "ansible_real_group_id": 0,
+                            "ansible_real_user_id": 0,
+                            "ansible_selinux": {
+                                "config_mode": "enforcing",
+                                "mode": "enforcing",
+                                "policyvers": 33,
+                                "status": "enabled",
+                                "type": "targeted"
+                            },
+                            "ansible_selinux_python_present": true,
+                            "ansible_service_mgr": "systemd",
+                            "ansible_ssh_host_key_ecdsa_public": "AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBPJERqzLmkWmmJYLrGErId/a6oc8qQDIPOvvSAF4BSfOnY98XzzLdvGxzCJ8OAEkOKOMIh4PWNQZyE/yJdJkBcg=",
+                            "ansible_ssh_host_key_ecdsa_public_keytype": "ecdsa-sha2-nistp256",
+                            "ansible_ssh_host_key_ed25519_public": "AAAAC3NzaC1lZDI1NTE5AAAAIO48FlVrfdLXQR7vXsQseWtb6uv/roIwHlRFsXPda+Bp",
+                            "ansible_ssh_host_key_ed25519_public_keytype": "ssh-ed25519",
+                            "ansible_ssh_host_key_rsa_public": "AAAAB3NzaC1yc2EAAAADAQABAAABgQCV0DsIHCJCncI7qHzc34an4XNcA+ASoeIVIZA1UMd3fyY/pL+Dt0XM4HE5UfByyc/iT8dTiCruekosLR6JIKz69lRnxTsxDuqVibrjztJf3sECpnOZ2rI8tn7xplKX2YzQIDsI9hhSCj+r4fmbYMHAQqw6iBwnpgBkKdF2wMzfKjY8mmde++PNDVHzHPLplOhtuakyXsqNHoXjkhS5v4xMaBD/ngC6eXUrqbibJUdB3MQiGtiVPOEqgdfk9vV3xEmQ34pgpBSwlN3Tg0e7tvUJGtJpUYWl60gVrChGaiNCF6IQdjjlSJFVg0Ob47gZZDI4gJfmJA78MZQvywV+9j35TEl0Su46u5MjSR9E6r8J1HHuE/D2gjlVU/iP4v2IBYLOWYi/0KyagFksfpAbPqv5UmJJrLn+hKt2kDh3i/sIEeHiccD421P4+9paP/Ja+2e86GfSxoVDGk07l62N59UbG7dKMtlaTR/kaBGY56GJvw6tXUroA+S9yoLO0HRGnVk=",
+                            "ansible_ssh_host_key_rsa_public_keytype": "ssh-rsa",
+                            "ansible_swapfree_mb": 1526,
+                            "ansible_swaptotal_mb": 2047,
+                            "ansible_system": "Linux",
+                            "ansible_system_capabilities": [],
+                            "ansible_system_capabilities_enforced": "False",
+                            "ansible_system_vendor": "innotek GmbH",
+                            "ansible_uptime_seconds": 49653,
+                            "ansible_user_dir": "/root",
+                            "ansible_user_gecos": "Super User",
+                            "ansible_user_gid": 0,
+                            "ansible_user_id": "root",
+                            "ansible_user_shell": "/bin/bash",
+                            "ansible_user_uid": 0,
+                            "ansible_userspace_architecture": "x86_64",
+                            "ansible_userspace_bits": "64",
+                            "ansible_virtualization_role": "guest",
+                            "ansible_virtualization_tech_guest": [
+                                "virtualbox"
+                            ],
+                            "ansible_virtualization_tech_host": [],
+                            "ansible_virtualization_type": "virtualbox",
+                            "discovered_interpreter_python": "/usr/bin/python3",
+                            "gather_subset": [
+                                "all"
+                            ],
+                            "module_setup": true
+                        },
+                        "changed": false,
+                        "deprecations": [],
+                        "warnings": []
+                    },
+                    "resolved_action": "ansible.builtin.gather_facts",
+                    "start": "2026-08-15T18:31:00.484022+00:00",
+                    "task": "Gathering Facts",
+                    "task_action": "gather_facts",
+                    "task_args": "",
+                    "task_path": "/workspaces/example/playbooks/roles.yml:2",
+                    "task_uuid": "4a019e07-d0b3-60c0-61cc-00000000001e",
+                    "uuid": "7dcd73b6-65f8-417f-8f9e-9077fee1ce77"
+                },
+                {
+                    "__changed": false,
+                    "__duration": "13s",
+                    "__host": "serverb",
+                    "__number": 1,
+                    "__result": "Ok",
+                    "__task": "Install HAProxy",
+                    "__task_action": "ansible.builtin.dnf",
+                    "duration": 13.419555,
+                    "end": "2026-08-15T18:31:21.451347+00:00",
+                    "event_loop": null,
+                    "host": "serverb",
+                    "play": "use the balancer role on balancer hosts",
+                    "play_pattern": "balancer",
+                    "play_uuid": "4a019e07-d0b3-60c0-61cc-000000000002",
+                    "playbook": "/workspaces/example/playbooks/roles.yml",
+                    "playbook_uuid": "8eae7632-6e51-4fdc-bc01-c426303636c6",
+                    "remote_addr": "serverb",
+                    "res": {
+                        "_ansible_no_log": false,
+                        "changed": false,
+                        "invocation": {
+                            "module_args": {
+                                "allow_downgrade": false,
+                                "allowerasing": false,
+                                "autoremove": false,
+                                "bugfix": false,
+                                "cacheonly": false,
+                                "conf_file": null,
+                                "disable_excludes": null,
+                                "disable_gpg_check": false,
+                                "disable_plugin": [],
+                                "disablerepo": [],
+                                "download_dir": null,
+                                "download_only": false,
+                                "enable_plugin": [],
+                                "enablerepo": [],
+                                "exclude": [],
+                                "install_repoquery": true,
+                                "install_weak_deps": true,
+                                "installroot": "/",
+                                "list": null,
+                                "lock_timeout": 30,
+                                "name": [
+                                    "haproxy"
+                                ],
+                                "nobest": false,
+                                "releasever": null,
+                                "security": false,
+                                "skip_broken": false,
+                                "sslverify": true,
+                                "state": "present",
+                                "update_cache": false,
+                                "update_only": false,
+                                "use_backend": "auto",
+                                "validate_certs": true
+                            }
+                        },
+                        "msg": "Nothing to do",
+                        "rc": 0,
+                        "results": []
+                    },
+                    "resolved_action": "ansible.builtin.dnf",
+                    "role": "balancer",
+                    "start": "2026-08-15T18:31:08.031792+00:00",
+                    "task": "Install HAProxy",
+                    "task_action": "ansible.builtin.dnf",
+                    "task_args": "",
+                    "task_path": "/workspaces/example/roles/balancer/tasks/main.yml:3",
+                    "task_uuid": "4a019e07-d0b3-60c0-61cc-000000000008",
+                    "uuid": "c9908413-531a-4cda-930b-f420a8b9c461"
+                },
+                {
+                    "__changed": false,
+                    "__duration": "6s",
+                    "__host": "serverb",
+                    "__number": 2,
+                    "__result": "Ok",
+                    "__task": "Copy HAProxy configuration",
+                    "__task_action": "ansible.builtin.template",
+                    "duration": 5.71022,
+                    "end": "2026-08-15T18:31:27.241946+00:00",
+                    "event_loop": null,
+                    "host": "serverb",
+                    "play": "use the balancer role on balancer hosts",
+                    "play_pattern": "balancer",
+                    "play_uuid": "4a019e07-d0b3-60c0-61cc-000000000002",
+                    "playbook": "/workspaces/example/playbooks/roles.yml",
+                    "playbook_uuid": "8eae7632-6e51-4fdc-bc01-c426303636c6",
+                    "remote_addr": "serverb",
+                    "res": {
+                        "_ansible_no_log": false,
+                        "changed": false,
+                        "checksum": "bbb118ad0ed13e27aa118b11faa6f6bef9dde5ad",
+                        "dest": "/etc/haproxy/haproxy.cfg",
+                        "diff": {
+                            "after": {
+                                "path": "/etc/haproxy/haproxy.cfg"
+                            },
+                            "before": {
+                                "path": "/etc/haproxy/haproxy.cfg"
+                            }
+                        },
+                        "gid": 0,
+                        "group": "root",
+                        "invocation": {
+                            "module_args": {
+                                "_diff_peek": null,
+                                "_original_basename": "haproxy.cfg.j2",
+                                "access_time": null,
+                                "access_time_format": "%Y%m%d%H%M.%S",
+                                "attributes": null,
+                                "dest": "/etc/haproxy/haproxy.cfg",
+                                "follow": true,
+                                "force": false,
+                                "group": null,
+                                "mode": null,
+                                "modification_time": null,
+                                "modification_time_format": "%Y%m%d%H%M.%S",
+                                "owner": null,
+                                "path": "/etc/haproxy/haproxy.cfg",
+                                "recurse": false,
+                                "selevel": null,
+                                "serole": null,
+                                "setype": null,
+                                "seuser": null,
+                                "src": null,
+                                "state": "file",
+                                "unsafe_writes": false
+                            }
+                        },
+                        "mode": "0644",
+                        "owner": "root",
+                        "path": "/etc/haproxy/haproxy.cfg",
+                        "secontext": "system_u:object_r:etc_t:s0",
+                        "size": 269,
+                        "state": "file",
+                        "uid": 0
+                    },
+                    "resolved_action": "ansible.builtin.template",
+                    "role": "balancer",
+                    "start": "2026-08-15T18:31:21.531726+00:00",
+                    "task": "Copy HAProxy configuration",
+                    "task_action": "ansible.builtin.template",
+                    "task_args": "",
+                    "task_path": "/workspaces/example/roles/balancer/tasks/main.yml:8",
+                    "task_uuid": "4a019e07-d0b3-60c0-61cc-000000000009",
+                    "uuid": "433acd01-4b8c-4efe-9d16-49481bfe2a38"
+                },
+                {
+                    "__changed": false,
+                    "__duration": "4s",
+                    "__host": "serverb",
+                    "__number": 3,
+                    "__result": "Ok",
+                    "__task": "Enable HAProxy",
+                    "__task_action": "ansible.builtin.service",
+                    "duration": 3.811698,
+                    "end": "2026-08-15T18:31:31.114223+00:00",
+                    "event_loop": null,
+                    "host": "serverb",
+                    "play": "use the balancer role on balancer hosts",
+                    "play_pattern": "balancer",
+                    "play_uuid": "4a019e07-d0b3-60c0-61cc-000000000002",
+                    "playbook": "/workspaces/example/playbooks/roles.yml",
+                    "playbook_uuid": "8eae7632-6e51-4fdc-bc01-c426303636c6",
+                    "remote_addr": "serverb",
+                    "res": {
+                        "_ansible_no_log": false,
+                        "changed": false,
+                        "enabled": true,
+                        "invocation": {
+                            "module_args": {
+                                "daemon_reexec": false,
+                                "daemon_reload": false,
+                                "enabled": true,
+                                "force": null,
+                                "masked": null,
+                                "name": "haproxy",
+                                "no_block": false,
+                                "scope": "system",
+                                "state": "started"
+                            }
+                        },
+                        "name": "haproxy",
+                        "state": "started",
+                        "status": {
+                            "AccessSELinuxContext": "system_u:object_r:haproxy_unit_file_t:s0",
+                            "ActiveEnterTimestamp": "Sat 2026-08-15 10:07:44 IST",
+                            "ActiveEnterTimestampMonotonic": "11873355",
+                            "ActiveExitTimestampMonotonic": "0",
+                            "ActiveState": "active",
+                            "After": "systemd-journald.socket system.slice basic.target network-online.target sysinit.target",
+                            "AllowIsolate": "no",
+                            "AssertResult": "yes",
+                            "AssertTimestamp": "Sat 2026-08-15 10:07:43 IST",
+                            "AssertTimestampMonotonic": "11345953",
+                            "Before": "shutdown.target multi-user.target",
+                            "BindLogSockets": "no",
+                            "BlockIOAccounting": "no",
+                            "BlockIOWeight": "[not set]",
+                            "CPUAccounting": "yes",
+                            "CPUAffinityFromNUMA": "no",
+                            "CPUQuotaPerSecUSec": "infinity",
+                            "CPUQuotaPeriodUSec": "infinity",
+                            "CPUSchedulingPolicy": "0",
+                            "CPUSchedulingPriority": "0",
+                            "CPUSchedulingResetOnFork": "no",
+                            "CPUShares": "[not set]",
+                            "CPUUsageNSec": "4878659000",
+                            "CPUWeight": "[not set]",
+                            "CacheDirectoryMode": "0755",
+                            "CanFreeze": "yes",
+                            "CanIsolate": "no",
+                            "CanLiveMount": "no",
+                            "CanReload": "yes",
+                            "CanStart": "yes",
+                            "CanStop": "yes",
+                            "CapabilityBoundingSet": "cap_chown cap_dac_override cap_dac_read_search cap_fowner cap_fsetid cap_kill cap_setgid cap_setuid cap_setpcap cap_linux_immutable cap_net_bind_service cap_net_broadcast cap_net_admin cap_net_raw cap_ipc_lock cap_ipc_owner cap_sys_module cap_sys_rawio cap_sys_chroot cap_sys_ptrace cap_sys_pacct cap_sys_admin cap_sys_boot cap_sys_nice cap_sys_resource cap_sys_time cap_sys_tty_config cap_mknod cap_lease cap_audit_write cap_audit_control cap_setfcap cap_mac_override cap_mac_admin cap_syslog cap_wake_alarm cap_block_suspend cap_audit_read cap_perfmon cap_bpf cap_checkpoint_restore",
+                            "CleanResult": "success",
+                            "CollectMode": "inactive",
+                            "ConditionResult": "yes",
+                            "ConditionTimestamp": "Sat 2026-08-15 10:07:43 IST",
+                            "ConditionTimestampMonotonic": "11345952",
+                            "ConfigurationDirectoryMode": "0755",
+                            "Conflicts": "shutdown.target",
+                            "ControlGroup": "/system.slice/haproxy.service",
+                            "ControlGroupId": "6127",
+                            "ControlPID": "0",
+                            "CoredumpFilter": "0x33",
+                            "CoredumpReceive": "no",
+                            "DebugInvocation": "no",
+                            "DefaultDependencies": "yes",
+                            "DefaultMemoryLow": "0",
+                            "DefaultMemoryMin": "0",
+                            "DefaultStartupMemoryLow": "0",
+                            "Delegate": "no",
+                            "Description": "HAProxy Load Balancer",
+                            "DevicePolicy": "auto",
+                            "DynamicUser": "no",
+                            "EffectiveMemoryHigh": "1787789312",
+                            "EffectiveMemoryMax": "1787789312",
+                            "EffectiveTasksMax": "10514",
+                            "Environment": "CONFIG=/etc/haproxy/haproxy.cfg PIDFILE=/run/haproxy.pid CFGDIR=/etc/haproxy/conf.d",
+                            "EnvironmentFiles": "/etc/sysconfig/haproxy (ignore_errors=yes)",
+                            "ExecMainCode": "0",
+                            "ExecMainExitTimestampMonotonic": "0",
+                            "ExecMainHandoffTimestamp": "Sat 2026-08-15 10:07:43 IST",
+                            "ExecMainHandoffTimestampMonotonic": "11717506",
+                            "ExecMainPID": "1458",
+                            "ExecMainStartTimestamp": "Sat 2026-08-15 10:07:43 IST",
+                            "ExecMainStartTimestampMonotonic": "11697021",
+                            "ExecMainStatus": "0",
+                            "ExecReload": "{ path=/bin/kill ; argv[]=/bin/kill -USR2 $MAINPID ; ignore_errors=no ; start_time=[n/a] ; stop_time=[n/a] ; pid=0 ; code=(null) ; status=0/0 }",
+                            "ExecReloadEx": "{ path=/bin/kill ; argv[]=/bin/kill -USR2 $MAINPID ; flags= ; start_time=[n/a] ; stop_time=[n/a] ; pid=0 ; code=(null) ; status=0/0 }",
+                            "ExecStart": "{ path=/usr/sbin/haproxy ; argv[]=/usr/sbin/haproxy -Ws -f $CONFIG -f $CFGDIR -p $PIDFILE $OPTIONS ; ignore_errors=no ; start_time=[Sat 2026-08-15 10:07:43 IST] ; stop_time=[n/a] ; pid=1458 ; code=(null) ; status=0/0 }",
+                            "ExecStartEx": "{ path=/usr/sbin/haproxy ; argv[]=/usr/sbin/haproxy -Ws -f $CONFIG -f $CFGDIR -p $PIDFILE $OPTIONS ; flags= ; start_time=[Sat 2026-08-15 10:07:43 IST] ; stop_time=[n/a] ; pid=1458 ; code=(null) ; status=0/0 }",
+                            "ExecStartPre": "{ path=/usr/sbin/haproxy ; argv[]=/usr/sbin/haproxy -f $CONFIG -f $CFGDIR -c -q $OPTIONS ; ignore_errors=no ; start_time=[Sat 2026-08-15 10:07:43 IST] ; stop_time=[Sat 2026-08-15 10:07:43 IST] ; pid=1395 ; code=exited ; status=0 }",
+                            "ExecStartPreEx": "{ path=/usr/sbin/haproxy ; argv[]=/usr/sbin/haproxy -f $CONFIG -f $CFGDIR -c -q $OPTIONS ; flags= ; start_time=[Sat 2026-08-15 10:07:43 IST] ; stop_time=[Sat 2026-08-15 10:07:43 IST] ; pid=1395 ; code=exited ; status=0 }",
+                            "ExitType": "main",
+                            "ExtensionImagePolicy": "root=verity+signed+encrypted+unprotected+absent:usr=verity+signed+encrypted+unprotected+absent:home=encrypted+unprotected+absent:srv=encrypted+unprotected+absent:tmp=encrypted+unprotected+absent:var=encrypted+unprotected+absent",
+                            "FailureAction": "none",
+                            "FileDescriptorStoreMax": "0",
+                            "FileDescriptorStorePreserve": "restart",
+                            "FinalKillSignal": "9",
+                            "FragmentPath": "/usr/lib/systemd/system/haproxy.service",
+                            "FreezerState": "running",
+                            "GID": "[not set]",
+                            "GuessMainPID": "yes",
+                            "IOAccounting": "no",
+                            "IOReadBytes": "[not set]",
+                            "IOReadOperations": "[not set]",
+                            "IOSchedulingClass": "2",
+                            "IOSchedulingPriority": "4",
+                            "IOWeight": "[not set]",
+                            "IOWriteBytes": "[not set]",
+                            "IOWriteOperations": "[not set]",
+                            "IPAccounting": "no",
+                            "IPEgressBytes": "[no data]",
+                            "IPEgressPackets": "[no data]",
+                            "IPIngressBytes": "[no data]",
+                            "IPIngressPackets": "[no data]",
+                            "Id": "haproxy.service",
+                            "IgnoreOnIsolate": "no",
+                            "IgnoreSIGPIPE": "yes",
+                            "InactiveEnterTimestampMonotonic": "0",
+                            "InactiveExitTimestamp": "Sat 2026-08-15 10:07:43 IST",
+                            "InactiveExitTimestampMonotonic": "11359669",
+                            "InvocationID": "3c6b58a42de646e89deb34aa01732a98",
+                            "JobRunningTimeoutUSec": "infinity",
+                            "JobTimeoutAction": "none",
+                            "JobTimeoutUSec": "infinity",
+                            "KeyringMode": "private",
+                            "KillMode": "mixed",
+                            "KillSignal": "15",
+                            "LimitAS": "infinity",
+                            "LimitASSoft": "infinity",
+                            "LimitCORE": "infinity",
+                            "LimitCORESoft": "infinity",
+                            "LimitCPU": "infinity",
+                            "LimitCPUSoft": "infinity",
+                            "LimitDATA": "infinity",
+                            "LimitDATASoft": "infinity",
+                            "LimitFSIZE": "infinity",
+                            "LimitFSIZESoft": "infinity",
+                            "LimitLOCKS": "infinity",
+                            "LimitLOCKSSoft": "infinity",
+                            "LimitMEMLOCK": "8388608",
+                            "LimitMEMLOCKSoft": "8388608",
+                            "LimitMSGQUEUE": "819200",
+                            "LimitMSGQUEUESoft": "819200",
+                            "LimitNICE": "0",
+                            "LimitNICESoft": "0",
+                            "LimitNOFILE": "524288",
+                            "LimitNOFILESoft": "1024",
+                            "LimitNPROC": "6571",
+                            "LimitNPROCSoft": "6571",
+                            "LimitRSS": "infinity",
+                            "LimitRSSSoft": "infinity",
+                            "LimitRTPRIO": "0",
+                            "LimitRTPRIOSoft": "0",
+                            "LimitRTTIME": "infinity",
+                            "LimitRTTIMESoft": "infinity",
+                            "LimitSIGPENDING": "6571",
+                            "LimitSIGPENDINGSoft": "6571",
+                            "LimitSTACK": "infinity",
+                            "LimitSTACKSoft": "8388608",
+                            "LiveMountResult": "success",
+                            "LoadState": "loaded",
+                            "LockPersonality": "no",
+                            "LogLevelMax": "-1",
+                            "LogRateLimitBurst": "0",
+                            "LogRateLimitIntervalUSec": "0",
+                            "LogsDirectoryMode": "0755",
+                            "MainPID": "1458",
+                            "ManagedOOMMemoryPressure": "auto",
+                            "ManagedOOMMemoryPressureDurationUSec": "[not set]",
+                            "ManagedOOMMemoryPressureLimit": "0",
+                            "ManagedOOMPreference": "none",
+                            "ManagedOOMSwap": "auto",
+                            "MemoryAccounting": "yes",
+                            "MemoryAvailable": "491298816",
+                            "MemoryCurrent": "2355200",
+                            "MemoryDenyWriteExecute": "no",
+                            "MemoryHigh": "infinity",
+                            "MemoryKSM": "no",
+                            "MemoryLimit": "infinity",
+                            "MemoryLow": "0",
+                            "MemoryMax": "infinity",
+                            "MemoryMin": "0",
+                            "MemoryPeak": "12038144",
+                            "MemoryPressureThresholdUSec": "200ms",
+                            "MemoryPressureWatch": "auto",
+                            "MemorySwapCurrent": "6275072",
+                            "MemorySwapMax": "infinity",
+                            "MemorySwapPeak": "6275072",
+                            "MemoryZSwapCurrent": "0",
+                            "MemoryZSwapMax": "infinity",
+                            "MemoryZSwapWriteback": "yes",
+                            "MountAPIVFS": "no",
+                            "MountImagePolicy": "root=verity+signed+encrypted+unprotected+absent:usr=verity+signed+encrypted+unprotected+absent:home=encrypted+unprotected+absent:srv=encrypted+unprotected+absent:tmp=encrypted+unprotected+absent:var=encrypted+unprotected+absent",
+                            "NFileDescriptorStore": "0",
+                            "NRestarts": "0",
+                            "NUMAPolicy": "n/a",
+                            "Names": "haproxy.service",
+                            "NeedDaemonReload": "no",
+                            "Nice": "0",
+                            "NoNewPrivileges": "no",
+                            "NonBlocking": "no",
+                            "NotifyAccess": "main",
+                            "OOMPolicy": "stop",
+                            "OOMScoreAdjust": "0",
+                            "OnFailureJobMode": "replace",
+                            "OnSuccessJobMode": "fail",
+                            "Perpetual": "no",
+                            "PrivateDevices": "no",
+                            "PrivateIPC": "no",
+                            "PrivateMounts": "no",
+                            "PrivateNetwork": "no",
+                            "PrivatePIDs": "no",
+                            "PrivateTmp": "no",
+                            "PrivateTmpEx": "no",
+                            "PrivateUsers": "no",
+                            "PrivateUsersEx": "no",
+                            "ProcSubset": "all",
+                            "ProtectClock": "no",
+                            "ProtectControlGroups": "no",
+                            "ProtectControlGroupsEx": "no",
+                            "ProtectHome": "no",
+                            "ProtectHostname": "no",
+                            "ProtectKernelLogs": "no",
+                            "ProtectKernelModules": "no",
+                            "ProtectKernelTunables": "no",
+                            "ProtectProc": "default",
+                            "ProtectSystem": "no",
+                            "RefuseManualStart": "no",
+                            "RefuseManualStop": "no",
+                            "ReloadResult": "success",
+                            "ReloadSignal": "1",
+                            "RemainAfterExit": "no",
+                            "RemoveIPC": "no",
+                            "Requires": "sysinit.target system.slice",
+                            "Restart": "no",
+                            "RestartKillSignal": "15",
+                            "RestartMaxDelayUSec": "infinity",
+                            "RestartMode": "normal",
+                            "RestartSteps": "0",
+                            "RestartUSec": "100ms",
+                            "RestartUSecNext": "100ms",
+                            "RestrictNamespaces": "no",
+                            "RestrictRealtime": "no",
+                            "RestrictSUIDSGID": "no",
+                            "Result": "success",
+                            "RootDirectoryStartOnly": "no",
+                            "RootEphemeral": "no",
+                            "RootImagePolicy": "root=verity+signed+encrypted+unprotected+absent:usr=verity+signed+encrypted+unprotected+absent:home=encrypted+unprotected+absent:srv=encrypted+unprotected+absent:tmp=encrypted+unprotected+absent:var=encrypted+unprotected+absent",
+                            "RuntimeDirectoryMode": "0755",
+                            "RuntimeDirectoryPreserve": "no",
+                            "RuntimeMaxUSec": "infinity",
+                            "RuntimeRandomizedExtraUSec": "0",
+                            "SameProcessGroup": "no",
+                            "SecureBits": "0",
+                            "SendSIGHUP": "no",
+                            "SendSIGKILL": "yes",
+                            "SetLoginEnvironment": "no",
+                            "Slice": "system.slice",
+                            "StandardError": "inherit",
+                            "StandardInput": "null",
+                            "StandardOutput": "journal",
+                            "StartLimitAction": "none",
+                            "StartLimitBurst": "5",
+                            "StartLimitIntervalUSec": "10s",
+                            "StartupBlockIOWeight": "[not set]",
+                            "StartupCPUShares": "[not set]",
+                            "StartupCPUWeight": "[not set]",
+                            "StartupIOWeight": "[not set]",
+                            "StartupMemoryHigh": "infinity",
+                            "StartupMemoryLow": "0",
+                            "StartupMemoryMax": "infinity",
+                            "StartupMemorySwapMax": "infinity",
+                            "StartupMemoryZSwapMax": "infinity",
+                            "StateChangeTimestamp": "Sat 2026-08-15 10:07:44 IST",
+                            "StateChangeTimestampMonotonic": "11873355",
+                            "StateDirectoryMode": "0755",
+                            "StatusErrno": "0",
+                            "StatusText": "Ready.",
+                            "StopWhenUnneeded": "no",
+                            "SubState": "running",
+                            "SuccessAction": "none",
+                            "SuccessExitStatus": "143",
+                            "SurviveFinalKillSignal": "no",
+                            "SyslogFacility": "3",
+                            "SyslogLevel": "6",
+                            "SyslogLevelPrefix": "yes",
+                            "SyslogPriority": "30",
+                            "SystemCallErrorNumber": "2147483646",
+                            "TTYReset": "no",
+                            "TTYVHangup": "no",
+                            "TTYVTDisallocate": "no",
+                            "TasksAccounting": "yes",
+                            "TasksCurrent": "3",
+                            "TasksMax": "10514",
+                            "TimeoutAbortUSec": "1min 30s",
+                            "TimeoutCleanUSec": "infinity",
+                            "TimeoutStartFailureMode": "terminate",
+                            "TimeoutStartUSec": "1min 30s",
+                            "TimeoutStopFailureMode": "terminate",
+                            "TimeoutStopUSec": "1min 30s",
+                            "TimerSlackNSec": "50000",
+                            "Transient": "no",
+                            "Type": "notify",
+                            "UID": "[not set]",
+                            "UMask": "0022",
+                            "UnitFilePreset": "disabled",
+                            "UnitFileState": "enabled",
+                            "UtmpMode": "init",
+                            "WantedBy": "multi-user.target",
+                            "Wants": "network-online.target",
+                            "WatchdogSignal": "6",
+                            "WatchdogTimestampMonotonic": "0",
+                            "WatchdogUSec": "0"
+                        }
+                    },
+                    "resolved_action": "ansible.builtin.service",
+                    "role": "balancer",
+                    "start": "2026-08-15T18:31:27.302525+00:00",
+                    "task": "Enable HAProxy",
+                    "task_action": "ansible.builtin.service",
+                    "task_args": "",
+                    "task_path": "/workspaces/example/roles/balancer/tasks/main.yml:14",
+                    "task_uuid": "4a019e07-d0b3-60c0-61cc-00000000000a",
+                    "uuid": "3d24acd2-30be-4372-9141-f40ffcbd7930"
+                }
+            ],
+            "uuid": "4a019e07-d0b3-60c0-61cc-000000000002"
+        },
+        {
+            "__play_name": "use the phpinfo role on php server",
+            "name": "use the phpinfo role on php server",
+            "pattern": "phpserver",
+            "play": "use the phpinfo role on php server",
+            "play_pattern": "phpserver",
+            "play_uuid": "4a019e07-d0b3-60c0-61cc-00000000000d",
+            "playbook": "/workspaces/example/playbooks/roles.yml",
+            "playbook_uuid": "8eae7632-6e51-4fdc-bc01-c426303636c6",
+            "tasks": [
+                {
+                    "__changed": false,
+                    "__duration": "10s",
+                    "__host": "serverb",
+                    "__number": 0,
+                    "__result": "Ok",
+                    "__task": "Gathering Facts",
+                    "__task_action": "gather_facts",
+                    "duration": 9.897512,
+                    "end": "2026-08-15T18:31:41.091089+00:00",
+                    "event_loop": null,
+                    "host": "serverb",
+                    "play": "use the phpinfo role on php server",
+                    "play_pattern": "phpserver",
+                    "play_uuid": "4a019e07-d0b3-60c0-61cc-00000000000d",
+                    "playbook": "/workspaces/example/playbooks/roles.yml",
+                    "playbook_uuid": "8eae7632-6e51-4fdc-bc01-c426303636c6",
+                    "remote_addr": "serverb",
+                    "res": {
+                        "_ansible_no_log": false,
+                        "_ansible_verbose_override": true,
+                        "ansible_facts": {
+                            "ansible_all_ipv4_addresses": [
+                                "192.168.29.35"
+                            ],
+                            "ansible_all_ipv6_addresses": [
+                                "2405:201:c04f:e851:a00:27ff:fe78:b191",
+                                "fe80::a00:27ff:fe78:b191"
+                            ],
+                            "ansible_apparmor": {
+                                "status": "disabled"
+                            },
+                            "ansible_architecture": "x86_64",
+                            "ansible_bios_date": "12/01/2006",
+                            "ansible_bios_vendor": "innotek GmbH",
+                            "ansible_bios_version": "VirtualBox",
+                            "ansible_board_asset_tag": "NA",
+                            "ansible_board_name": "VirtualBox",
+                            "ansible_board_serial": "0",
+                            "ansible_board_vendor": "Oracle Corporation",
+                            "ansible_board_version": "1.2",
+                            "ansible_chassis_asset_tag": "NA",
+                            "ansible_chassis_serial": "NA",
+                            "ansible_chassis_vendor": "Oracle Corporation",
+                            "ansible_chassis_version": "NA",
+                            "ansible_cmdline": {
+                                "BOOT_IMAGE": "(hd0,gpt2)/vmlinuz-6.12.0-211.16.1.el10_2.x86_64",
+                                "crashkernel": "2G-64G:256M,64G-:512M",
+                                "quiet": true,
+                                "rd.lvm.lv": "rhel/swap",
+                                "resume": "UUID=cca3e41c-be87-4c97-a1f7-5fc01e24c3ea",
+                                "rhgb": true,
+                                "ro": true,
+                                "root": "/dev/mapper/rhel-root"
+                            },
+                            "ansible_date_time": {
+                                "date": "2026-08-16",
+                                "day": "16",
+                                "epoch": "1786818699",
+                                "epoch_int": "1786818699",
+                                "hour": "00",
+                                "iso8601": "2026-08-15T18:31:39Z",
+                                "iso8601_basic": "20260816T000139872937",
+                                "iso8601_basic_short": "20260816T000139",
+                                "iso8601_micro": "2026-08-15T18:31:39.872937Z",
+                                "minute": "01",
+                                "month": "08",
+                                "second": "39",
+                                "time": "00:01:39",
+                                "tz": "IST",
+                                "tz_dst": "IST",
+                                "tz_offset": "+0530",
+                                "weekday": "Sunday",
+                                "weekday_number": "0",
+                                "weeknumber": "32",
+                                "year": "2026"
+                            },
+                            "ansible_default_ipv4": {
+                                "address": "192.168.29.35",
+                                "alias": "enp0s3",
+                                "broadcast": "192.168.29.255",
+                                "gateway": "192.168.29.1",
+                                "interface": "enp0s3",
+                                "macaddress": "08:00:27:78:b1:91",
+                                "mtu": 1500,
+                                "netmask": "255.255.255.0",
+                                "network": "192.168.29.0",
+                                "prefix": "24",
+                                "type": "ether"
+                            },
+                            "ansible_default_ipv6": {
+                                "address": "2405:201:c04f:e851:a00:27ff:fe78:b191",
+                                "gateway": "fe80::3249:50ff:fe26:ac7a",
+                                "interface": "enp0s3",
+                                "macaddress": "08:00:27:78:b1:91",
+                                "mtu": 1500,
+                                "prefix": "64",
+                                "scope": "global",
+                                "type": "ether"
+                            },
+                            "ansible_device_links": {
+                                "ids": {
+                                    "dm-0": [
+                                        "dm-name-rhel-root",
+                                        "dm-uuid-LVM-vpxIjXDF5Z99RCOCPyLe9TYPP1eoklVYHEVxcTFG9E4gK3LUjgbF0AEDJ0wvBnHl"
+                                    ],
+                                    "dm-1": [
+                                        "dm-name-rhel-swap",
+                                        "dm-uuid-LVM-vpxIjXDF5Z99RCOCPyLe9TYPP1eoklVYbnHbKZbK3YSenWRfM3vnRnkjOT6xgYoA"
+                                    ],
+                                    "dm-2": [
+                                        "dm-name-research-data",
+                                        "dm-uuid-LVM-i147Vcjfwj3ehaoVsGaGvVjbZkgaVI04XKqqboI3XfRTR20Wk71qzMZ35psx6fjx"
+                                    ],
+                                    "sda": [
+                                        "ata-VBOX_HARDDISK_VB9524d939-b5b48e8c"
+                                    ],
+                                    "sda1": [
+                                        "ata-VBOX_HARDDISK_VB9524d939-b5b48e8c-part1"
+                                    ],
+                                    "sda2": [
+                                        "ata-VBOX_HARDDISK_VB9524d939-b5b48e8c-part2"
+                                    ],
+                                    "sda3": [
+                                        "ata-VBOX_HARDDISK_VB9524d939-b5b48e8c-part3",
+                                        "lvm-pv-uuid-enqHDB-GkEx-oqXB-7C0e-u74a-1GBw-8LjJbW"
+                                    ],
+                                    "sdb": [
+                                        "ata-VBOX_HARDDISK_VBc52a7e8c-e3f72aaa"
+                                    ],
+                                    "sdb1": [
+                                        "ata-VBOX_HARDDISK_VBc52a7e8c-e3f72aaa-part1",
+                                        "lvm-pv-uuid-eGLXdt-kh8H-2Nc1-4Jl6-4vYi-CdP2-DMaj9Q"
+                                    ],
+                                    "sdc": [
+                                        "ata-VBOX_HARDDISK_VBf1507095-34a9e71e"
+                                    ],
+                                    "sdc1": [
+                                        "ata-VBOX_HARDDISK_VBf1507095-34a9e71e-part1",
+                                        "lvm-pv-uuid-T4NPHE-J0p7-Ik0G-xdKN-fwa4-qBWH-dtEbjK"
+                                    ],
+                                    "sr0": [
+                                        "ata-VBOX_CD-ROM_VB0-01f003f6"
+                                    ]
+                                },
+                                "labels": {
+                                    "sr0": [
+                                        "VBox_GAs_7.2.12"
+                                    ]
+                                },
+                                "masters": {
+                                    "sda3": [
+                                        "dm-0",
+                                        "dm-1"
+                                    ],
+                                    "sdc1": [
+                                        "dm-2"
+                                    ]
+                                },
+                                "uuids": {
+                                    "dm-0": [
+                                        "c9ed5ff1-aa87-4aab-92c2-23f783994800"
+                                    ],
+                                    "dm-1": [
+                                        "cca3e41c-be87-4c97-a1f7-5fc01e24c3ea"
+                                    ],
+                                    "dm-2": [
+                                        "aa8bd0e7-a068-49df-8f70-8383df76051b"
+                                    ],
+                                    "sda2": [
+                                        "3016dd7f-2cd2-43ce-be69-ca91401613fa"
+                                    ],
+                                    "sr0": [
+                                        "2026-06-26-14-53-14-23"
+                                    ]
+                                }
+                            },
+                            "ansible_devices": {
+                                "dm-0": {
+                                    "holders": [],
+                                    "host": "",
+                                    "links": {
+                                        "ids": [
+                                            "dm-name-rhel-root",
+                                            "dm-uuid-LVM-vpxIjXDF5Z99RCOCPyLe9TYPP1eoklVYHEVxcTFG9E4gK3LUjgbF0AEDJ0wvBnHl"
+                                        ],
+                                        "labels": [],
+                                        "masters": [],
+                                        "uuids": [
+                                            "c9ed5ff1-aa87-4aab-92c2-23f783994800"
+                                        ]
+                                    },
+                                    "model": null,
+                                    "partitions": {},
+                                    "removable": "0",
+                                    "rotational": "1",
+                                    "sas_address": null,
+                                    "sas_device_handle": null,
+                                    "scheduler_mode": "",
+                                    "sectors": "35643392",
+                                    "sectorsize": "512",
+                                    "size": "17.00 GB",
+                                    "support_discard": "512",
+                                    "vendor": null,
+                                    "virtual": 1
+                                },
+                                "dm-1": {
+                                    "holders": [],
+                                    "host": "",
+                                    "links": {
+                                        "ids": [
+                                            "dm-name-rhel-swap",
+                                            "dm-uuid-LVM-vpxIjXDF5Z99RCOCPyLe9TYPP1eoklVYbnHbKZbK3YSenWRfM3vnRnkjOT6xgYoA"
+                                        ],
+                                        "labels": [],
+                                        "masters": [],
+                                        "uuids": [
+                                            "cca3e41c-be87-4c97-a1f7-5fc01e24c3ea"
+                                        ]
+                                    },
+                                    "model": null,
+                                    "partitions": {},
+                                    "removable": "0",
+                                    "rotational": "1",
+                                    "sas_address": null,
+                                    "sas_device_handle": null,
+                                    "scheduler_mode": "",
+                                    "sectors": "4194304",
+                                    "sectorsize": "512",
+                                    "size": "2.00 GB",
+                                    "support_discard": "512",
+                                    "vendor": null,
+                                    "virtual": 1
+                                },
+                                "dm-2": {
+                                    "holders": [],
+                                    "host": "",
+                                    "links": {
+                                        "ids": [
+                                            "dm-name-research-data",
+                                            "dm-uuid-LVM-i147Vcjfwj3ehaoVsGaGvVjbZkgaVI04XKqqboI3XfRTR20Wk71qzMZ35psx6fjx"
+                                        ],
+                                        "labels": [],
+                                        "masters": [],
+                                        "uuids": [
+                                            "aa8bd0e7-a068-49df-8f70-8383df76051b"
+                                        ]
+                                    },
+                                    "model": null,
+                                    "partitions": {},
+                                    "removable": "0",
+                                    "rotational": "1",
+                                    "sas_address": null,
+                                    "sas_device_handle": null,
+                                    "scheduler_mode": "",
+                                    "sectors": "1638400",
+                                    "sectorsize": "512",
+                                    "size": "800.00 MB",
+                                    "support_discard": "512",
+                                    "vendor": null,
+                                    "virtual": 1
+                                },
+                                "sda": {
+                                    "holders": [],
+                                    "host": "SATA controller: Intel Corporation 82801HM/HEM (ICH8M/ICH8M-E) SATA Controller [AHCI mode] (rev 02)",
+                                    "links": {
+                                        "ids": [
+                                            "ata-VBOX_HARDDISK_VB9524d939-b5b48e8c"
+                                        ],
+                                        "labels": [],
+                                        "masters": [],
+                                        "uuids": []
+                                    },
+                                    "model": "VBOX HARDDISK",
+                                    "partitions": {
+                                        "sda1": {
+                                            "holders": [],
+                                            "links": {
+                                                "ids": [
+                                                    "ata-VBOX_HARDDISK_VB9524d939-b5b48e8c-part1"
+                                                ],
+                                                "labels": [],
+                                                "masters": [],
+                                                "uuids": []
+                                            },
+                                            "sectors": "2048",
+                                            "sectorsize": 512,
+                                            "size": "1.00 MB",
+                                            "start": "2048",
+                                            "uuid": null
+                                        },
+                                        "sda2": {
+                                            "holders": [],
+                                            "links": {
+                                                "ids": [
+                                                    "ata-VBOX_HARDDISK_VB9524d939-b5b48e8c-part2"
+                                                ],
+                                                "labels": [],
+                                                "masters": [],
+                                                "uuids": [
+                                                    "3016dd7f-2cd2-43ce-be69-ca91401613fa"
+                                                ]
+                                            },
+                                            "sectors": "2097152",
+                                            "sectorsize": 512,
+                                            "size": "1.00 GB",
+                                            "start": "4096",
+                                            "uuid": "3016dd7f-2cd2-43ce-be69-ca91401613fa"
+                                        },
+                                        "sda3": {
+                                            "holders": [
+                                                "rhel-swap",
+                                                "rhel-root"
+                                            ],
+                                            "links": {
+                                                "ids": [
+                                                    "ata-VBOX_HARDDISK_VB9524d939-b5b48e8c-part3",
+                                                    "lvm-pv-uuid-enqHDB-GkEx-oqXB-7C0e-u74a-1GBw-8LjJbW"
+                                                ],
+                                                "labels": [],
+                                                "masters": [
+                                                    "dm-0",
+                                                    "dm-1"
+                                                ],
+                                                "uuids": []
+                                            },
+                                            "sectors": "39839744",
+                                            "sectorsize": 512,
+                                            "size": "19.00 GB",
+                                            "start": "2101248",
+                                            "uuid": null
+                                        }
+                                    },
+                                    "removable": "0",
+                                    "rotational": "1",
+                                    "sas_address": null,
+                                    "sas_device_handle": null,
+                                    "scheduler_mode": "mq-deadline",
+                                    "sectors": "41943040",
+                                    "sectorsize": "512",
+                                    "size": "20.00 GB",
+                                    "support_discard": "512",
+                                    "vendor": "ATA",
+                                    "virtual": 1
+                                },
+                                "sdb": {
+                                    "holders": [],
+                                    "host": "SATA controller: Intel Corporation 82801HM/HEM (ICH8M/ICH8M-E) SATA Controller [AHCI mode] (rev 02)",
+                                    "links": {
+                                        "ids": [
+                                            "ata-VBOX_HARDDISK_VBc52a7e8c-e3f72aaa"
+                                        ],
+                                        "labels": [],
+                                        "masters": [],
+                                        "uuids": []
+                                    },
+                                    "model": "VBOX HARDDISK",
+                                    "partitions": {
+                                        "sdb1": {
+                                            "holders": [],
+                                            "links": {
+                                                "ids": [
+                                                    "ata-VBOX_HARDDISK_VBc52a7e8c-e3f72aaa-part1",
+                                                    "lvm-pv-uuid-eGLXdt-kh8H-2Nc1-4Jl6-4vYi-CdP2-DMaj9Q"
+                                                ],
+                                                "labels": [],
+                                                "masters": [],
+                                                "uuids": []
+                                            },
+                                            "sectors": "1021952",
+                                            "sectorsize": 512,
+                                            "size": "499.00 MB",
+                                            "start": "2048",
+                                            "uuid": null
+                                        }
+                                    },
+                                    "removable": "0",
+                                    "rotational": "1",
+                                    "sas_address": null,
+                                    "sas_device_handle": null,
+                                    "scheduler_mode": "mq-deadline",
+                                    "sectors": "4194304",
+                                    "sectorsize": "512",
+                                    "size": "2.00 GB",
+                                    "support_discard": "512",
+                                    "vendor": "ATA",
+                                    "virtual": 1
+                                },
+                                "sdc": {
+                                    "holders": [],
+                                    "host": "SATA controller: Intel Corporation 82801HM/HEM (ICH8M/ICH8M-E) SATA Controller [AHCI mode] (rev 02)",
+                                    "links": {
+                                        "ids": [
+                                            "ata-VBOX_HARDDISK_VBf1507095-34a9e71e"
+                                        ],
+                                        "labels": [],
+                                        "masters": [],
+                                        "uuids": []
+                                    },
+                                    "model": "VBOX HARDDISK",
+                                    "partitions": {
+                                        "sdc1": {
+                                            "holders": [
+                                                "research-data"
+                                            ],
+                                            "links": {
+                                                "ids": [
+                                                    "ata-VBOX_HARDDISK_VBf1507095-34a9e71e-part1",
+                                                    "lvm-pv-uuid-T4NPHE-J0p7-Ik0G-xdKN-fwa4-qBWH-dtEbjK"
+                                                ],
+                                                "labels": [],
+                                                "masters": [
+                                                    "dm-2"
+                                                ],
+                                                "uuids": []
+                                            },
+                                            "sectors": "2097152",
+                                            "sectorsize": 512,
+                                            "size": "1.00 GB",
+                                            "start": "2048",
+                                            "uuid": null
+                                        }
+                                    },
+                                    "removable": "0",
+                                    "rotational": "1",
+                                    "sas_address": null,
+                                    "sas_device_handle": null,
+                                    "scheduler_mode": "mq-deadline",
+                                    "sectors": "4194304",
+                                    "sectorsize": "512",
+                                    "size": "2.00 GB",
+                                    "support_discard": "512",
+                                    "vendor": "ATA",
+                                    "virtual": 1
+                                },
+                                "sr0": {
+                                    "holders": [],
+                                    "host": "IDE interface: Intel Corporation 82371AB/EB/MB PIIX4 IDE (rev 01)",
+                                    "links": {
+                                        "ids": [
+                                            "ata-VBOX_CD-ROM_VB0-01f003f6"
+                                        ],
+                                        "labels": [
+                                            "VBox_GAs_7.2.12"
+                                        ],
+                                        "masters": [],
+                                        "uuids": [
+                                            "2026-06-26-14-53-14-23"
+                                        ]
+                                    },
+                                    "model": "CD-ROM",
+                                    "partitions": {},
+                                    "removable": "1",
+                                    "rotational": "1",
+                                    "sas_address": null,
+                                    "sas_device_handle": null,
+                                    "scheduler_mode": "mq-deadline",
+                                    "sectors": "104468",
+                                    "sectorsize": "2048",
+                                    "size": "51.01 MB",
+                                    "support_discard": "2048",
+                                    "vendor": "VBOX",
+                                    "virtual": 1
+                                }
+                            },
+                            "ansible_distribution": "RedHat",
+                            "ansible_distribution_file_parsed": true,
+                            "ansible_distribution_file_path": "/etc/redhat-release",
+                            "ansible_distribution_file_search_string": "Red Hat",
+                            "ansible_distribution_file_variety": "RedHat",
+                            "ansible_distribution_major_version": "10",
+                            "ansible_distribution_release": "Coughlan",
+                            "ansible_distribution_version": "10.2",
+                            "ansible_dns": {
+                                "nameservers": [
+                                    "192.168.29.1",
+                                    "2405:201:c04f:e851::c0a8:1d01"
+                                ],
+                                "search": [
+                                    "example.com"
+                                ]
+                            },
+                            "ansible_domain": "example.com",
+                            "ansible_effective_group_id": 0,
+                            "ansible_effective_user_id": 0,
+                            "ansible_enp0s3": {
+                                "active": true,
+                                "device": "enp0s3",
+                                "features": {
+                                    "esp_hw_offload": "off [fixed]",
+                                    "esp_tx_csum_hw_offload": "off [fixed]",
+                                    "generic_receive_offload": "on",
+                                    "generic_segmentation_offload": "on",
+                                    "highdma": "on [fixed]",
+                                    "hsr_dup_offload": "off [fixed]",
+                                    "hsr_fwd_offload": "off [fixed]",
+                                    "hsr_tag_ins_offload": "off [fixed]",
+                                    "hsr_tag_rm_offload": "off [fixed]",
+                                    "hw_tc_offload": "off [fixed]",
+                                    "l2_fwd_offload": "off [fixed]",
+                                    "large_receive_offload": "off [fixed]",
+                                    "loopback": "off [fixed]",
+                                    "macsec_hw_offload": "off [fixed]",
+                                    "ntuple_filters": "off [fixed]",
+                                    "receive_hashing": "off [fixed]",
+                                    "rx_all": "off [fixed]",
+                                    "rx_checksumming": "on [fixed]",
+                                    "rx_fcs": "off [fixed]",
+                                    "rx_gro_hw": "on [fixed]",
+                                    "rx_gro_list": "off",
+                                    "rx_udp_gro_forwarding": "off",
+                                    "rx_udp_tunnel_port_offload": "off [fixed]",
+                                    "rx_vlan_filter": "on [fixed]",
+                                    "rx_vlan_offload": "off [fixed]",
+                                    "rx_vlan_stag_filter": "off [fixed]",
+                                    "rx_vlan_stag_hw_parse": "off [fixed]",
+                                    "scatter_gather": "on",
+                                    "tcp_segmentation_offload": "on",
+                                    "tls_hw_record": "off [fixed]",
+                                    "tls_hw_rx_offload": "off [fixed]",
+                                    "tls_hw_tx_offload": "off [fixed]",
+                                    "tx_checksum_fcoe_crc": "off [fixed]",
+                                    "tx_checksum_ip_generic": "on",
+                                    "tx_checksum_ipv4": "off [fixed]",
+                                    "tx_checksum_ipv6": "off [fixed]",
+                                    "tx_checksum_sctp": "off [fixed]",
+                                    "tx_checksumming": "on",
+                                    "tx_esp_segmentation": "off [fixed]",
+                                    "tx_fcoe_segmentation": "off [fixed]",
+                                    "tx_gre_csum_segmentation": "off [fixed]",
+                                    "tx_gre_segmentation": "off [fixed]",
+                                    "tx_gso_list": "off [fixed]",
+                                    "tx_gso_partial": "off [fixed]",
+                                    "tx_gso_robust": "on [fixed]",
+                                    "tx_ipxip4_segmentation": "off [fixed]",
+                                    "tx_ipxip6_segmentation": "off [fixed]",
+                                    "tx_nocache_copy": "off",
+                                    "tx_scatter_gather": "on",
+                                    "tx_scatter_gather_fraglist": "off [fixed]",
+                                    "tx_sctp_segmentation": "off [fixed]",
+                                    "tx_tcp6_segmentation": "on",
+                                    "tx_tcp_ecn_segmentation": "off [fixed]",
+                                    "tx_tcp_mangleid_segmentation": "off",
+                                    "tx_tcp_segmentation": "on",
+                                    "tx_tunnel_remcsum_segmentation": "off [fixed]",
+                                    "tx_udp_segmentation": "off [fixed]",
+                                    "tx_udp_tnl_csum_segmentation": "off [fixed]",
+                                    "tx_udp_tnl_segmentation": "off [fixed]",
+                                    "tx_vlan_offload": "off [fixed]",
+                                    "tx_vlan_stag_hw_insert": "off [fixed]",
+                                    "vlan_challenged": "off [fixed]"
+                                },
+                                "hw_timestamp_filters": [],
+                                "ipv4": {
+                                    "address": "192.168.29.35",
+                                    "broadcast": "192.168.29.255",
+                                    "netmask": "255.255.255.0",
+                                    "network": "192.168.29.0",
+                                    "prefix": "24"
+                                },
+                                "ipv6": [
+                                    {
+                                        "address": "2405:201:c04f:e851:a00:27ff:fe78:b191",
+                                        "prefix": "64",
+                                        "scope": "global"
+                                    },
+                                    {
+                                        "address": "fe80::a00:27ff:fe78:b191",
+                                        "prefix": "64",
+                                        "scope": "link"
+                                    }
+                                ],
+                                "macaddress": "08:00:27:78:b1:91",
+                                "module": "virtio_net",
+                                "mtu": 1500,
+                                "pciid": "virtio0",
+                                "promisc": false,
+                                "speed": -1,
+                                "timestamping": [],
+                                "type": "ether"
+                            },
+                            "ansible_fibre_channel_wwn": [],
+                            "ansible_fips": false,
+                            "ansible_form_factor": "Other",
+                            "ansible_fqdn": "serverb.example.com",
+                            "ansible_hostname": "serverb",
+                            "ansible_hostnqn": "nqn.2014-08.org.nvmexpress:uuid:23516964-1017-0148-b99e-2ad90a2cd475",
+                            "ansible_interfaces": [
+                                "enp0s3",
+                                "lo"
+                            ],
+                            "ansible_is_chroot": false,
+                            "ansible_iscsi_iqn": "",
+                            "ansible_kernel": "6.12.0-211.16.1.el10_2.x86_64",
+                            "ansible_kernel_version": "#1 SMP PREEMPT_DYNAMIC Mon May 18 10:23:57 EDT 2026",
+                            "ansible_lo": {
+                                "active": true,
+                                "device": "lo",
+                                "features": {
+                                    "esp_hw_offload": "off [fixed]",
+                                    "esp_tx_csum_hw_offload": "off [fixed]",
+                                    "generic_receive_offload": "on",
+                                    "generic_segmentation_offload": "on",
+                                    "highdma": "on [fixed]",
+                                    "hsr_dup_offload": "off [fixed]",
+                                    "hsr_fwd_offload": "off [fixed]",
+                                    "hsr_tag_ins_offload": "off [fixed]",
+                                    "hsr_tag_rm_offload": "off [fixed]",
+                                    "hw_tc_offload": "off [fixed]",
+                                    "l2_fwd_offload": "off [fixed]",
+                                    "large_receive_offload": "off [fixed]",
+                                    "loopback": "on [fixed]",
+                                    "macsec_hw_offload": "off [fixed]",
+                                    "ntuple_filters": "off [fixed]",
+                                    "receive_hashing": "off [fixed]",
+                                    "rx_all": "off [fixed]",
+                                    "rx_checksumming": "on [fixed]",
+                                    "rx_fcs": "off [fixed]",
+                                    "rx_gro_hw": "off [fixed]",
+                                    "rx_gro_list": "off",
+                                    "rx_udp_gro_forwarding": "off",
+                                    "rx_udp_tunnel_port_offload": "off [fixed]",
+                                    "rx_vlan_filter": "off [fixed]",
+                                    "rx_vlan_offload": "off [fixed]",
+                                    "rx_vlan_stag_filter": "off [fixed]",
+                                    "rx_vlan_stag_hw_parse": "off [fixed]",
+                                    "scatter_gather": "on",
+                                    "tcp_segmentation_offload": "on",
+                                    "tls_hw_record": "off [fixed]",
+                                    "tls_hw_rx_offload": "off [fixed]",
+                                    "tls_hw_tx_offload": "off [fixed]",
+                                    "tx_checksum_fcoe_crc": "off [fixed]",
+                                    "tx_checksum_ip_generic": "on [fixed]",
+                                    "tx_checksum_ipv4": "off [fixed]",
+                                    "tx_checksum_ipv6": "off [fixed]",
+                                    "tx_checksum_sctp": "on [fixed]",
+                                    "tx_checksumming": "on",
+                                    "tx_esp_segmentation": "off [fixed]",
+                                    "tx_fcoe_segmentation": "off [fixed]",
+                                    "tx_gre_csum_segmentation": "off [fixed]",
+                                    "tx_gre_segmentation": "off [fixed]",
+                                    "tx_gso_list": "on",
+                                    "tx_gso_partial": "off [fixed]",
+                                    "tx_gso_robust": "off [fixed]",
+                                    "tx_ipxip4_segmentation": "off [fixed]",
+                                    "tx_ipxip6_segmentation": "off [fixed]",
+                                    "tx_nocache_copy": "off [fixed]",
+                                    "tx_scatter_gather": "on [fixed]",
+                                    "tx_scatter_gather_fraglist": "on [fixed]",
+                                    "tx_sctp_segmentation": "on",
+                                    "tx_tcp6_segmentation": "on",
+                                    "tx_tcp_ecn_segmentation": "on",
+                                    "tx_tcp_mangleid_segmentation": "on",
+                                    "tx_tcp_segmentation": "on",
+                                    "tx_tunnel_remcsum_segmentation": "off [fixed]",
+                                    "tx_udp_segmentation": "on",
+                                    "tx_udp_tnl_csum_segmentation": "off [fixed]",
+                                    "tx_udp_tnl_segmentation": "off [fixed]",
+                                    "tx_vlan_offload": "off [fixed]",
+                                    "tx_vlan_stag_hw_insert": "off [fixed]",
+                                    "vlan_challenged": "on [fixed]"
+                                },
+                                "hw_timestamp_filters": [],
+                                "ipv4": {
+                                    "address": "127.0.0.1",
+                                    "broadcast": "",
+                                    "netmask": "255.0.0.0",
+                                    "network": "127.0.0.0",
+                                    "prefix": "8"
+                                },
+                                "ipv6": [
+                                    {
+                                        "address": "::1",
+                                        "prefix": "128",
+                                        "scope": "host"
+                                    }
+                                ],
+                                "mtu": 65536,
+                                "promisc": false,
+                                "timestamping": [],
+                                "type": "loopback"
+                            },
+                            "ansible_loadavg": {
+                                "15m": 0.13623046875,
+                                "1m": 0.5224609375,
+                                "5m": 0.3046875
+                            },
+                            "ansible_local": {
+                                "custom": {
+                                    "general": {
+                                        "enabled": "true",
+                                        "package": "httpd",
+                                        "service": "httpd",
+                                        "state": "started"
+                                    }
+                                }
+                            },
+                            "ansible_locally_reachable_ips": {
+                                "ipv4": [
+                                    "127.0.0.0/8",
+                                    "127.0.0.1",
+                                    "192.168.29.35"
+                                ],
+                                "ipv6": [
+                                    "::1",
+                                    "2405:201:c04f:e851:a00:27ff:fe78:b191",
+                                    "fe80::a00:27ff:fe78:b191"
+                                ]
+                            },
+                            "ansible_lsb": {},
+                            "ansible_lvm": {
+                                "lvs": {
+                                    "data": {
+                                        "size_g": "0.78",
+                                        "vg": "research"
+                                    },
+                                    "root": {
+                                        "size_g": "17.00",
+                                        "vg": "rhel"
+                                    },
+                                    "swap": {
+                                        "size_g": "2.00",
+                                        "vg": "rhel"
+                                    }
+                                },
+                                "pvs": {
+                                    "/dev/sda3": {
+                                        "free_g": "0",
+                                        "size_g": "19.00",
+                                        "vg": "rhel"
+                                    },
+                                    "/dev/sdb1": {
+                                        "free_g": "0.48",
+                                        "size_g": "0.48",
+                                        "vg": "research"
+                                    },
+                                    "/dev/sdc1": {
+                                        "free_g": "0.21",
+                                        "size_g": "1.00",
+                                        "vg": "research"
+                                    }
+                                },
+                                "vgs": {
+                                    "research": {
+                                        "free_g": "0.70",
+                                        "num_lvs": "1",
+                                        "num_pvs": "2",
+                                        "size_g": "1.48"
+                                    },
+                                    "rhel": {
+                                        "free_g": "0",
+                                        "num_lvs": "2",
+                                        "num_pvs": "1",
+                                        "size_g": "19.00"
+                                    }
+                                }
+                            },
+                            "ansible_machine": "x86_64",
+                            "ansible_machine_id": "db96c282b9f3421aa395aea1e7ca327e",
+                            "ansible_memfree_mb": 218,
+                            "ansible_memory_mb": {
+                                "nocache": {
+                                    "free": 556,
+                                    "used": 1148
+                                },
+                                "real": {
+                                    "free": 218,
+                                    "total": 1704,
+                                    "used": 1486
+                                },
+                                "swap": {
+                                    "cached": 26,
+                                    "free": 1524,
+                                    "total": 2047,
+                                    "used": 523
+                                }
+                            },
+                            "ansible_memtotal_mb": 1704,
+                            "ansible_mounts": [
+                                {
+                                    "block_available": 1199142,
+                                    "block_size": 4096,
+                                    "block_total": 4439040,
+                                    "block_used": 3239898,
+                                    "device": "/dev/mapper/rhel-root",
+                                    "fstype": "xfs",
+                                    "inode_available": 8603280,
+                                    "inode_total": 8910848,
+                                    "inode_used": 307568,
+                                    "mount": "/",
+                                    "options": "rw,seclabel,relatime,attr2,inode64,logbufs=8,logbsize=32k,noquota",
+                                    "size_available": 4911685632,
+                                    "size_total": 18182307840,
+                                    "uuid": "c9ed5ff1-aa87-4aab-92c2-23f783994800"
+                                },
+                                {
+                                    "block_available": 95364,
+                                    "block_size": 4096,
+                                    "block_total": 245760,
+                                    "block_used": 150396,
+                                    "device": "/dev/sda2",
+                                    "fstype": "xfs",
+                                    "inode_available": 523910,
+                                    "inode_total": 524288,
+                                    "inode_used": 378,
+                                    "mount": "/boot",
+                                    "options": "rw,seclabel,relatime,attr2,inode64,logbufs=8,logbsize=32k,noquota",
+                                    "size_available": 390610944,
+                                    "size_total": 1006632960,
+                                    "uuid": "3016dd7f-2cd2-43ce-be69-ca91401613fa"
+                                }
+                            ],
+                            "ansible_nodename": "serverb.example.com",
+                            "ansible_os_family": "RedHat",
+                            "ansible_pkg_mgr": "dnf",
+                            "ansible_proc_cmdline": {
+                                "BOOT_IMAGE": "(hd0,gpt2)/vmlinuz-6.12.0-211.16.1.el10_2.x86_64",
+                                "crashkernel": "2G-64G:256M,64G-:512M",
+                                "quiet": true,
+                                "rd.lvm.lv": [
+                                    "rhel/root",
+                                    "rhel/swap"
+                                ],
+                                "resume": "UUID=cca3e41c-be87-4c97-a1f7-5fc01e24c3ea",
+                                "rhgb": true,
+                                "ro": true,
+                                "root": "/dev/mapper/rhel-root"
+                            },
+                            "ansible_processor": [
+                                "0",
+                                "GenuineIntel",
+                                "Intel(R) Core(TM) Ultra 5 225H",
+                                "1",
+                                "GenuineIntel",
+                                "Intel(R) Core(TM) Ultra 5 225H"
+                            ],
+                            "ansible_processor_cores": 2,
+                            "ansible_processor_count": 1,
+                            "ansible_processor_nproc": 2,
+                            "ansible_processor_threads_per_core": 1,
+                            "ansible_processor_vcpus": 2,
+                            "ansible_product_name": "VirtualBox",
+                            "ansible_product_serial": "VirtualBox-82a07326-7b47-499a-8094-355ae9f09f70",
+                            "ansible_product_uuid": "2673a082-477b-9a49-8094-355ae9f09f70",
+                            "ansible_product_version": "1.2",
+                            "ansible_python": {
+                                "executable": "/usr/bin/python3",
+                                "has_sslcontext": true,
+                                "type": "cpython",
+                                "version": {
+                                    "major": 3,
+                                    "micro": 13,
+                                    "minor": 12,
+                                    "releaselevel": "final",
+                                    "serial": 0
+                                },
+                                "version_info": [
+                                    3,
+                                    12,
+                                    13,
+                                    "final",
+                                    0
+                                ]
+                            },
+                            "ansible_python_version": "3.12.13",
+                            "ansible_real_group_id": 0,
+                            "ansible_real_user_id": 0,
+                            "ansible_selinux": {
+                                "config_mode": "enforcing",
+                                "mode": "enforcing",
+                                "policyvers": 33,
+                                "status": "enabled",
+                                "type": "targeted"
+                            },
+                            "ansible_selinux_python_present": true,
+                            "ansible_service_mgr": "systemd",
+                            "ansible_ssh_host_key_ecdsa_public": "AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBPJERqzLmkWmmJYLrGErId/a6oc8qQDIPOvvSAF4BSfOnY98XzzLdvGxzCJ8OAEkOKOMIh4PWNQZyE/yJdJkBcg=",
+                            "ansible_ssh_host_key_ecdsa_public_keytype": "ecdsa-sha2-nistp256",
+                            "ansible_ssh_host_key_ed25519_public": "AAAAC3NzaC1lZDI1NTE5AAAAIO48FlVrfdLXQR7vXsQseWtb6uv/roIwHlRFsXPda+Bp",
+                            "ansible_ssh_host_key_ed25519_public_keytype": "ssh-ed25519",
+                            "ansible_ssh_host_key_rsa_public": "AAAAB3NzaC1yc2EAAAADAQABAAABgQCV0DsIHCJCncI7qHzc34an4XNcA+ASoeIVIZA1UMd3fyY/pL+Dt0XM4HE5UfByyc/iT8dTiCruekosLR6JIKz69lRnxTsxDuqVibrjztJf3sECpnOZ2rI8tn7xplKX2YzQIDsI9hhSCj+r4fmbYMHAQqw6iBwnpgBkKdF2wMzfKjY8mmde++PNDVHzHPLplOhtuakyXsqNHoXjkhS5v4xMaBD/ngC6eXUrqbibJUdB3MQiGtiVPOEqgdfk9vV3xEmQ34pgpBSwlN3Tg0e7tvUJGtJpUYWl60gVrChGaiNCF6IQdjjlSJFVg0Ob47gZZDI4gJfmJA78MZQvywV+9j35TEl0Su46u5MjSR9E6r8J1HHuE/D2gjlVU/iP4v2IBYLOWYi/0KyagFksfpAbPqv5UmJJrLn+hKt2kDh3i/sIEeHiccD421P4+9paP/Ja+2e86GfSxoVDGk07l62N59UbG7dKMtlaTR/kaBGY56GJvw6tXUroA+S9yoLO0HRGnVk=",
+                            "ansible_ssh_host_key_rsa_public_keytype": "ssh-rsa",
+                            "ansible_swapfree_mb": 1524,
+                            "ansible_swaptotal_mb": 2047,
+                            "ansible_system": "Linux",
+                            "ansible_system_capabilities": [],
+                            "ansible_system_capabilities_enforced": "False",
+                            "ansible_system_vendor": "innotek GmbH",
+                            "ansible_uptime_seconds": 49687,
+                            "ansible_user_dir": "/root",
+                            "ansible_user_gecos": "Super User",
+                            "ansible_user_gid": 0,
+                            "ansible_user_id": "root",
+                            "ansible_user_shell": "/bin/bash",
+                            "ansible_user_uid": 0,
+                            "ansible_userspace_architecture": "x86_64",
+                            "ansible_userspace_bits": "64",
+                            "ansible_virtualization_role": "guest",
+                            "ansible_virtualization_tech_guest": [
+                                "virtualbox"
+                            ],
+                            "ansible_virtualization_tech_host": [],
+                            "ansible_virtualization_type": "virtualbox",
+                            "gather_subset": [
+                                "all"
+                            ],
+                            "module_setup": true
+                        },
+                        "changed": false,
+                        "deprecations": [],
+                        "warnings": []
+                    },
+                    "resolved_action": "ansible.builtin.gather_facts",
+                    "start": "2026-08-15T18:31:31.193577+00:00",
+                    "task": "Gathering Facts",
+                    "task_action": "gather_facts",
+                    "task_args": "",
+                    "task_path": "/workspaces/example/playbooks/roles.yml:8",
+                    "task_uuid": "4a019e07-d0b3-60c0-61cc-00000000003e",
+                    "uuid": "8fcdc8a6-382f-41fd-933d-05f1ef0a5b19"
+                },
+                {
+                    "__changed": false,
+                    "__duration": "13s",
+                    "__host": "serverb",
+                    "__number": 1,
+                    "__result": "Ok",
+                    "__task": "Install Apache and PHP",
+                    "__task_action": "ansible.builtin.dnf",
+                    "duration": 13.237628,
+                    "end": "2026-08-15T18:31:54.355708+00:00",
+                    "event_loop": null,
+                    "host": "serverb",
+                    "play": "use the phpinfo role on php server",
+                    "play_pattern": "phpserver",
+                    "play_uuid": "4a019e07-d0b3-60c0-61cc-00000000000d",
+                    "playbook": "/workspaces/example/playbooks/roles.yml",
+                    "playbook_uuid": "8eae7632-6e51-4fdc-bc01-c426303636c6",
+                    "remote_addr": "serverb",
+                    "res": {
+                        "_ansible_no_log": false,
+                        "changed": false,
+                        "invocation": {
+                            "module_args": {
+                                "allow_downgrade": false,
+                                "allowerasing": false,
+                                "autoremove": false,
+                                "bugfix": false,
+                                "cacheonly": false,
+                                "conf_file": null,
+                                "disable_excludes": null,
+                                "disable_gpg_check": false,
+                                "disable_plugin": [],
+                                "disablerepo": [],
+                                "download_dir": null,
+                                "download_only": false,
+                                "enable_plugin": [],
+                                "enablerepo": [],
+                                "exclude": [],
+                                "install_repoquery": true,
+                                "install_weak_deps": true,
+                                "installroot": "/",
+                                "list": null,
+                                "lock_timeout": 30,
+                                "name": [
+                                    "httpd",
+                                    "php"
+                                ],
+                                "nobest": false,
+                                "releasever": null,
+                                "security": false,
+                                "skip_broken": false,
+                                "sslverify": true,
+                                "state": "present",
+                                "update_cache": false,
+                                "update_only": false,
+                                "use_backend": "auto",
+                                "validate_certs": true
+                            }
+                        },
+                        "msg": "Nothing to do",
+                        "rc": 0,
+                        "results": []
+                    },
+                    "resolved_action": "ansible.builtin.dnf",
+                    "role": "phpinfo",
+                    "start": "2026-08-15T18:31:41.118080+00:00",
+                    "task": "Install Apache and PHP",
+                    "task_action": "ansible.builtin.dnf",
+                    "task_args": "",
+                    "task_path": "/workspaces/example/roles/phpinfo/tasks/main.yml:3",
+                    "task_uuid": "4a019e07-d0b3-60c0-61cc-000000000013",
+                    "uuid": "79db378d-f67c-4735-b5cb-60604fd9bc54"
+                },
+                {
+                    "__changed": false,
+                    "__duration": "6s",
+                    "__host": "serverb",
+                    "__number": 2,
+                    "__result": "Ok",
+                    "__task": "Copy hello.php",
+                    "__task_action": "ansible.builtin.template",
+                    "duration": 5.805694,
+                    "end": "2026-08-15T18:32:00.207707+00:00",
+                    "event_loop": null,
+                    "host": "serverb",
+                    "play": "use the phpinfo role on php server",
+                    "play_pattern": "phpserver",
+                    "play_uuid": "4a019e07-d0b3-60c0-61cc-00000000000d",
+                    "playbook": "/workspaces/example/playbooks/roles.yml",
+                    "playbook_uuid": "8eae7632-6e51-4fdc-bc01-c426303636c6",
+                    "remote_addr": "serverb",
+                    "res": {
+                        "_ansible_no_log": false,
+                        "changed": false,
+                        "checksum": "1e658b18c242317cb3505dcc03a2fb482d8bace1",
+                        "dest": "/var/www/html/hello.php",
+                        "diff": {
+                            "after": {
+                                "path": "/var/www/html/hello.php"
+                            },
+                            "before": {
+                                "path": "/var/www/html/hello.php"
+                            }
+                        },
+                        "gid": 0,
+                        "group": "root",
+                        "invocation": {
+                            "module_args": {
+                                "_diff_peek": null,
+                                "_original_basename": "hello.php.j2",
+                                "access_time": null,
+                                "access_time_format": "%Y%m%d%H%M.%S",
+                                "attributes": null,
+                                "dest": "/var/www/html/hello.php",
+                                "follow": true,
+                                "force": false,
+                                "group": "root",
+                                "mode": "0644",
+                                "modification_time": null,
+                                "modification_time_format": "%Y%m%d%H%M.%S",
+                                "owner": "root",
+                                "path": "/var/www/html/hello.php",
+                                "recurse": false,
+                                "selevel": null,
+                                "serole": null,
+                                "setype": null,
+                                "seuser": null,
+                                "src": null,
+                                "state": "file",
+                                "unsafe_writes": false
+                            }
+                        },
+                        "mode": "0644",
+                        "owner": "root",
+                        "path": "/var/www/html/hello.php",
+                        "secontext": "system_u:object_r:httpd_sys_content_t:s0",
+                        "size": 21,
+                        "state": "file",
+                        "uid": 0
+                    },
+                    "resolved_action": "ansible.builtin.template",
+                    "role": "phpinfo",
+                    "start": "2026-08-15T18:31:54.402013+00:00",
+                    "task": "Copy hello.php",
+                    "task_action": "ansible.builtin.template",
+                    "task_args": "",
+                    "task_path": "/workspaces/example/roles/phpinfo/tasks/main.yml:10",
+                    "task_uuid": "4a019e07-d0b3-60c0-61cc-000000000014",
+                    "uuid": "64ca24c2-6b5c-4da8-867e-de2c01574db6"
+                },
+                {
+                    "__changed": false,
+                    "__duration": "4s",
+                    "__host": "serverb",
+                    "__number": 3,
+                    "__result": "Ok",
+                    "__task": "Enable Apache",
+                    "__task_action": "ansible.builtin.service",
+                    "duration": 4.048492,
+                    "end": "2026-08-15T18:32:04.306263+00:00",
+                    "event_loop": null,
+                    "host": "serverb",
+                    "play": "use the phpinfo role on php server",
+                    "play_pattern": "phpserver",
+                    "play_uuid": "4a019e07-d0b3-60c0-61cc-00000000000d",
+                    "playbook": "/workspaces/example/playbooks/roles.yml",
+                    "playbook_uuid": "8eae7632-6e51-4fdc-bc01-c426303636c6",
+                    "remote_addr": "serverb",
+                    "res": {
+                        "_ansible_no_log": false,
+                        "changed": false,
+                        "enabled": true,
+                        "invocation": {
+                            "module_args": {
+                                "daemon_reexec": false,
+                                "daemon_reload": false,
+                                "enabled": true,
+                                "force": null,
+                                "masked": null,
+                                "name": "httpd",
+                                "no_block": false,
+                                "scope": "system",
+                                "state": "started"
+                            }
+                        },
+                        "name": "httpd",
+                        "state": "started",
+                        "status": {
+                            "AccessSELinuxContext": "system_u:object_r:httpd_unit_file_t:s0",
+                            "ActiveEnterTimestamp": "Sat 2026-08-15 22:33:23 IST",
+                            "ActiveEnterTimestampMonotonic": "44390587213",
+                            "ActiveExitTimestamp": "Sat 2026-08-15 22:33:22 IST",
+                            "ActiveExitTimestampMonotonic": "44389325466",
+                            "ActiveState": "active",
+                            "After": "remote-fs.target system.slice -.mount systemd-journald.socket httpd-init.service tmp.mount nss-lookup.target systemd-tmpfiles-setup.service basic.target network.target sysinit.target",
+                            "AllowIsolate": "no",
+                            "AssertResult": "yes",
+                            "AssertTimestamp": "Sat 2026-08-15 22:33:23 IST",
+                            "AssertTimestampMonotonic": "44390459972",
+                            "Before": "shutdown.target multi-user.target",
+                            "BindLogSockets": "no",
+                            "BlockIOAccounting": "no",
+                            "BlockIOWeight": "[not set]",
+                            "CPUAccounting": "yes",
+                            "CPUAffinityFromNUMA": "no",
+                            "CPUQuotaPerSecUSec": "infinity",
+                            "CPUQuotaPeriodUSec": "infinity",
+                            "CPUSchedulingPolicy": "0",
+                            "CPUSchedulingPriority": "0",
+                            "CPUSchedulingResetOnFork": "no",
+                            "CPUShares": "[not set]",
+                            "CPUUsageNSec": "8956297000",
+                            "CPUWeight": "[not set]",
+                            "CacheDirectoryMode": "0755",
+                            "CanFreeze": "yes",
+                            "CanIsolate": "no",
+                            "CanLiveMount": "yes",
+                            "CanReload": "yes",
+                            "CanStart": "yes",
+                            "CanStop": "yes",
+                            "CapabilityBoundingSet": "cap_chown cap_dac_override cap_dac_read_search cap_fowner cap_fsetid cap_kill cap_setgid cap_setuid cap_setpcap cap_linux_immutable cap_net_bind_service cap_net_broadcast cap_net_admin cap_net_raw cap_ipc_lock cap_ipc_owner cap_sys_chroot cap_sys_ptrace cap_sys_pacct cap_sys_admin cap_sys_boot cap_sys_nice cap_sys_resource cap_sys_tty_config cap_lease cap_audit_write cap_audit_control cap_setfcap cap_mac_override cap_mac_admin cap_block_suspend cap_audit_read cap_perfmon cap_bpf cap_checkpoint_restore",
+                            "CleanResult": "success",
+                            "CollectMode": "inactive",
+                            "ConditionResult": "yes",
+                            "ConditionTimestamp": "Sat 2026-08-15 22:33:23 IST",
+                            "ConditionTimestampMonotonic": "44390459968",
+                            "ConfigurationDirectoryMode": "0755",
+                            "Conflicts": "shutdown.target",
+                            "ControlGroup": "/system.slice/httpd.service",
+                            "ControlGroupId": "25380",
+                            "ControlPID": "0",
+                            "CoredumpFilter": "0x33",
+                            "CoredumpReceive": "no",
+                            "DebugInvocation": "no",
+                            "DefaultDependencies": "yes",
+                            "DefaultMemoryLow": "0",
+                            "DefaultMemoryMin": "0",
+                            "DefaultStartupMemoryLow": "0",
+                            "Delegate": "no",
+                            "Description": "The Apache HTTP Server",
+                            "DeviceAllow": "char-rtc r",
+                            "DevicePolicy": "closed",
+                            "Documentation": "\"man:httpd.service(8)\"",
+                            "DropInPaths": "/etc/systemd/system/httpd.service.d/php-fpm.conf",
+                            "DynamicUser": "no",
+                            "EffectiveMemoryHigh": "1787789312",
+                            "EffectiveMemoryMax": "1787789312",
+                            "EffectiveTasksMax": "10514",
+                            "Environment": "LANG=C",
+                            "ExecMainCode": "0",
+                            "ExecMainExitTimestampMonotonic": "0",
+                            "ExecMainHandoffTimestamp": "Sat 2026-08-15 22:33:23 IST",
+                            "ExecMainHandoffTimestampMonotonic": "44390495657",
+                            "ExecMainPID": "17352",
+                            "ExecMainStartTimestamp": "Sat 2026-08-15 22:33:23 IST",
+                            "ExecMainStartTimestampMonotonic": "44390466380",
+                            "ExecMainStatus": "0",
+                            "ExecReload": "{ path=/usr/sbin/httpd ; argv[]=/usr/sbin/httpd $OPTIONS -k graceful ; ignore_errors=no ; start_time=[n/a] ; stop_time=[n/a] ; pid=0 ; code=(null) ; status=0/0 }",
+                            "ExecReloadEx": "{ path=/usr/sbin/httpd ; argv[]=/usr/sbin/httpd $OPTIONS -k graceful ; flags= ; start_time=[n/a] ; stop_time=[n/a] ; pid=0 ; code=(null) ; status=0/0 }",
+                            "ExecStart": "{ path=/usr/sbin/httpd ; argv[]=/usr/sbin/httpd $OPTIONS -DFOREGROUND ; ignore_errors=no ; start_time=[Sat 2026-08-15 22:33:23 IST] ; stop_time=[n/a] ; pid=17352 ; code=(null) ; status=0/0 }",
+                            "ExecStartEx": "{ path=/usr/sbin/httpd ; argv[]=/usr/sbin/httpd $OPTIONS -DFOREGROUND ; flags= ; start_time=[Sat 2026-08-15 22:33:23 IST] ; stop_time=[n/a] ; pid=17352 ; code=(null) ; status=0/0 }",
+                            "ExitType": "main",
+                            "ExtensionImagePolicy": "root=verity+signed+encrypted+unprotected+absent:usr=verity+signed+encrypted+unprotected+absent:home=encrypted+unprotected+absent:srv=encrypted+unprotected+absent:tmp=encrypted+unprotected+absent:var=encrypted+unprotected+absent",
+                            "FailureAction": "none",
+                            "FileDescriptorStoreMax": "0",
+                            "FileDescriptorStorePreserve": "restart",
+                            "FinalKillSignal": "9",
+                            "FragmentPath": "/usr/lib/systemd/system/httpd.service",
+                            "FreezerState": "running",
+                            "GID": "[not set]",
+                            "GuessMainPID": "yes",
+                            "IOAccounting": "no",
+                            "IOReadBytes": "[not set]",
+                            "IOReadOperations": "[not set]",
+                            "IOSchedulingClass": "2",
+                            "IOSchedulingPriority": "4",
+                            "IOWeight": "[not set]",
+                            "IOWriteBytes": "[not set]",
+                            "IOWriteOperations": "[not set]",
+                            "IPAccounting": "no",
+                            "IPEgressBytes": "[no data]",
+                            "IPEgressPackets": "[no data]",
+                            "IPIngressBytes": "[no data]",
+                            "IPIngressPackets": "[no data]",
+                            "Id": "httpd.service",
+                            "IgnoreOnIsolate": "no",
+                            "IgnoreSIGPIPE": "yes",
+                            "InactiveEnterTimestamp": "Sat 2026-08-15 22:33:23 IST",
+                            "InactiveEnterTimestampMonotonic": "44390451930",
+                            "InactiveExitTimestamp": "Sat 2026-08-15 22:33:23 IST",
+                            "InactiveExitTimestampMonotonic": "44390468783",
+                            "InvocationID": "325430e60bb94a769cdab33cd046073c",
+                            "JobRunningTimeoutUSec": "infinity",
+                            "JobTimeoutAction": "none",
+                            "JobTimeoutUSec": "infinity",
+                            "KeyringMode": "private",
+                            "KillMode": "mixed",
+                            "KillSignal": "28",
+                            "LimitAS": "infinity",
+                            "LimitASSoft": "infinity",
+                            "LimitCORE": "infinity",
+                            "LimitCORESoft": "infinity",
+                            "LimitCPU": "infinity",
+                            "LimitCPUSoft": "infinity",
+                            "LimitDATA": "infinity",
+                            "LimitDATASoft": "infinity",
+                            "LimitFSIZE": "infinity",
+                            "LimitFSIZESoft": "infinity",
+                            "LimitLOCKS": "infinity",
+                            "LimitLOCKSSoft": "infinity",
+                            "LimitMEMLOCK": "8388608",
+                            "LimitMEMLOCKSoft": "8388608",
+                            "LimitMSGQUEUE": "819200",
+                            "LimitMSGQUEUESoft": "819200",
+                            "LimitNICE": "0",
+                            "LimitNICESoft": "0",
+                            "LimitNOFILE": "524288",
+                            "LimitNOFILESoft": "1024",
+                            "LimitNPROC": "6571",
+                            "LimitNPROCSoft": "6571",
+                            "LimitRSS": "infinity",
+                            "LimitRSSSoft": "infinity",
+                            "LimitRTPRIO": "0",
+                            "LimitRTPRIOSoft": "0",
+                            "LimitRTTIME": "infinity",
+                            "LimitRTTIMESoft": "infinity",
+                            "LimitSIGPENDING": "6571",
+                            "LimitSIGPENDINGSoft": "6571",
+                            "LimitSTACK": "infinity",
+                            "LimitSTACKSoft": "8388608",
+                            "LiveMountResult": "success",
+                            "LoadState": "loaded",
+                            "LockPersonality": "yes",
+                            "LogLevelMax": "-1",
+                            "LogRateLimitBurst": "0",
+                            "LogRateLimitIntervalUSec": "0",
+                            "LogsDirectoryMode": "0755",
+                            "MainPID": "17352",
+                            "ManagedOOMMemoryPressure": "auto",
+                            "ManagedOOMMemoryPressureDurationUSec": "[not set]",
+                            "ManagedOOMMemoryPressureLimit": "0",
+                            "ManagedOOMPreference": "none",
+                            "ManagedOOMSwap": "auto",
+                            "MemoryAccounting": "yes",
+                            "MemoryAvailable": "513449984",
+                            "MemoryCurrent": "14352384",
+                            "MemoryDenyWriteExecute": "yes",
+                            "MemoryHigh": "infinity",
+                            "MemoryKSM": "no",
+                            "MemoryLimit": "infinity",
+                            "MemoryLow": "0",
+                            "MemoryMax": "infinity",
+                            "MemoryMin": "0",
+                            "MemoryPeak": "15302656",
+                            "MemoryPressureThresholdUSec": "200ms",
+                            "MemoryPressureWatch": "auto",
+                            "MemorySwapCurrent": "733184",
+                            "MemorySwapMax": "infinity",
+                            "MemorySwapPeak": "733184",
+                            "MemoryZSwapCurrent": "0",
+                            "MemoryZSwapMax": "infinity",
+                            "MemoryZSwapWriteback": "yes",
+                            "MountAPIVFS": "no",
+                            "MountImagePolicy": "root=verity+signed+encrypted+unprotected+absent:usr=verity+signed+encrypted+unprotected+absent:home=encrypted+unprotected+absent:srv=encrypted+unprotected+absent:tmp=encrypted+unprotected+absent:var=encrypted+unprotected+absent",
+                            "NFileDescriptorStore": "0",
+                            "NRestarts": "0",
+                            "NUMAPolicy": "n/a",
+                            "Names": "httpd.service",
+                            "NeedDaemonReload": "no",
+                            "Nice": "0",
+                            "NoNewPrivileges": "no",
+                            "NonBlocking": "no",
+                            "NotifyAccess": "main",
+                            "OOMPolicy": "continue",
+                            "OOMScoreAdjust": "0",
+                            "OnFailureJobMode": "replace",
+                            "OnSuccessJobMode": "fail",
+                            "Perpetual": "no",
+                            "PrivateDevices": "yes",
+                            "PrivateIPC": "no",
+                            "PrivateMounts": "no",
+                            "PrivateNetwork": "no",
+                            "PrivatePIDs": "no",
+                            "PrivateTmp": "yes",
+                            "PrivateTmpEx": "connected",
+                            "PrivateUsers": "no",
+                            "PrivateUsersEx": "no",
+                            "ProcSubset": "all",
+                            "ProtectClock": "yes",
+                            "ProtectControlGroups": "yes",
+                            "ProtectControlGroupsEx": "yes",
+                            "ProtectHome": "read-only",
+                            "ProtectHostname": "yes",
+                            "ProtectKernelLogs": "yes",
+                            "ProtectKernelModules": "yes",
+                            "ProtectKernelTunables": "yes",
+                            "ProtectProc": "default",
+                            "ProtectSystem": "yes",
+                            "RefuseManualStart": "no",
+                            "RefuseManualStop": "no",
+                            "ReloadResult": "success",
+                            "ReloadSignal": "1",
+                            "RemainAfterExit": "no",
+                            "RemoveIPC": "no",
+                            "Requires": "sysinit.target system.slice",
+                            "Restart": "no",
+                            "RestartKillSignal": "28",
+                            "RestartMaxDelayUSec": "infinity",
+                            "RestartMode": "normal",
+                            "RestartSteps": "0",
+                            "RestartUSec": "100ms",
+                            "RestartUSecNext": "100ms",
+                            "RestrictNamespaces": "yes",
+                            "RestrictRealtime": "yes",
+                            "RestrictSUIDSGID": "yes",
+                            "Result": "success",
+                            "RootDirectoryStartOnly": "no",
+                            "RootEphemeral": "no",
+                            "RootImagePolicy": "root=verity+signed+encrypted+unprotected+absent:usr=verity+signed+encrypted+unprotected+absent:home=encrypted+unprotected+absent:srv=encrypted+unprotected+absent:tmp=encrypted+unprotected+absent:var=encrypted+unprotected+absent",
+                            "RuntimeDirectoryMode": "0755",
+                            "RuntimeDirectoryPreserve": "no",
+                            "RuntimeMaxUSec": "infinity",
+                            "RuntimeRandomizedExtraUSec": "0",
+                            "SameProcessGroup": "no",
+                            "SecureBits": "0",
+                            "SendSIGHUP": "no",
+                            "SendSIGKILL": "yes",
+                            "SetLoginEnvironment": "no",
+                            "Slice": "system.slice",
+                            "StandardError": "inherit",
+                            "StandardInput": "null",
+                            "StandardOutput": "journal",
+                            "StartLimitAction": "none",
+                            "StartLimitBurst": "5",
+                            "StartLimitIntervalUSec": "10s",
+                            "StartupBlockIOWeight": "[not set]",
+                            "StartupCPUShares": "[not set]",
+                            "StartupCPUWeight": "[not set]",
+                            "StartupIOWeight": "[not set]",
+                            "StartupMemoryHigh": "infinity",
+                            "StartupMemoryLow": "0",
+                            "StartupMemoryMax": "infinity",
+                            "StartupMemorySwapMax": "infinity",
+                            "StartupMemoryZSwapMax": "infinity",
+                            "StateChangeTimestamp": "Sat 2026-08-15 22:33:23 IST",
+                            "StateChangeTimestampMonotonic": "44390587213",
+                            "StateDirectoryMode": "0755",
+                            "StatusErrno": "0",
+                            "StatusText": "Total requests: 2; Idle/Busy workers 100/0;Requests/sec: 0.000377; Bytes served/sec:   0 B/sec",
+                            "StopWhenUnneeded": "no",
+                            "SubState": "running",
+                            "SuccessAction": "none",
+                            "SurviveFinalKillSignal": "no",
+                            "SyslogFacility": "3",
+                            "SyslogLevel": "6",
+                            "SyslogLevelPrefix": "yes",
+                            "SyslogPriority": "30",
+                            "SystemCallArchitectures": "native",
+                            "SystemCallErrorNumber": "2147483646",
+                            "TTYReset": "no",
+                            "TTYVHangup": "no",
+                            "TTYVTDisallocate": "no",
+                            "TasksAccounting": "yes",
+                            "TasksCurrent": "177",
+                            "TasksMax": "10514",
+                            "TimeoutAbortUSec": "1min 30s",
+                            "TimeoutCleanUSec": "infinity",
+                            "TimeoutStartFailureMode": "terminate",
+                            "TimeoutStartUSec": "1min 30s",
+                            "TimeoutStopFailureMode": "terminate",
+                            "TimeoutStopUSec": "1min 30s",
+                            "TimerSlackNSec": "50000",
+                            "Transient": "no",
+                            "Type": "notify",
+                            "UID": "[not set]",
+                            "UMask": "0022",
+                            "UnitFilePreset": "disabled",
+                            "UnitFileState": "enabled",
+                            "UtmpMode": "init",
+                            "WantedBy": "multi-user.target",
+                            "Wants": "httpd-init.service php-fpm.service -.mount",
+                            "WantsMountsFor": "/var/tmp /tmp",
+                            "WatchdogSignal": "6",
+                            "WatchdogTimestampMonotonic": "0",
+                            "WatchdogUSec": "0"
+                        }
+                    },
+                    "resolved_action": "ansible.builtin.service",
+                    "role": "phpinfo",
+                    "start": "2026-08-15T18:32:00.257771+00:00",
+                    "task": "Enable Apache",
+                    "task_action": "ansible.builtin.service",
+                    "task_args": "",
+                    "task_path": "/workspaces/example/roles/phpinfo/tasks/main.yml:19",
+                    "task_uuid": "4a019e07-d0b3-60c0-61cc-000000000015",
+                    "uuid": "11a7a719-a2f1-4470-9dbb-c9fe51a49560"
+                }
+            ],
+            "uuid": "4a019e07-d0b3-60c0-61cc-00000000000d"
+        }
+    ],
+    "settings_entries": {
+        "ansible-navigator": {
+            "ansible": {
+                "config": {
+                    "help": false,
+                    "path": "/workspaces/example/Praveen/ansible.cfg"
+                },
+                "doc": {
+                    "help": false,
+                    "plugin": {
+                        "type": "module"
+                    }
+                },
+                "inventory": {
+                    "help": false
+                },
+                "playbook": {
+                    "help": false,
+                    "path": "/workspaces/example/playbooks/roles.yml"
+                }
+            },
+            "ansible-builder": {
+                "help": false,
+                "workdir": "/workspaces/example"
+            },
+            "ansible-runner": {
+                "job-events": false
+            },
+            "app": "run",
+            "collection-doc-cache-path": "/root/.cache/ansible-navigator/collection_doc_cache.db",
+            "color": {
+                "enable": true,
+                "osc4": true
+            },
+            "editor": {
+                "command": "vi +{line_number} {filename}",
+                "console": true
+            },
+            "enable-prompts": false,
+            "exec": {
+                "command": "/bin/bash",
+                "shell": true
+            },
+            "execution-environment": {
+                "container-engine": "podman",
+                "enabled": true,
+                "image": "registry.redhat.io/ansible-automation-platform-25/ee-supported-rhel8:latest",
+                "pull": {
+                    "policy": "tag"
+                }
+            },
+            "format": "yaml",
+            "images": {
+                "details": [
+                    "everything"
+                ]
+            },
+            "logging": {
+                "append": true,
+                "file": "/workspaces/example/ansible-navigator.log",
+                "level": "warning"
+            },
+            "mode": "stdout",
+            "playbook-artifact": {
+                "enable": true,
+                "save-as": "{playbook_dir}/{playbook_name}-artifact-{time_stamp}.json"
+            },
+            "settings": {
+                "effective": false,
+                "sample": false,
+                "schema": "json",
+                "sources": false
+            },
+            "time-zone": "UTC"
+        }
+    },
+    "settings_sources": {
+        "ansible-navigator.ansible-builder.help": "Defaults",
+        "ansible-navigator.ansible-builder.workdir": "Defaults",
+        "ansible-navigator.ansible-lint.config": "Not set",
+        "ansible-navigator.ansible-lint.lintables": "Not set",
+        "ansible-navigator.ansible-runner.artifact-dir": "Not set",
+        "ansible-navigator.ansible-runner.job-events": "Defaults",
+        "ansible-navigator.ansible-runner.rotate-artifacts-count": "Not set",
+        "ansible-navigator.ansible-runner.timeout": "Not set",
+        "ansible-navigator.ansible.cmdline": "Not set",
+        "ansible-navigator.ansible.config.help": "Defaults",
+        "ansible-navigator.ansible.config.path": "Environment variable",
+        "ansible-navigator.ansible.doc.help": "Defaults",
+        "ansible-navigator.ansible.doc.plugin.name": "Not set",
+        "ansible-navigator.ansible.doc.plugin.type": "Defaults",
+        "ansible-navigator.ansible.inventory.entries": "Not set",
+        "ansible-navigator.ansible.inventory.help": "Defaults",
+        "ansible-navigator.ansible.playbook.help": "Defaults",
+        "ansible-navigator.ansible.playbook.path": "Command line",
+        "ansible-navigator.app": "Command line",
+        "ansible-navigator.collection-doc-cache-path": "Defaults",
+        "ansible-navigator.color.enable": "Defaults",
+        "ansible-navigator.color.osc4": "Defaults",
+        "ansible-navigator.editor.command": "Defaults",
+        "ansible-navigator.editor.console": "Defaults",
+        "ansible-navigator.enable-prompts": "Defaults",
+        "ansible-navigator.exec.command": "Defaults",
+        "ansible-navigator.exec.shell": "Defaults",
+        "ansible-navigator.execution-environment.container-engine": "Automatically determined",
+        "ansible-navigator.execution-environment.container-options": "Not set",
+        "ansible-navigator.execution-environment.enabled": "Defaults",
+        "ansible-navigator.execution-environment.environment-variables.pass": "Not set",
+        "ansible-navigator.execution-environment.environment-variables.set": "Not set",
+        "ansible-navigator.execution-environment.image": "Defaults",
+        "ansible-navigator.execution-environment.pull.arguments": "Not set",
+        "ansible-navigator.execution-environment.pull.policy": "Defaults",
+        "ansible-navigator.execution-environment.volume-mounts": "Not set",
+        "ansible-navigator.format": "Defaults",
+        "ansible-navigator.images.details": "Defaults",
+        "ansible-navigator.inventory-columns": "Not set",
+        "ansible-navigator.logging.append": "Defaults",
+        "ansible-navigator.logging.file": "Defaults",
+        "ansible-navigator.logging.level": "Defaults",
+        "ansible-navigator.mode": "Command line",
+        "ansible-navigator.playbook-artifact.enable": "Defaults",
+        "ansible-navigator.playbook-artifact.replay": "Not set",
+        "ansible-navigator.playbook-artifact.save-as": "Defaults",
+        "ansible-navigator.settings.effective": "Defaults",
+        "ansible-navigator.settings.sample": "Defaults",
+        "ansible-navigator.settings.schema": "Defaults",
+        "ansible-navigator.settings.sources": "Defaults",
+        "ansible-navigator.time-zone": "Defaults",
+        "settings_file_path": "None",
+        "settings_file_source": "None"
+    },
+    "status": "successful",
+    "status_color": 10,
+    "stdout": [
+        "/usr/lib64/python3.12/site-packages/cryptography/hazmat/backends/openssl/backend.py:8: CryptographyDeprecationWarning: You are using OpenSSL < 3.0. Support for OpenSSL < 3.0 is deprecated and will be removed in the next release. Please upgrade to OpenSSL 3.0 or later.",
+        "  from cryptography.hazmat.bindings.openssl import binding",
+        "/usr/local/lib/python3.12/site-packages/paramiko/pkey.py:82: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.",
+        "  \"cipher\": algorithms.TripleDES,",
+        "/usr/local/lib/python3.12/site-packages/paramiko/transport.py:243: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.",
+        "  \"class\": algorithms.TripleDES,",
+        "",
+        "PLAY [use the balancer role on balancer hosts] *********************************",
+        "",
+        "TASK [Gathering Facts] *********************************************************",
+        "\u001b[0;32mok: [serverb]\u001b[0m",
+        "",
+        "TASK [balancer : Install HAProxy] **********************************************",
+        "\u001b[0;32mok: [serverb]\u001b[0m",
+        "",
+        "TASK [balancer : Copy HAProxy configuration] ***********************************",
+        "\u001b[0;32mok: [serverb]\u001b[0m",
+        "",
+        "TASK [balancer : Enable HAProxy] ***********************************************",
+        "\u001b[0;32mok: [serverb]\u001b[0m",
+        "",
+        "PLAY [use the phpinfo role on php server] **************************************",
+        "",
+        "TASK [Gathering Facts] *********************************************************",
+        "\u001b[0;32mok: [serverb]\u001b[0m",
+        "",
+        "TASK [phpinfo : Install Apache and PHP] ****************************************",
+        "\u001b[0;32mok: [serverb]\u001b[0m",
+        "",
+        "TASK [phpinfo : Copy hello.php] ************************************************",
+        "\u001b[0;32mok: [serverb]\u001b[0m",
+        "",
+        "TASK [phpinfo : Enable Apache] *************************************************",
+        "\u001b[0;32mok: [serverb]\u001b[0m",
+        "",
+        "PLAY RECAP *********************************************************************",
+        "\u001b[0;32mserverb\u001b[0m                    : \u001b[0;32mok=8   \u001b[0m changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   "
+    ],
+    "version": "2.0.0"
+}

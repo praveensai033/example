@@ -1,0 +1,12 @@
+---
+- name: use the balancer role on balancer hosts
+  hosts: balancer
+  become: true
+  roles:
+    - balancer
+
+- name: use the phpinfo role on php server
+  hosts: phpserver
+  become: true
+  roles:
+    - phpinfo

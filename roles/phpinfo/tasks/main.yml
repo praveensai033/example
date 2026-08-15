@@ -1,0 +1,23 @@
+---
+# tasks file for phpinfo
+- name: Install Apache and PHP
+  ansible.builtin.dnf:
+    name:
+      - httpd
+      - php
+    state: present
+
+- name: Copy hello.php
+  ansible.builtin.template:
+    src: hello.php.j2
+    dest: /var/www/html/hello.php
+    owner: root
+    group: root
+    mode: "0644"
+  notify: Restart Apache
+
+- name: Enable Apache
+  ansible.builtin.service:
+    name: httpd
+    state: started
+    enabled: true
