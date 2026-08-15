@@ -1,0 +1,9 @@
+---
+- name: Configure selinux on managed nodes
+  hosts: all
+  become: true
+  vars:
+    selinux_policy: targeted
+    selinux_state: enforcing
+  roles:
+    - redhat.rhel_system_roles.selinux

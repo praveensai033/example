@@ -4,6 +4,11 @@
   "containerUser": "root",
   "remoteUser": "root",
   "userEnvProbe": "none",
+  "containerEnv": {
+    "LANG": "C.UTF-8",
+    "LC_ALL": "C.UTF-8",
+    "PYTHONPATH": "/usr/local/lib/python3.12/site-packages"
+  },
   "remoteEnv": {
     "SHELL": "/bin/bash"
   },
