@@ -1,0 +1,39 @@
+---
+- name: Create the LVM partition
+  hosts: balancers
+  become: true
+  ignore_errors: true
+  tasks:
+    - name: Check the vg exists or not
+      ansible.builtin.debug:
+        msg: "vg not found"
+      when: ansible_facts['lvm']['vgs']['research'] is not defined
+
+    - name: Create the lv of 500 MB
+      ansible.builtin.lvol:
+        vg: research
+        lv: data
+        size: 500M
+      when: ansible_facts['lvm']['vgs']['research'] is defined
+
+    - name: display the research vgs status
+      ansible.builtin.debug:
+        msg: "Insufficient size of vg"
+      when:
+        - ansible_facts['lvm']['vgs']['research'] is defined
+        - ansible_facts['lvm']['vgs']['research']['size_g']  | float < 0.5
+
+    - name: Create the lv of 200MB
+      ansible.builtin.lvol:
+        vg: research
+        lv: data
+        size: 200m
+      when:
+        - ansible_facts['lvm']['vgs']['research'] is defined
+        - ansible_facts['lvm']['vgs']['research']['size_g'] | float < 0.5
+
+    - name: Create the filesystem for lvm
+      ansible.builtin.filesystem:
+        dev: /dev/research/data
+        fstype: ext4
+      when: ansible_facts['lvm']['vgs']['research'] is defined

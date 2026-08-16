@@ -7,7 +7,7 @@ serverb
 [prod]
 serverb
 
-[balancer]
+[balancers]
 serverb
 
 [phpserver]
