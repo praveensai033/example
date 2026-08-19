@@ -1,0 +1,21 @@
+---
+- name: Create the webcontent
+  hosts: dev
+  become: true
+  tasks:
+    - name: Create the directory
+      ansible.builtin.file:
+        path: /webdev
+        owner: root
+        mode: "2775"
+        state: directory
+
+    - name: Create the symbolic link
+      ansible.builtin.file:
+        src: /webdev
+        dest: /var/www/html//webdev
+        state: link
+    - name: Create the index,file
+      ansible.builtin.copy:
+        dest: /webdev/index.html
+        content: "Development"

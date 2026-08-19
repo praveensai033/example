@@ -1,0 +1,43 @@
+---
+- name: Create the hwreport file
+  hosts: all
+  become: true
+  tasks:
+    - name: Download the hwreport file
+      ansible.builtin.get_url:
+        url: http://192.168.29.35/ex407/
+        dest: /root/hwreport.txt
+
+    - name: Generate the file with replace
+      ansible.builtin.replace:
+        regexp: "{{ item.src }}"
+        replace: "{{ item.dest }}"
+        path: /root/hwreport.txt
+      loop:
+        - src: "hostname"
+          dest: "inventory_hostname"
+
+        - src: "biosversion"
+          dest: "{{ ansible_facts['bios_version'] | default('NONE') }}"
+        - src: "memory"
+          dest: "{{ ansible_facts['memtotal_mb'] | default('NONE') }}"
+        - src: "vdasize"
+          dest: >-
+            {{
+              ansible_facts['devices']['sdb']['size']
+              if 'sdb' in ansible_facts['devices']
+              else 'NONE'
+            }}
+        - src: "vdbsize"
+          dest: >-
+            {{ ansible_facts['devices']['sdc']['size']
+              if 'sdc' in ansible_facts['devices']
+              else 'NONE'
+            }}
+
+        - src: "vdcsize"
+          dest: >-
+            {{ ansible_facts['devices']['sdd']['size']
+              if 'sdd' in ansible_facts['devices']
+              else 'NONE'
+             }}
