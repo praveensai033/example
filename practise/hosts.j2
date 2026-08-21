@@ -1,0 +1,8 @@
+127.0.0.1 localhost localhost.localdomain localhost4 localhost.localdomain 
+::1 localhost localhost.localdomain localhosté localhost.localdomains
+
+{% for hosts in groups['dev'] %}
+
+{{ ansible_facts['default_ipv4']['address'] }} {{ ansible_facts['fqdn'] }} {{ ansible_facts['hostname'] }}
+
+{% endfor %}

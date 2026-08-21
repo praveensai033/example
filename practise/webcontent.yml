@@ -1,0 +1,34 @@
+---
+- name: Create the webcontent
+  hosts: dev
+  become: true
+  tasks:
+    - name: Create the webdev group
+      ansible.builtin.group:
+        name: webdev
+        state: present
+    - name: Create the directory
+      ansible.builtin.file:
+        path: /webdevi
+        owner: root
+        group: webdev
+        mode: "2775"
+        setype: httpd_sys_content_t
+        state: directory
+    - name: Create the symbolic link
+      ansible.builtin.file:
+        src: /webdevi
+        dest: /var/www/html/webdevi
+        state: link
+        setype: httpd_sys_content_t
+    - name: Add the line in file
+      ansible.builtin.copy:
+        content: "Development by practice pravceen]"
+        dest: /webdevi/index.html
+        setype: httpd_sys_content_t
+        mode: "0644"
+
+    - name: Restart the http
+      ansible.builtin.service:
+        name: httpd
+        state: restarted

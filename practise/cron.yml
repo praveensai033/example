@@ -1,0 +1,12 @@
+---
+- name: Create t he crontab
+  hosts: all
+  become: true
+  tasks:
+    - name: Create the cron file
+      ansible.builtin.cron:
+        name: "cron for natasha"
+        minute: "*/2"
+        job: 'logger "EX254 in progress"'
+        user: praveensai
+        state: present

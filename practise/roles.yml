@@ -1,0 +1,11 @@
+---
+- name: Use the balancer roles from galaxy
+  hosts: balancers
+  become: true
+  roles:
+    - balancer
+- name: Use the php role on webservers
+  hosts: webservers
+  become: true
+  roles:
+    - phpinfo

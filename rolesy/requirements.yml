@@ -1,0 +1,6 @@
+---
+- name: phpinfo
+  src: http://rhce.domain7.example.com/materials/phpinfo.tar
+
+- name: haproxy
+  src: http://rhce.domain7.example.com/materials/haproxy.tar

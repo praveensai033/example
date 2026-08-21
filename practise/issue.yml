@@ -1,0 +1,30 @@
+---
+- name: Replace the contents
+  hosts: all
+  become: true
+  tasks:
+    - name: Replace the contents in dev
+      ansible.builtin.copy:
+        content: " Developingg"
+        dest: /etc/issuees_dev
+        owner: root
+        group: root
+        mode: "0644"
+      when: inventory_hostname in groups['dev']
+    - name: Replace the contents in test
+      ansible.builtin.copy:
+        content: "Testtting"
+        dest: /etc/isssue_test
+        owner: root
+        group: root
+        mode: "0644"
+      when: inventory_hostname in groups['test']
+
+    - name: Replace the contents in prod
+      ansible.builtin.copy:
+        content: "Prodding"
+        dest: /etc/issuee_prod
+        owner: root
+        group: root
+        mode: "0644"
+      when: inventory_hostname in groups['prod']

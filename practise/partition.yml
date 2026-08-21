@@ -1,0 +1,17 @@
+---
+- name: Create the partitions
+  hosts: balancers
+  become: true
+  tasks:
+    - name: Check the status of the vgs
+      ansible.builtin.stat:
+        path: /dev/sda
+      register: vda.stat
+    - name: create the sda partition
+      ansible.builtin.parted:
+        device: /dev/sda
+        number: 1
+        state: present
+      when:
+        - ansible_facts['devices']['sda'] is defined
+        - ansible_facts['devices']['sda']['size']
