@@ -1,0 +1,22 @@
+---
+- name: Configure the webserver
+  hosts: web
+  become: true
+  tasks:
+    - name: Create the file
+      ansible.builtin.template:
+        src: templates/index.html.j2
+        dest: /var/www/html/index/html
+        mode: "0644"
+
+    - name: Open the firewall port for http
+      ansible.posix.firewalld:
+        service: http
+        state: enabled
+        permanent: true
+        immediate: true
+
+    - name: Restart the httpd
+      ansible.builtin.service:
+        name: httpd
+        state: restarted

@@ -1,0 +1,35 @@
+---
+- name: Create the webcontent
+  hosts: dev
+  become: true
+  tasks:
+    - name: Create the devops group
+      ansible.builtin.group:
+        name: webdev
+        state: present
+
+    - name: Create the directory geetha
+      ansible.builtin.file:
+        path: /geetha
+        state: directory
+        setype: httpd_sys_content_t
+        mode: "2775"
+
+    - name: Create the symbolic link
+      ansible.builtin.file:
+        src: /geetha
+        dest: /var/www/html/geetha
+        state: link
+        setype: httpd_sys_content_t
+
+    - name: create the index.html in geetha
+      ansible.builtin.copy:
+        content: "testingh the geetha"
+        dest: /geetha/index.html
+        setype: httpd_sys_content_t
+        mode: "0644"
+
+    - name: Restart the httpd
+      ansible.builtin.service:
+        name: httpd
+        state: restarted

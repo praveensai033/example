@@ -1,0 +1,20 @@
+---
+- name: Create the users
+  hosts: all
+  become: true
+  tasks:
+    - name: Create the groups
+      ansible.builtin.group:
+        name: developers
+        state: present
+    - name: Create mana group
+      ansible.builtin.group:
+        name: managers
+        state: present
+    - name: Create users
+      ansible.builtin.user:
+        name: "{{ item.username }}"
+        group: "{{ item.group }}"
+        shell: "{{ item.shell }}"
+        create_home: true
+      loop: "{{ users }}"

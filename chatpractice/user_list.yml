@@ -1,0 +1,11 @@
+---
+users:
+  - username: alice
+    group: developers
+    shell: /bin/bash
+  - username: bob
+    group: developers
+    shell: /bin/bash
+  - username: charlie
+    group: managers
+    shell: /bin/bash

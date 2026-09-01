@@ -1,0 +1,12 @@
+---
+- name: run balancer role balancer host group
+  hosts: balancers
+  become: true
+  roles:
+    - balancer
+
+- name: run phpinfo in webservers host group
+  hosts: webservers
+  become: true
+  roles:
+    - phpinfo

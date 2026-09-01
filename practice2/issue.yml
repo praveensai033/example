@@ -1,0 +1,22 @@
+---
+- name: Modify the file content
+  hosts: all
+  become: true
+  tasks:
+    - name: chnage the file
+      ansible.builtin.copy:
+        content: "Dev_pratice"
+        dest: /etc/issue
+      when: inventory_hostname in groups['dev']
+
+    - name: Change the Test hosts
+      ansible.builtin.copy:
+        content: "Test_pratice"
+        dest: /etc/issue_test
+      when: inventory_hostname in groups['test']
+
+    - name: Change the prod
+      ansible.builtin.copy:
+        content: "Pros_practice"
+        dest: /etc/issue_prod
+      when: inventory_hostname in groups['prod']

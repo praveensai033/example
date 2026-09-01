@@ -1,0 +1,6 @@
+---
+- name: use the role
+  hosts: all
+  become: true
+  roles:
+    - apache

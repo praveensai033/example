@@ -1,0 +1,19 @@
+---
+- name: Create the cop file
+  hosts: all
+  become: true
+  tasks:
+    - name: Copy the files
+      ansible.builtin.copy:
+        src: "{{ item.src }}"
+        dest: "{{ item.dest }}"
+        owner: root
+        group: root
+        mode: "0644"
+      loop:
+        - src: "files/app.conf"
+          dest: "/etc/app.conf"
+        - src: "files/database.conf"
+          dest: "/etc/database.conf"
+        - src: "files/security.conf"
+          dest: "/etc/security.conf"

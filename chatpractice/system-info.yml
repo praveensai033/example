@@ -1,0 +1,10 @@
+---
+- name: Create the jijn2 file
+  hosts: web
+  become: true
+  tasks:
+    - name: Use the template
+      ansible.builtin.template:
+        src: templates/system-info.j2
+        dest: /var/www/html/system-info.html
+        mode: "0644"

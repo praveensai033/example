@@ -1,0 +1,38 @@
+---
+- name: Configure the webserver
+  hosts: web
+  become: true
+  tasks:
+    - name: Create the directoyr
+      ansible.builtin.file:
+        path: /webdev
+        state: directory
+        mode: "0755"
+        setype: httpd_sys_content_t
+    - name: Create the file with content
+      ansible.builtin.copy:
+        content: "Development Web Server"
+        dest: /webdev/index.html
+        mode: "0644"
+        setype: httpd_sys_content_t
+
+    - name: Replace the Document root
+      ansible.builtin.copy:
+        dest: /etc/httpd/conf.d/webdev.conf
+        owner: root
+        group: root
+        mode: "0644"
+        content: |
+          DocumentRoot /webdev"
+
+          <Directory "webdev">
+           AllowOverride ALL
+           Require all granted
+          <Directory>
+        notify: Restart httpd
+
+  handlers:
+    - name: Restart httpd
+      ansible.builtin.service:
+        name: httpd
+        state: restarted

@@ -1,0 +1,97 @@
+---
+- name: Create the partitions
+  hosts: balancers
+  become: true
+  tasks:
+    - name: Check the disk
+      ansible.builtin.stat:
+        path: /dev/vdd
+      register: vdd_disk
+
+    - name: Display the vdd result
+      ansible.builtin.debug:
+        msg: "Disk does not exist"
+      when: not vdd_disk.stat.exists
+
+    - name: Create the partition vdb
+      block:
+        - name: Create the vdb with 1500MB
+          community.general.parted:
+            device: /dev/vdb
+            number: 1
+            state: present
+            part_start: 1MiB
+            part_end: 1500MiB
+
+      rescue:
+        - name: Display vdb stattus
+          ansible.builtin.debug:
+            msg: "Could not create partition of that size"
+
+        - name: Create the vdb with 800MiB
+          community.general.parted:
+            device: /dev/vdb
+            number: 1
+            state: present
+            part_start: 1MiB
+            part_end: 800MiB
+
+    - name: Create the filesystem
+      community.general.filesystem:
+        dev: /dev/vdb1
+        fstype: ext4
+    - name: Create the Directory
+      ansible.builtin.file:
+        path: /newpart
+        owner: root
+        group: root
+        mode: "0755"
+        state: directory
+
+    - name: Mount the filesystem
+      ansible.builtin.mount:
+        path: /newpart
+        src: /dev/vdb1
+        state: mounted
+        fstype: ext4
+
+    - name: Create the partition vdc
+      block:
+        - name: Create the vdc with 1500MB
+          community.general.parted:
+            device: /dev/vdc
+            number: 1
+            state: present
+            part_start: 1MiB
+            part_end: 1500MiB
+
+      rescue:
+        - name: Display vdc stattus
+          ansible.builtin.debug:
+            msg: "Could not create partition of that size"
+
+        - name: Create the vdb with 800MiB
+          community.general.parted:
+            device: /dev/vdc
+            number: 1
+            state: present
+            part_start: 1MiB
+            part_end: 800MiB
+
+    - name: Create the filesystem
+      community.general.filesystem:
+        dev: /dev/vdc1
+        fstype: ext4
+    - name: Create the Directory
+      ansible.builtin.file:
+        path: /newpart1
+        owner: root
+        group: root
+        mode: "0755"
+        state: directory
+    - name: Mount the filesystem
+      ansible.builtin.mount:
+        path: /newpart1
+        src: /dev/vdc1
+        state: mounted
+        fstype: ext4

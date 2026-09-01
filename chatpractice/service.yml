@@ -1,0 +1,18 @@
+---
+- name: Create the serivce file
+  hosts: all
+  become: true
+  tasks:
+    - name: Start and enablw the service in web
+      ansible.builtin.service:
+        name: httpd
+        state: started
+        enabled: true
+      when: inventory_hostname in groups['web']
+
+    - name: Start ans eenable the mariadb in db
+      ansible.builtin.service:
+        name: mariadb
+        state: started
+        enabled: true
+      when: inventory_hostname in groups['db']

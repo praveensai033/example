@@ -1,0 +1,6 @@
+---
+- name: use the apachei
+  hosts: all
+  become: true
+  roles:
+    - apachei

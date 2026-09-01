@@ -1,0 +1,10 @@
+---
+- name: Creathe file in /etc/hosts
+  hosts: all
+  become: true
+  tasks:
+    - name: Create the file in prod
+      ansible.builtin.template:
+        src: motd.j2
+        dest: /etc/motd
+        mode: "0644"

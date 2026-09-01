@@ -15,3 +15,6 @@ serverb
 
 [webservers]
 serverb
+
+[node1]
+ ec2-user@ec2-13-235-49-206.ap-south-1.compute.amazonaws.com

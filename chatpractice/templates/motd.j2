@@ -1,0 +1,9 @@
+{% if 'prod' in group_names %}
+WARNING: Production Server
+{% endif %}
+{% if 'dev' in group_names %}
+Development Server
+{% endif %}
+{% if 'web' in group_names %}
+Web Server
+{% endif %}

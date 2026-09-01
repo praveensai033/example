@@ -1,0 +1,45 @@
+---
+- name: Create the users
+  hosts: all
+  become: true
+  vars_files:
+    - locker.yml
+    - user_list.yml
+  tasks:
+    - name: Create the group devops
+      ansible.builtin.group:
+        name: devops
+        state: present
+      when: "'dev' in group_names or 'test' in group_names"
+
+    - name: Create the group opsmgr
+      ansible.builtin.group:
+        name: opsmgr
+        state: present
+      when: "'prod' in group_names"
+
+    - name: Create the developer users
+      ansible.builtin.user:
+        name: "{{ item.username }}"
+        uid: "{{ item.uid }}"
+        state: present
+        groups: devops
+        append: true
+        password: "{{ pw_developer | password_hash('sha512') }}"
+      loop: "{{ users }}"
+      when:
+        - item.job == 'developer'
+        - "'dev' in group_names or 'test' in group_names"
+
+    - name: Create the manager users
+      ansible.builtin.user:
+        name: "{{ item.username }}"
+        uid: "{{ item.uid }}"
+        state: present
+        groups: opsmgr
+        append: true
+        password: "{{ pw_manager | password_hash('sha512') }}"
+      loop: "{{ users }}"
+      when:
+        - item.job == "manager"
+        - "'prod' in group_names"

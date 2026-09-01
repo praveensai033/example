@@ -1,0 +1,34 @@
+---
+- name: Create the HWreport
+  hosts: all
+  become: true
+  tasks:
+    - name: Dowload the file from place
+      ansible.builtin.get_url:
+        url: http://serverb/ex407/
+        dest: /root/hwreport.txt
+
+    - name: Create the hwrept by replacing
+      ansible.builtin.replace:
+        regexp: "{{ item.src }}"
+        replace: "{{ item.dest }}"
+        path: /root/hwreport.txt
+      loop:
+        - src: "hostname"
+          dest: "{{ inventory_hostname }}"
+        - src: "biosversion"
+          dest: "{{ ansible_facts['bios_version'] }}"
+        - src: "memory"
+          dest: "{{ ansible_facts['memtotal_mb'] | default('NONE') }}"
+        - src: "vdasize"
+          dest: "{{ ansible_facts['devices']['sda']['size']
+            if 'sda' in ansible_facts['devices']
+            else 'NONE' }}"
+        - src: "sdbsize"
+          dest: "{{ ansible_facts['devices']['sdb']['size']
+            if 'sdb' in ansible_facts['devices']
+            else 'NONE' }}"
+        - src: "sdcsize"
+          dest: "{{ ansible_facts['devices']['sdc']['size']
+            if 'sdc' in ansible_facts['devices']
+            else 'NONE' }}"

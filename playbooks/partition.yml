@@ -16,7 +16,7 @@
     - name: Create the sdb partition
       block:
         - name: Create the partition with 500MB
-          ansible.builtin.parted:
+          community.general.parted:
             device: /dev/sdb
             number: 1
             state: present
@@ -37,7 +37,7 @@
             part_end: 200MiB
 
     - name: Create the filesystem partition
-      community.general.filesystem:
+      ansible.builtin.filesystem:
         device: /dev/sdb1
         state: present
         fstype: ext4

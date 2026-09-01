@@ -1,0 +1,36 @@
+---
+- name: Create the lvol
+  hosts: serverb
+  become: true
+  tasks:
+    - name: Create the pv and vg
+      ansible.builtin.lvg:
+        vg: vgdata
+        pvs:
+          - /dev/vdb
+        state: present
+    - name: Create the lv
+      ansible.builtin.lvol:
+        vg: vgdata
+        lv: lvdata
+        size: 300MiB
+
+    - name: Create the filesystem
+      ansible.builtin.filesystem:
+        fstype: xfs
+        dev: /dev/vgdata/lvdata
+        state: present
+
+    - name: Create the mount point
+      ansible.builtin.file:
+        path: /data
+        state: directory
+        owner: root
+        mode: "0755"
+
+    - name: Create the mount
+      ansible.posix.mount:
+        path: /data
+        src: /dev/vgdata/lvdata
+        state: mounted
+        fstype: xfs

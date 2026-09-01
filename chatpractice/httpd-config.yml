@@ -1,0 +1,19 @@
+---
+- name: Create the handler
+  hosts: web
+  become: true
+  tasks:
+    - name: Create the file
+      ansible.builtin.template:
+        src: templates/server.conf.j2
+        dest: /etc/httpd/conf.d/server.conf
+        owner: root
+        group: root
+        mode: "0644"
+      notify: Restart the httpd
+
+  handlers:
+    - name: Restart the httpd
+      ansible.builtin.service:
+        name: httpd
+        state: restarted

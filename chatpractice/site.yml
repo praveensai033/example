@@ -1,0 +1,36 @@
+---
+- name: Create the site yml
+  hosts: node1
+  become: true
+  vars_files:
+    - group_vars/webservers.yml
+  tasks:
+    - name: Install the http package
+      ansible.builtin.dnf:
+        name: "{{ web_package }}"
+        state: present
+    - name: start and enable the service
+      ansible.builtin.service:
+        name: "{{ web_service }}"
+        enabled: true
+        state: started
+    - name: create the file
+      ansible.builtin.template:
+        src: index.html.j2
+        dest: "{{ web_root }}/index.html"
+        owner: root
+        group: root
+        mode: "0644"
+      notify: Restart the httpd
+
+    - name: Create the file
+      ansible.builtin.copy:
+        content: "This server belongs to the Red Hat family."
+        dest: "{{ web_root }}/rhel.txt"
+      when: ansible_facts['os_family'] == 'RedHat'
+
+  handlers:
+    - name: Restart the httpd
+      ansible.builtin.service:
+        name: "{{ web_service }}"
+        state: restarted

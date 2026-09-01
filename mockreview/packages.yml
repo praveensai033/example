@@ -1,0 +1,24 @@
+---
+- name: Create the packages
+  hosts: dev,test,prod
+  become: true
+  tasks:
+    - name: install the packages
+      ansible.builtin.dnf:
+        name: "{{ item }}"
+        state: present
+      loop:
+        - php
+        - mariadb
+
+    - name: Install packages on dev
+      ansible.builtin.dnf:
+        name: "@RPM Development Tools"
+        state: present
+      when: inventory_hostname in groups['dev']
+
+    - name: Update the packages
+      ansible.builtin.dnf:
+        name: "*"
+        state: latest
+      when: inventory_hostname in groups['dev']

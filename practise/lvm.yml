@@ -1,0 +1,36 @@
+---
+- name: Create the LVM file
+  hosts: all
+  become: true
+  tasks:
+    - name: Check if the vg research exists or not
+      ansible.builtin.debug:
+        msg: "vg not found"
+      when: ansible_facst['lvm']['vgs']['research'] is not defined
+    - name: Create 1500 MB LV
+      community.general.lvol:
+        lv: data
+        vg: research
+        size: 1500
+      when: ansible_facts['lvm']['vgs']['research'] is defined
+
+    - name: Dsiplay LV failed
+      ansible.builtin.debug:
+        msg: "Insufficient size of vg"
+      when:
+        - ansible_facts['lvm']['vgs']['research'] is defined
+        - ansible_facts['lvm']['vgs']['research']['size_g'] | float < 1.5
+
+    - name: Create the lv with the 800M
+      community.general.lvol:
+        lv: data
+        vg: research
+        size: 800M
+      when:
+        - ansible_facts['lvm']['vgs']['research'] is defined
+        - ansible_facts['lvm']['vgs']['research']['size_g'] | float < 1.5
+
+    - name: Create the filesystem
+      ansible.builtin.filesystem:
+        dev: /dev/research/data
+        fstype: ext4

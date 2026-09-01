@@ -1,0 +1,9 @@
+---
+- name: Create the selinux playbook
+  hosts: all
+  become: true
+  vars:
+    selinux_state: enforcing
+    selinux_policy: targeted
+  roles:
+    - redhat.rhel_system_roles.selinux

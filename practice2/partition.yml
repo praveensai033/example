@@ -1,0 +1,99 @@
+---
+- name: Create the partition
+  hosts: balancers
+  become: true
+  tasks:
+    - name: Check the partition vdd
+      ansible.builtin.stat:
+        path: /dev/vdd
+      register: vdd_disk
+
+    - name: Diplsy the vdd status
+      ansible.builtin.debug:
+        msg: "Disk does not exist  is displayed"
+      when: not vdd_disk.stat.exists
+    - name: Create the partition on sdb
+      block:
+        - name: Create the partition
+          community.general.parted:
+            device: /dev/sdb
+            number: 1
+            state: present
+            part_start: 1MiB
+            part_start: 1500MiB
+      rescue:
+        - name: display the state
+          ansible.builtin.debug:
+            msg: "Could not create partition of that size"
+
+        - name: Create the partition in sdb in size 200M
+          community.general.parted:
+            device: /dev/sdb
+            number: 1
+            state: present
+            part_start: 1MiB
+            part_end: 200MiB
+
+    - name: Create the filesystem
+      ansible.builtin.filesystem:
+        dev: /dev/sdb1
+        fstype: ext4
+        state: present
+    - name: Create the mount point
+      ansible.builtin.file:
+        path: /newpart
+        state: directory
+        owner: root
+        group: root
+        mode: "0644"
+
+    - name: Mount the filesystem
+      ansible.builtin.mount:
+        path: /newpart
+        src: /dev/sdb1
+        fstype: ext4
+        state: mounted
+
+    - name: Create the sdc
+      block:
+        - name: Create the sdc with 1500M
+          ansible.builtin.parted:
+            device: /dev/sdc
+            state: present
+            number: 1
+            part_start: 1MiB
+            part_end: 1500MiB
+
+      rescue:
+        - name: Display t he result
+          ansible.builtin.debug:
+            msg: "Could not create partition of that size"
+
+        - name: Create the sdc part with 200M
+          ansible.builtin.parted:
+            dev: /dev/sdc1
+            number: 1
+            state: present
+            part_start: 1MiB
+            part_end: 200MiB
+
+    - name: Create the filesystem
+      ansible.builtin.filesystem:
+        dev: /dev/sdc1
+        fstype: ext4
+        state: present
+
+    - name: Create the mount point
+      ansible.builtin.file:
+        path: /newpart1
+        state: directory
+        owner: root
+        group: root
+        mode: "0644"
+
+    - name: Mount the filesystem
+      ansible.builtin.mount:
+        path: /newpart1
+        src: /dev/sdc1
+        fstype: ext4
+        state: mounted

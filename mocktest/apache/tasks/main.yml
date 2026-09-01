@@ -1,0 +1,32 @@
+---
+# tasks file for apache
+- name: Install the httpd
+  ansible.builtin.dnf:
+    name: "{{ item }}"
+    state: present
+  loop:
+    - httpd
+    - firewalld
+
+- name: Start and enable the httpd
+  ansible.builtin.service:
+    name: "{{ item }}"
+    state: started
+    enabled: true
+  loop:
+    - httpd
+    - firewalld
+
+- name: Open the htttpd in firewalld
+  ansible.posix.firewalld:
+    service: http
+    state: enabled
+    permanent: true
+    immediate: true
+
+- name: Copy the template
+  ansible.builtin.template:
+    src: index.html.j2
+    dest: /var/www/html/index.html
+    mode: "0644"
+  notify: Restart the httpd
